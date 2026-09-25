@@ -109,13 +109,25 @@ def _fmt_mb(b: int) -> str:
 # charts
 
 
-def _chart_install_weight(data: RunData, out: Path) -> None:
-    encoders = sorted(
-        data.images["encoders"].items(), key=lambda kv: kv[1]["delta_bytes"]
+def _weighed_encoders(data: RunData, encoders: list[str]) -> list[str]:
+    """Those of `encoders` with a weighed image, sorted by stack size. Shared
+    by the install chart and table so the two always show the same field."""
+    return sorted(
+        (e for e in encoders if e in data.images["encoders"]),
+        key=lambda e: int(data.images["encoders"][e]["delta_bytes"]),
     )
-    ids = [e for e, _ in encoders]
+
+
+def _chart_install_weight(data: RunData, encoders: list[str], out: Path) -> None:
+    """Stack sizes for `encoders` only - the same field as the install table on
+    the page that embeds this chart, from the same `_weighed_encoders` call, so
+    bars and rows cannot disagree. Both run smallest-first; `barh` puts index 0
+    at the origin, so the chart reads bottom-up against the table's top-down."""
+    ids = _weighed_encoders(data, encoders)
+    if not ids:
+        return
     labels = [_display(e) for e in ids]
-    sizes = [max(i["delta_bytes"], 1) / 1e6 for _, i in encoders]
+    sizes = [max(data.images["encoders"][e]["delta_bytes"], 1) / 1e6 for e in ids]
     fig, ax = plt.subplots(figsize=(8, 0.42 * len(ids) + 1.2))
     ax.barh(labels, sizes, color=[_encoder_color(e) for e in ids])
     ax.set_xscale("log")
@@ -345,7 +357,12 @@ def _coverage_section(data: RunData, symbology: str, encoders: list[str]) -> lis
     return lines
 
 
-def _install_section(data: RunData, encoders: list[str]) -> list[str]:
+def _install_section(data: RunData, symbology: str, encoders: list[str]) -> list[str]:
+    # `weigh --encoders ...` writes a partial images.json, so a page can have no
+    # weighed encoder; the section would then be a caption over an empty table.
+    weighed = _weighed_encoders(data, encoders)
+    if not weighed:
+        return []
     lines = [
         "## Installation size and startup",
         "",
@@ -354,18 +371,15 @@ def _install_section(data: RunData, encoders: list[str]) -> list[str]:
         "encoder renders through it (segno writes its own PNG/SVG and needs none). "
         "Sorted by stack size. Import time is the median of cold interpreter starts "
         "inside the container. Footprint is a property of the library, not the "
-        "symbology; the chart shows the whole field for context.",
+        "symbology, so a stack on several pages weighs the same on each; chart and "
+        "table here show only this symbology's encoders.",
         "",
-        "![Install weight](charts/install_weight.svg)",
+        f"![Install weight](charts/install_weight_{symbology}.svg)",
         "",
         "| encoder | stack MB | full image MB | cold import ms |",
         "|---|---:|---:|---:|",
     ]
-    ordered = sorted(
-        (e for e in encoders if e in data.images["encoders"]),
-        key=lambda e: int(data.images["encoders"][e]["delta_bytes"]),
-    )
-    for enc in ordered:
+    for enc in weighed:
         info = data.images["encoders"][enc]
         imp = data.imports.get(enc)
         imp_text = _fmt_ms(statistics.median(imp) * 1000) if imp else "—"
@@ -699,7 +713,7 @@ def _symbology_page(data: RunData, symbology: str) -> list[str]:
     return [
         *_run_header(data, symbology, encoders),
         *_coverage_section(data, symbology, encoders),
-        *_install_section(data, encoders),
+        *_install_section(data, symbology, encoders),
         *_encode_time_section(data, symbology, "png"),
         *_encode_time_section(data, symbology, "svg"),
         *_symbol_size_section(data, symbology),
@@ -724,9 +738,10 @@ def cmd_publish(run_dir: str) -> int:
 
     charts = run_path / "charts"
     charts.mkdir(exist_ok=True)
-    _chart_install_weight(data, charts / "install_weight.svg")
     for sym in _SYMBOLOGY_TITLES:
-        if data.cases_for(sym) and data.encoders_for(sym):
+        sym_encoders = data.encoders_for(sym)
+        _chart_install_weight(data, sym_encoders, charts / f"install_weight_{sym}.svg")
+        if data.cases_for(sym) and sym_encoders:
             _chart_timing(data, sym, charts / f"timing_{sym}.svg")
         if data.cases_for(sym, "svg"):
             _chart_timing(data, sym, charts / f"timing_{sym}_svg.svg", output_format="svg")

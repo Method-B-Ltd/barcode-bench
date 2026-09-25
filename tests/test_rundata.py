@@ -9,16 +9,20 @@ rep values, and exception folding.
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 from typing import Any
 
 from barcode_bench.adapters.base import EncodeOptions
 from barcode_bench.corpus import Case, corpus_to_json
 from barcode_bench.publish import (
+    _display,
     _encode_time_section,
     _exceptions_section,
+    _install_section,
     _outcome_summary,
     _symbol_size_section,
+    cmd_publish,
 )
 from barcode_bench.rundata import RunData
 
@@ -198,3 +202,117 @@ def test_timing_cell_marks_partial(tmp_path: Path) -> None:
     size_rows = _symbol_size_section(data, "qr")
     qr_c_size = next(r for r in size_rows if r.startswith("| `qr-c`"))
     assert "ERR" in qr_c_size
+
+
+def _write_two_symbology_run(run_dir: Path, weighed: tuple[str, ...] = ("segno", "treepoem")) -> None:
+    """A run where the encoder field differs per symbology: segno does QR only,
+    treepoem does both. The install chart/table are per-page, so aztec must
+    never show segno's stack (and vice versa)."""
+    cases = [
+        Case("qr-a", "qr", "alnum", EncodeOptions("qr", ec_level="M"),
+             "spec", ("AAAA", "BBBB"), quick=False),
+        Case("az-a", "aztec", "alnum", EncodeOptions("aztec", ec_level="23"),
+             "spec", ("AAAA", "BBBB"), quick=False),
+    ]
+    (run_dir / "corpus.json").write_text(corpus_to_json(1, 2, cases), encoding="utf-8")
+    (run_dir / "manifest.json").write_text(
+        json.dumps({"generated_at": "2026-07-15T00:00:00+00:00", "seed": 1,
+                    "trials_per_case": 2, "n_cases": len(cases)}),
+        encoding="utf-8",
+    )
+
+    per_encoder = {"segno": ["qr-a"], "treepoem": ["qr-a", "az-a"]}
+    measurements = []
+    for enc, case_ids in per_encoder.items():
+        records: list[dict[str, Any]] = [
+            {"record_type": "env", "encoder": enc, "platform": "Linux-test",
+             "libs": {enc: "1.0"}},
+            {"record_type": "import", "encoder": enc, "seconds": 0.05},
+        ]
+        for cid in case_ids:
+            records.append({
+                "record_type": "timing", "encoder": enc, "case_id": cid,
+                "trial": 0, "rep": 0, "seconds": 0.01, "status": "ok", "error": None,
+            })
+            measurements.append({
+                "record_type": "measurement", "encoder": enc, "case_id": cid,
+                "trial": 0, "decode_ok": True, "content_match": True,
+                "size": _SVG_SIZE, "decoded_text": None,
+            })
+        raw = run_dir / "raw" / enc
+        raw.mkdir(parents=True)
+        (raw / "timings.jsonl").write_text(
+            "".join(json.dumps(r) + "\n" for r in records), encoding="utf-8"
+        )
+
+    (run_dir / "measurements.jsonl").write_text(
+        "".join(json.dumps(m) + "\n" for m in measurements), encoding="utf-8"
+    )
+    # `weigh --encoders ...` writes only what it was asked for, so which
+    # encoders are weighed is a parameter, not a constant
+    stacks = {"segno": 700, "treepoem": 200}
+    (run_dir / "images.json").write_text(
+        json.dumps({
+            "base": {"tag": "barcode-bench-base", "bytes": 100, "id": "b"},
+            "encoders": {
+                e: {"tag": "t", "bytes": 1000, "id": e, "delta_bytes": stacks[e]}
+                for e in weighed
+            },
+        }),
+        encoding="utf-8",
+    )
+
+
+def _stack_rows(section: list[str]) -> list[str]:
+    """Encoder labels from an install-section table, in the order rendered.
+    These are display names (`_display`), not bench ids."""
+    return [
+        ln.split("|")[1].strip()
+        for ln in section
+        if ln.startswith("| ") and not ln.startswith("| encoder") and "---" not in ln
+    ]
+
+
+def _chart_bars(chart_svg: str, candidates: list[str]) -> list[str]:
+    """Bar labels in the order passed to `barh` (drawn bottom-up), filtered
+    against the labels that could appear so figure chrome doesn't leak in."""
+    wanted = {_display(e) for e in candidates}
+    return [m for m in re.findall(r"<!-- (.+?) -->", chart_svg) if m in wanted]
+
+
+def test_install_chart_matches_its_table(tmp_path: Path) -> None:
+    _write_two_symbology_run(tmp_path)
+    cmd_publish(str(tmp_path))
+
+    charts = {p.name for p in (tmp_path / "charts").glob("install_weight*.svg")}
+    # one chart per page, keyed by symbology - no global chart left behind
+    assert charts == {"install_weight_qr.svg", "install_weight_aztec.svg"}
+
+    # the published page's table carries exactly the encoders of its symbology
+    for sym, expected in (("qr", ["treepoem", "segno"]), ("aztec", ["treepoem"])):
+        page = (tmp_path / f"report_{sym}.md").read_text(encoding="utf-8").splitlines()
+        start = page.index("## Installation size and startup")
+        end = next(i for i, ln in enumerate(page[start + 1:], start + 1) if ln.startswith("## "))
+        rows = _stack_rows(page[start:end])
+        assert rows == expected, sym
+        # and so does its chart, in the same order: both come from one
+        # _weighed_encoders call, so a divergence here means they have drifted
+        chart = (tmp_path / "charts" / f"install_weight_{sym}.svg").read_text(encoding="utf-8")
+        assert _chart_bars(chart, ["segno", "treepoem"]) == rows, sym
+
+
+def test_install_section_omitted_when_nothing_weighed(tmp_path: Path) -> None:
+    # `weigh --encoders segno`: aztec's only encoder is then unweighed, so its
+    # page must drop the section rather than caption an empty table.
+    _write_two_symbology_run(tmp_path, weighed=("segno",))
+    data = RunData(tmp_path)
+    assert _install_section(data, "aztec", data.encoders_for("aztec")) == []
+    assert _stack_rows(_install_section(data, "qr", data.encoders_for("qr"))) == ["segno"]
+
+    cmd_publish(str(tmp_path))
+    aztec_page = (tmp_path / "report_aztec.md").read_text(encoding="utf-8")
+    assert "## Installation size and startup" not in aztec_page
+    # and no chart is written for a field with nothing in it, so the page
+    # carries no link to a file that does not exist
+    assert not (tmp_path / "charts" / "install_weight_aztec.svg").exists()
+    assert "install_weight_aztec.svg" not in aztec_page
