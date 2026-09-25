@@ -38,7 +38,7 @@ from PIL import Image
 
 from barcode_bench.corpus import load_corpus, require_run_dir
 from barcode_bench.pixel_measure import PixelArea, measure_pixel_area
-from barcode_bench.zxing_formats import FORMATS as _FORMATS
+from barcode_bench.zxing_formats import READ_FORMATS as _READ_FORMATS
 
 # Zoom factors tried in order before giving up on an SVG. A vector has no
 # intrinsic px-per-module and encoders author SVGs at different base sizes, so
@@ -153,7 +153,7 @@ def _rasterise_svg(
         img = Image.open(io.BytesIO(png)).convert("L")
         px = list(img.size)
         raster = img
-        result = zxingcpp.read_barcode(img, formats=_FORMATS[symbology])
+        result = zxingcpp.read_barcode(img, formats=_READ_FORMATS[symbology])
         if result is not None and result.valid:
             return True, result.text == payload, result.text, px, img
     return False, False, None, px, raster
@@ -214,7 +214,7 @@ def _measure_one(
 
     with Image.open(out_file) as img:
         record["px"] = list(img.size)
-        result = zxingcpp.read_barcode(img, formats=_FORMATS[symbology])
+        result = zxingcpp.read_barcode(img, formats=_READ_FORMATS[symbology])
         if result is None or not result.valid:
             return record
         record["decode_ok"] = True

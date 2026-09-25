@@ -37,6 +37,7 @@ from __future__ import annotations
 
 from importlib.metadata import version
 from pathlib import Path
+from typing import Any, cast
 
 import zxingcpp
 from PIL import Image
@@ -126,7 +127,10 @@ class ZxingCppAdapter:
         # README documents; benchmark the library the way its users are told to
         # render, so the timed cost is the one they'd actually pay.
         img = self._build_barcode(payload, options).to_image(scale=options.module_px)
-        Image.fromarray(img).save(str(out_path))
+        # zxing-cpp's Image exposes __array_interface__ (which is what Pillow
+        # reads) but not the __len__ its SupportsArrayInterface protocol also
+        # asks for, so the documented path needs a cast to type-check.
+        Image.fromarray(cast(Any, img)).save(str(out_path))
 
     def encode_to_svg(self, payload: str, options: EncodeOptions, out_path: Path) -> None:
         # Native vector writer; scale is irrelevant to the module grid the

@@ -9,6 +9,8 @@ patterns, timing tracks and the Aztec border, not just clean checkerboards.
 
 from __future__ import annotations
 
+from typing import Any, cast
+
 import numpy as np
 import pytest
 import zxingcpp
@@ -119,12 +121,24 @@ def test_square_symbology_flags_non_square_measurement() -> None:
 
 def _encode(fmt: zxingcpp.BarcodeFormat, text: str, **kw: object) -> Image.Image:
     """zxing-cpp symbol as a crisp greyscale PIL image (scale=8, nearest)."""
-    return Image.fromarray(zxingcpp.create_barcode(text, fmt, **kw).to_image(scale=8))
+    img = zxingcpp.create_barcode(text, fmt, **kw).to_image(scale=8)
+    # zxing-cpp's Image carries __array_interface__ but not the __len__ Pillow's
+    # SupportsArrayInterface protocol also asks for (same cast as the adapter).
+    return Image.fromarray(cast(Any, img))
+
+
+def _decoded_version(img: Image.Image, fmt: zxingcpp.BarcodeFormat) -> str:
+    """The decoder's own `Version` string for a symbol - the ground truth the
+    measured module grid is checked against. `read_barcode` takes a format
+    *set* and types `extra` as `object`, hence the wrap and the cast."""
+    result = zxingcpp.read_barcode(img, formats=zxingcpp.BarcodeFormats(fmt))
+    assert result is not None, f"{fmt} symbol did not decode"
+    return str(cast(dict[str, Any], result.extra)["Version"])
 
 
 def test_real_qr_side_matches_decoder_version() -> None:
     img = _encode(zxingcpp.BarcodeFormat.QRCode, "HELLO WORLD 12345")
-    version = int(zxingcpp.read_barcode(img, formats=zxingcpp.BarcodeFormat.QRCode).extra["Version"])
+    version = int(_decoded_version(img, zxingcpp.BarcodeFormat.QRCode))
     pa = measure_pixel_area(img, "qr")
     assert pa is not None and pa.crisp
     assert pa.modules_w == pa.modules_h == 17 + 4 * version  # QR side = 17 + 4V
@@ -133,10 +147,7 @@ def test_real_qr_side_matches_decoder_version() -> None:
 def test_real_datamatrix_matches_decoder_dimensions() -> None:
     img = _encode(zxingcpp.BarcodeFormat.DataMatrix, "HELLO WORLD 12345", forceSquare=True)
     rows, cols = (
-        int(x)
-        for x in zxingcpp.read_barcode(img, formats=zxingcpp.BarcodeFormat.DataMatrix)
-        .extra["Version"]
-        .split("x")
+        int(x) for x in _decoded_version(img, zxingcpp.BarcodeFormat.DataMatrix).split("x")
     )
     pa = measure_pixel_area(img, "datamatrix")
     assert pa is not None and pa.crisp
@@ -145,7 +156,7 @@ def test_real_datamatrix_matches_decoder_dimensions() -> None:
 
 def test_real_aztec_side_is_a_valid_core_and_square() -> None:
     img = _encode(zxingcpp.BarcodeFormat.Aztec, "AZ")
-    layers = int(zxingcpp.read_barcode(img, formats=zxingcpp.BarcodeFormat.Aztec).extra["Version"])
+    layers = int(_decoded_version(img, zxingcpp.BarcodeFormat.Aztec))
     pa = measure_pixel_area(img, "aztec")
     assert pa is not None and pa.crisp
     # small payload -> no reference-grid lines; side is the compact or full core
