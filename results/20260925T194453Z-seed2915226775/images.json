@@ -1,0 +1,81 @@
+{
+ "base": {
+  "tag": "barcode-bench-base",
+  "bytes": 129150040,
+  "id": "febd0be41adb897a0ab8f1f1c693d8912669ea60c4940e076e9946b60e210ef0"
+ },
+ "encoders": {
+  "pystrich": {
+   "tag": "barcode-bench-pystrich",
+   "bytes": 160854109,
+   "id": "3e56db29b256840bf8dae7d6e04c0b391ce43a039238056d5f6f3f8b7dd7ad4a",
+   "delta_bytes": 31708160
+  },
+  "pystrich-git": {
+   "tag": "barcode-bench-pystrich-git",
+   "bytes": 160854347,
+   "id": "f57256668aa6a51959148f9f64b4e6997920c6ffae697f735faca64bb2c03bb6",
+   "delta_bytes": 31709184
+  },
+  "zxingcpp": {
+   "tag": "barcode-bench-zxingcpp",
+   "bytes": 160937565,
+   "id": "5009ffb4146bb02d64c59218ecab8c6f33902fc442bdcc9488e6b3ec67137677",
+   "delta_bytes": 31791616
+  },
+  "segno": {
+   "tag": "barcode-bench-segno",
+   "bytes": 138251861,
+   "id": "151bdf9a017e0a441b2ddfa70f288fa6b10af34b6c8bb8c496939fe83bb9f4fa",
+   "delta_bytes": 9105920
+  },
+  "qrcode": {
+   "tag": "barcode-bench-qrcode",
+   "bytes": 159269979,
+   "id": "f427e2b9a943009c8736fcb1ab7710bf87d89ba633d8e9540244a1ee99500339",
+   "delta_bytes": 30124032
+  },
+  "qrcodegen": {
+   "tag": "barcode-bench-qrcodegen",
+   "bytes": 137742428,
+   "id": "34d13d3a5bf6a62b2b1c30b9ec3444d5f1803735d3faecdc8724c904d44318e4",
+   "delta_bytes": 8596480
+  },
+  "aztecgen": {
+   "tag": "barcode-bench-aztecgen",
+   "bytes": 158983773,
+   "id": "cae2b4798e52e7436adb411aa0cf2863bb9b9e19e50a31d66243737e386b7dea",
+   "delta_bytes": 29837824
+  },
+  "pdf417gen": {
+   "tag": "barcode-bench-pdf417gen",
+   "bytes": 159042141,
+   "id": "53d8fe4e5e3b02112c4b18720f11438c670544b6ac93dbf48c6c19edad61d16f",
+   "delta_bytes": 29896192
+  },
+  "pylibdmtx": {
+   "tag": "barcode-bench-pylibdmtx",
+   "bytes": 166281831,
+   "id": "794b48295ce36d76febc573435aab2b4dc02a276fe6cbf060db645a59ec32a98",
+   "delta_bytes": 37135872
+  },
+  "ppfdm": {
+   "tag": "barcode-bench-ppfdm",
+   "bytes": 137727576,
+   "id": "2ed1f4674ca67f452be91450568c6ad07eac1f9c1e0b543317c15a906555a290",
+   "delta_bytes": 8581632
+  },
+  "opencv": {
+   "tag": "barcode-bench-opencv",
+   "bytes": 366675549,
+   "id": "b4a9c5653f465abb9a408ed9fdff9e4edacedc4c15ebe1753065fdca9ab53c2c",
+   "delta_bytes": 237529600
+  },
+  "treepoem": {
+   "tag": "barcode-bench-treepoem",
+   "bytes": 230483562,
+   "id": "501b54c676fb4a5bafc8df58c167d5cf10beaf1f8c603841ff0bac0866a75ad7",
+   "delta_bytes": 101337600
+  }
+ }
+}

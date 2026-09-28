@@ -40,6 +40,14 @@ an SVG demo, no PNG) run the SVG axis only, and their QR/DM size is derived
 from the decoded SVG so they still appear in the size tables. OpenCV keeps the
 PNG axis because it *is* an image library and documents its own file I/O.
 
+## Latest results
+
+- [QR Code](results/20260925T194453Z-seed2915226775/report_qr.md)
+- [Data Matrix](results/20260925T194453Z-seed2915226775/report_datamatrix.md)
+- [Data Matrix (rect)](results/20260925T194453Z-seed2915226775/report_datamatrix_rect.md)
+- [Aztec](results/20260925T194453Z-seed2915226775/report_aztec.md)
+- [PDF417](results/20260925T194453Z-seed2915226775/report_pdf417.md)
+
 ## Encoders
 
 All installed **from PyPI** (pinned in `containers/requirements/`) — with one
