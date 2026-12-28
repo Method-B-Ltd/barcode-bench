@@ -1,0 +1,1249 @@
+encoder,case_id,symbology,category,ec_level,encoding,pdf417_columns,status,detail,n_samples,n_trials_valid,validity_rate,median_ms,mean_ms,stddev_ms,min_ms,median_area_modules,median_file_bytes
+aztecgen,az-alnum-ecc10,aztec,alnum,10,,,ok,,15,5,1.0,1.79,1.7438,0.1614,1.545,529,265
+aztecgen,az-alnum-ecc10-svg,aztec,alnum,10,,,ok,,15,5,1.0,1.6043,1.5732,0.1461,1.3615,529,1266
+aztecgen,az-alnum-ecc23,aztec,alnum,23,,,ok,,15,5,1.0,1.497,1.4574,0.1557,1.2388,529,260
+aztecgen,az-alnum-ecc23-svg,aztec,alnum,23,,,ok,,15,5,1.0,1.2859,1.2829,0.1644,1.076,529,1219
+aztecgen,az-alnum-ecc50,aztec,alnum,50,,,ok,,15,5,1.0,2.023,2.1198,0.6824,1.2813,729,304
+aztecgen,az-alnum-ecc50-svg,aztec,alnum,50,,,ok,,15,5,1.0,1.6957,1.9071,0.6325,1.1229,729,1755
+aztecgen,az-base64_nc-ecc23,aztec,base64_near_capacity,23,,,ok,,15,5,1.0,189.6457,193.0364,9.6412,184.5525,19321,3602
+aztecgen,az-base64_nc-ecc23-svg,aztec,base64_near_capacity,23,,,ok,,15,5,1.0,183.3031,187.4756,8.7019,179.8588,19321,52030
+aztecgen,az-bcbp-ecc23,aztec,bcbp,23,,,ok,,15,5,1.0,3.7625,3.8535,0.9902,2.4067,961,362
+aztecgen,az-bcbp-ecc23-svg,aztec,bcbp,23,,,ok,,15,5,1.0,3.4904,3.5591,0.9487,2.1806,961,2304
+aztecgen,az-json_nc-ecc23,aztec,json_near_capacity,23,,,ok,,15,5,1.0,162.8017,163.0067,1.1618,161.1928,17161,3147
+aztecgen,az-json_nc-ecc23-svg,aztec,json_near_capacity,23,,,ok,,15,5,1.0,158.5673,158.6091,1.4274,156.1626,17161,42958
+aztecgen,az-latin1-ecc23,aztec,latin1,23,iso-8859-1,,ok,,15,5,1.0,3.1896,3.1151,1.0852,1.6738,961,366
+aztecgen,az-latin1-ecc23-auto,aztec,latin1,23,,,ok,,15,5,1.0,2.8146,3.0366,1.1048,1.6482,729,306
+aztecgen,az-latin1-ecc23-auto-svg,aztec,latin1,23,,,ok,,15,5,1.0,2.5614,2.7781,1.0125,1.4924,729,1748
+aztecgen,az-latin1-ecc23-svg,aztec,latin1,23,iso-8859-1,,ok,,15,5,1.0,2.8884,2.8798,1.0319,1.4887,961,2203
+aztecgen,az-latin1_ambiguous-ecc23,aztec,latin1_ambiguous,23,iso-8859-1,,ok,,15,5,1.0,3.9658,3.8471,1.3842,2.2533,1369,433
+aztecgen,az-latin1_ambiguous-ecc23-auto,aztec,latin1_ambiguous,23,,,ok,,15,5,1.0,3.9431,3.9302,1.5162,2.2472,1369,439
+aztecgen,az-latin1_ambiguous-ecc23-auto-svg,aztec,latin1_ambiguous,23,,,ok,,15,5,1.0,3.5553,3.6147,1.3151,2.1044,1369,3470
+aztecgen,az-latin1_ambiguous-ecc23-svg,aztec,latin1_ambiguous,23,iso-8859-1,,ok,,15,5,1.0,3.6111,3.5426,1.3063,2.0193,1369,3441
+aztecgen,az-lower_text-ecc23,aztec,lower_text,23,,,ok,,15,5,1.0,1.8067,1.8765,0.2064,1.6174,529,263
+aztecgen,az-lower_text-ecc23-svg,aztec,lower_text,23,,,ok,,15,5,1.0,1.7202,1.7322,0.1942,1.4676,529,1356
+aztecgen,az-mixed_modes-ecc23,aztec,mixed_modes,23,,,ok,,15,5,1.0,4.3559,4.1417,0.5258,3.4756,1369,418
+aztecgen,az-mixed_modes-ecc23-svg,aztec,mixed_modes,23,,,ok,,15,5,1.0,3.9871,3.8786,0.5916,3.1721,1369,3436
+aztecgen,az-near_capacity-ecc23,aztec,near_capacity,23,,,ok,,15,5,1.0,109.8135,110.3148,1.8988,107.4043,12769,2418
+aztecgen,az-near_capacity-ecc23-svg,aztec,near_capacity,23,,,ok,,15,5,1.0,106.836,107.1924,1.4747,105.4215,12769,33341
+aztecgen,az-numeric_long-ecc23,aztec,numeric_long,23,,,ok,,15,5,1.0,3.97,4.3176,1.0487,3.362,961,361
+aztecgen,az-numeric_long-ecc23-svg,aztec,numeric_long,23,,,ok,,15,5,1.0,3.8569,3.9775,0.6959,3.1076,961,2371
+aztecgen,az-numeric_short-ecc23,aztec,numeric_short,23,,,ok,,15,5,1.0,0.568,0.7952,0.3559,0.4277,225,184
+aztecgen,az-numeric_short-ecc23-svg,aztec,numeric_short,23,,,ok,,15,5,1.0,0.4249,0.4036,0.0539,0.3309,225,646
+aztecgen,az-text_para-ecc23,aztec,text_para,23,,,ok,,15,5,1.0,21.5531,20.4437,5.6869,11.1913,3721,862
+aztecgen,az-text_para-ecc23-svg,aztec,text_para,23,,,ok,,15,5,1.0,20.766,19.6131,5.5177,10.4518,3721,9109
+aztecgen,az-tiny-ecc23,aztec,tiny,23,,,ok,,15,5,1.0,0.814,0.7873,0.2405,0.3629,225,181
+aztecgen,az-tiny-ecc23-svg,aztec,tiny,23,,,ok,,15,5,1.0,0.2788,0.2947,0.0365,0.266,225,638
+aztecgen,az-upper_c40-ecc23,aztec,upper_c40,23,,,ok,,15,5,1.0,2.1451,2.1173,0.2344,1.672,729,305
+aztecgen,az-upper_c40-ecc23-svg,aztec,upper_c40,23,,,ok,,15,5,1.0,1.9377,1.9404,0.2518,1.5315,729,1769
+aztecgen,az-url-ecc23,aztec,url,23,,,ok,,15,5,1.0,2.697,3.0034,0.5729,2.5201,729,312
+aztecgen,az-url-ecc23-svg,aztec,url,23,,,ok,,15,5,1.0,2.6895,2.8263,0.5147,2.2969,729,1788
+aztecgen,az-url_nc-ecc23,aztec,url_near_capacity,23,,,ok,,15,5,1.0,197.472,193.9801,12.7095,171.3251,19321,3559
+aztecgen,az-url_nc-ecc23-svg,aztec,url_near_capacity,23,,,ok,,15,5,1.0,191.309,187.4786,9.0149,166.2622,19321,49780
+aztecgen,az-utf8-ecc23,aztec,utf8,23,utf-8,,ok,,15,5,1.0,1.4718,1.7072,0.7995,0.9572,529,256
+aztecgen,az-utf8-ecc23-auto,aztec,utf8,23,,,encode_error,UnicodeEncodeError: 'latin-1' codec can't encode character '\U0001f642' in position 33: ordinal not in range(256),0,0,0.0,,,,,,
+aztecgen,az-utf8-ecc23-auto-svg,aztec,utf8,23,,,encode_error,UnicodeEncodeError: 'latin-1' codec can't encode character '\U0001f642' in position 33: ordinal not in range(256),0,0,0.0,,,,,,
+aztecgen,az-utf8-ecc23-svg,aztec,utf8,23,utf-8,,ok,,15,5,1.0,1.2957,1.5382,0.776,0.8201,529,1307
+aztecgen,az-xml_nc-ecc23,aztec,xml_near_capacity,23,,,ok,,15,5,1.0,144.5461,144.6844,1.9914,140.8631,15625,2958
+aztecgen,az-xml_nc-ecc23-svg,aztec,xml_near_capacity,23,,,ok,,15,5,1.0,140.7679,142.2213,6.7308,138.526,15625,39624
+opencv,qr-alnum-eclH,qr,alnum,H,,,ok,,15,5,1.0,5.7826,6.8642,1.9092,5.4288,841,2192
+opencv,qr-alnum-eclH-svg,qr,alnum,H,,,unsupported,no native SVG writer,0,0,,,,,,,
+opencv,qr-alnum-eclL,qr,alnum,L,,,ok,,15,5,1.0,4.5234,5.0376,1.2911,3.712,625,1678
+opencv,qr-alnum-eclL-svg,qr,alnum,L,,,unsupported,no native SVG writer,0,0,,,,,,,
+opencv,qr-alnum-eclM,qr,alnum,M,,,ok,,15,5,1.0,3.7916,4.487,1.085,3.6941,625,1722
+opencv,qr-alnum-eclM-svg,qr,alnum,M,,,unsupported,no native SVG writer,0,0,,,,,,,
+opencv,qr-alnum-eclQ,qr,alnum,Q,,,ok,,15,5,1.0,5.4414,4.8911,0.9153,3.7033,841,2120
+opencv,qr-alnum-eclQ-svg,qr,alnum,Q,,,unsupported,no native SVG writer,0,0,,,,,,,
+opencv,qr-base64_nc-eclM,qr,base64_near_capacity,M,,,ok,,15,5,1.0,248.42,250.5416,3.7371,246.1178,27225,54814
+opencv,qr-base64_nc-eclM-svg,qr,base64_near_capacity,M,,,unsupported,no native SVG writer,0,0,,,,,,,
+opencv,qr-bcbp-eclM,qr,bcbp,M,,,ok,,15,5,1.0,9.8986,8.7322,2.8812,5.4413,1369,3329
+opencv,qr-bcbp-eclM-svg,qr,bcbp,M,,,unsupported,no native SVG writer,0,0,,,,,,,
+opencv,qr-json_nc-eclM,qr,json_near_capacity,M,,,ok,,15,5,1.0,248.2158,250.1212,3.1249,247.0516,27225,54767
+opencv,qr-json_nc-eclM-svg,qr,json_near_capacity,M,,,unsupported,no native SVG writer,0,0,,,,,,,
+opencv,qr-kanji-eclM,qr,kanji,M,shift_jis,,ok,,15,5,1.0,10.0747,9.2911,3.2838,5.3689,1369,3249
+opencv,qr-kanji-eclM-auto,qr,kanji,M,,,ok,,15,5,1.0,9.904,9.2222,3.2716,5.4565,1369,3249
+opencv,qr-kanji-eclM-auto-svg,qr,kanji,M,,,unsupported,no native SVG writer,0,0,,,,,,,
+opencv,qr-kanji-eclM-svg,qr,kanji,M,shift_jis,,unsupported,no native SVG writer,0,0,,,,,,,
+opencv,qr-latin1-eclM,qr,latin1,M,iso-8859-1,,ok,,15,5,1.0,12.4324,13.4073,3.5556,9.6743,1681,3961
+opencv,qr-latin1-eclM-auto,qr,latin1,M,,,ok,,15,5,1.0,12.5228,13.4244,3.5533,9.8246,1681,3961
+opencv,qr-latin1-eclM-auto-svg,qr,latin1,M,,,unsupported,no native SVG writer,0,0,,,,,,,
+opencv,qr-latin1-eclM-svg,qr,latin1,M,iso-8859-1,,unsupported,no native SVG writer,0,0,,,,,,,
+opencv,qr-latin1_ambiguous-eclM,qr,latin1_ambiguous,M,iso-8859-1,,ok,,15,5,1.0,7.7337,10.7903,4.6045,7.3814,1089,2669
+opencv,qr-latin1_ambiguous-eclM-auto,qr,latin1_ambiguous,M,,,ok,,15,5,1.0,7.6238,10.8312,4.603,7.4193,1089,2669
+opencv,qr-latin1_ambiguous-eclM-auto-svg,qr,latin1_ambiguous,M,,,unsupported,no native SVG writer,0,0,,,,,,,
+opencv,qr-latin1_ambiguous-eclM-svg,qr,latin1_ambiguous,M,iso-8859-1,,unsupported,no native SVG writer,0,0,,,,,,,
+opencv,qr-mixed_modes-eclM,qr,mixed_modes,M,,,ok,,15,5,1.0,13.7218,15.4793,4.4279,9.8408,1681,3885
+opencv,qr-mixed_modes-eclM-svg,qr,mixed_modes,M,,,unsupported,no native SVG writer,0,0,,,,,,,
+opencv,qr-near_capacity-eclH,qr,near_capacity,H,,,ok,,15,5,1.0,249.9746,252.1245,4.2399,245.724,27225,54810
+opencv,qr-near_capacity-eclH-svg,qr,near_capacity,H,,,unsupported,no native SVG writer,0,0,,,,,,,
+opencv,qr-near_capacity-eclL,qr,near_capacity,L,,,ok,,15,5,1.0,252.0241,250.4665,3.1542,246.434,27225,54360
+opencv,qr-near_capacity-eclL-svg,qr,near_capacity,L,,,unsupported,no native SVG writer,0,0,,,,,,,
+opencv,qr-near_capacity-eclM,qr,near_capacity,M,,,ok,,15,5,1.0,249.2937,250.791,3.8245,246.9366,27225,54502
+opencv,qr-near_capacity-eclM-svg,qr,near_capacity,M,,,unsupported,no native SVG writer,0,0,,,,,,,
+opencv,qr-near_capacity-eclQ,qr,near_capacity,Q,,,ok,,15,5,1.0,251.2142,253.5443,5.5136,248.1729,27225,54479
+opencv,qr-near_capacity-eclQ-svg,qr,near_capacity,Q,,,unsupported,no native SVG writer,0,0,,,,,,,
+opencv,qr-numeric_long-eclM,qr,numeric_long,M,,,ok,,15,5,1.0,14.543,14.1306,4.1394,10.1008,1089,2700
+opencv,qr-numeric_long-eclM-svg,qr,numeric_long,M,,,unsupported,no native SVG writer,0,0,,,,,,,
+opencv,qr-numeric_short-eclM,qr,numeric_short,M,,,ok,,15,5,1.0,4.618,4.7195,1.4007,3.211,441,1255
+opencv,qr-numeric_short-eclM-svg,qr,numeric_short,M,,,unsupported,no native SVG writer,0,0,,,,,,,
+opencv,qr-text_para-eclM,qr,text_para,M,,,ok,,15,5,1.0,40.6246,43.2127,11.1422,25.7603,4761,10253
+opencv,qr-text_para-eclM-svg,qr,text_para,M,,,unsupported,no native SVG writer,0,0,,,,,,,
+opencv,qr-url-eclM,qr,url,M,,,ok,,15,5,1.0,9.9503,9.9612,0.2679,9.7396,1369,3302
+opencv,qr-url-eclM-svg,qr,url,M,,,unsupported,no native SVG writer,0,0,,,,,,,
+opencv,qr-url_nc-eclM,qr,url_near_capacity,M,,,ok,,15,5,1.0,249.8241,256.5994,14.1842,245.2337,27225,54767
+opencv,qr-url_nc-eclM-svg,qr,url_near_capacity,M,,,unsupported,no native SVG writer,0,0,,,,,,,
+opencv,qr-utf8-eclM,qr,utf8,M,utf-8,,ok,,15,5,1.0,7.4525,6.7671,1.0552,5.4136,1089,2677
+opencv,qr-utf8-eclM-auto,qr,utf8,M,,,ok,,15,5,1.0,7.4559,6.7291,1.0294,5.4454,1089,2677
+opencv,qr-utf8-eclM-auto-svg,qr,utf8,M,,,unsupported,no native SVG writer,0,0,,,,,,,
+opencv,qr-utf8-eclM-svg,qr,utf8,M,utf-8,,unsupported,no native SVG writer,0,0,,,,,,,
+opencv,qr-xml_nc-eclM,qr,xml_near_capacity,M,,,ok,,15,5,1.0,248.2766,249.896,4.3388,245.0301,27225,54606
+opencv,qr-xml_nc-eclM-svg,qr,xml_near_capacity,M,,,unsupported,no native SVG writer,0,0,,,,,,,
+pdf417gen,pdf-alnum-ecl2,pdf417,alnum,2,,,ok,,15,5,1.0,1.4711,1.4454,0.477,0.7287,3078,920
+pdf417gen,pdf-alnum-ecl2-svg,pdf417,alnum,2,,,ok,,15,5,1.0,1.119,1.1311,0.1644,0.934,3078,24584
+pdf417gen,pdf-alnum-ecl5,pdf417,alnum,5,,,ok,,15,5,1.0,2.2443,2.6277,0.9979,1.7887,8208,2147
+pdf417gen,pdf-alnum-ecl5-svg,pdf417,alnum,5,,,ok,,15,5,1.0,2.9971,3.0019,0.2297,2.7092,8208,65771
+pdf417gen,pdf-alnum-ecl8,pdf417,alnum,8,,,ok,ValueError: Generated bar code has 91 rows. Maximum is 90 rows. Try increasing column count.,6,2,0.4,11.0718,12.7776,4.0602,10.7163,46170.0,11256.5
+pdf417gen,pdf-alnum-ecl8-svg,pdf417,alnum,8,,,ok,ValueError: Generated bar code has 91 rows. Maximum is 90 rows. Try increasing column count.,6,2,0.4,18.8514,19.0391,2.0956,17.1454,46170.0,374003.0
+pdf417gen,pdf-base64_nc-ecl5,pdf417,base64_near_capacity,5,,,encode_error,ValueError: Generated bar code has 143 rows. Maximum is 90 rows. Try increasing column count.,0,0,0.0,,,,,,
+pdf417gen,pdf-base64_nc-ecl5-svg,pdf417,base64_near_capacity,5,,,encode_error,ValueError: Generated bar code has 143 rows. Maximum is 90 rows. Try increasing column count.,0,0,0.0,,,,,,
+pdf417gen,pdf-bcbp-ecl2,pdf417,bcbp,2,,,ok,,15,5,1.0,1.3315,1.34,0.2891,1.0124,5643,1545
+pdf417gen,pdf-bcbp-ecl2-svg,pdf417,bcbp,2,,,ok,,15,5,1.0,2.0425,2.0596,0.5095,1.517,5643,45102
+pdf417gen,pdf-json_nc-ecl5,pdf417,json_near_capacity,5,,,encode_error,ValueError: Generated bar code has 113 rows. Maximum is 90 rows. Try increasing column count.,0,0,0.0,,,,,,
+pdf417gen,pdf-json_nc-ecl5-svg,pdf417,json_near_capacity,5,,,encode_error,ValueError: Generated bar code has 113 rows. Maximum is 90 rows. Try increasing column count.,0,0,0.0,,,,,,
+pdf417gen,pdf-latin1-ecl2,pdf417,latin1,2,iso-8859-1,,ok,,15,5,1.0,1.4229,1.4559,0.3753,0.9171,6156,1650
+pdf417gen,pdf-latin1-ecl2-auto,pdf417,latin1,2,,,ok,,15,5,1.0,1.526,1.4871,0.4162,0.9039,6669,1762
+pdf417gen,pdf-latin1-ecl2-auto-svg,pdf417,latin1,2,,,ok,,15,5,1.0,2.2947,2.2891,0.7003,1.3061,6669,52066
+pdf417gen,pdf-latin1-ecl2-svg,pdf417,latin1,2,iso-8859-1,,ok,,15,5,1.0,2.1632,2.2137,0.6412,1.288,6156,48313
+pdf417gen,pdf-latin1_ambiguous-ecl2,pdf417,latin1_ambiguous,2,iso-8859-1,,ok,,15,5,1.0,2.0991,2.1509,0.2038,1.8149,9234,2389
+pdf417gen,pdf-latin1_ambiguous-ecl2-auto,pdf417,latin1_ambiguous,2,,,ok,,15,5,1.0,2.4267,2.4364,0.2996,1.9826,10773,2766
+pdf417gen,pdf-latin1_ambiguous-ecl2-auto-svg,pdf417,latin1_ambiguous,2,,,ok,,15,5,1.0,3.7939,3.8479,0.4631,3.1227,10773,85834
+pdf417gen,pdf-latin1_ambiguous-ecl2-svg,pdf417,latin1_ambiguous,2,iso-8859-1,,ok,,15,5,1.0,3.2521,3.3419,0.3933,2.7773,9234,73296
+pdf417gen,pdf-lower_text-ecl2,pdf417,lower_text,2,,,ok,,15,5,1.0,0.7881,0.8043,0.0408,0.7648,3078,921
+pdf417gen,pdf-lower_text-ecl2-svg,pdf417,lower_text,2,,,ok,,15,5,1.0,1.1385,1.1507,0.065,1.0757,3078,25302
+pdf417gen,pdf-mixed_modes-ecl2,pdf417,mixed_modes,2,,,ok,,15,5,1.0,1.6702,1.6468,0.2949,1.1676,7182,1915
+pdf417gen,pdf-mixed_modes-ecl2-svg,pdf417,mixed_modes,2,,,ok,,15,5,1.0,2.5747,2.508,0.4268,1.7895,7182,58633
+pdf417gen,pdf-near_capacity-ecl5,pdf417,near_capacity,5,,,ok,,15,5,1.0,11.7741,11.9417,0.4512,11.4468,45144,10938
+pdf417gen,pdf-near_capacity-ecl5-svg,pdf417,near_capacity,5,,,ok,,15,5,1.0,17.8872,18.7715,1.8624,17.6522,45144,362391
+pdf417gen,pdf-numeric_long-ecl2,pdf417,numeric_long,2,,,ok,,15,5,1.0,2.3835,2.4418,0.3111,1.6411,4617,1278
+pdf417gen,pdf-numeric_long-ecl2-svg,pdf417,numeric_long,2,,,ok,,15,5,1.0,1.6934,1.7089,0.161,1.4751,4617,36946
+pdf417gen,pdf-text_para-ecl2,pdf417,text_para,2,,,ok,,15,5,1.0,2.5449,2.8628,0.6759,2.2437,11799,2985
+pdf417gen,pdf-text_para-ecl2-cols12,pdf417,text_para,2,,12,ok,,15,5,1.0,2.3954,2.4668,0.3091,2.1914,10647,2760
+pdf417gen,pdf-text_para-ecl2-cols12-svg,pdf417,text_para,2,,12,ok,,15,5,1.0,3.9043,4.6787,1.7332,3.3737,10647,82174
+pdf417gen,pdf-text_para-ecl2-cols6,pdf417,text_para,2,,6,ok,,15,5,1.0,2.7627,3.2155,0.9089,2.2234,12825,3234
+pdf417gen,pdf-text_para-ecl2-cols6-svg,pdf417,text_para,2,,6,ok,,15,5,1.0,4.4002,5.2103,1.5232,3.4954,12825,101889
+pdf417gen,pdf-text_para-ecl2-svg,pdf417,text_para,2,,,ok,,15,5,1.0,4.1909,4.5909,1.0705,3.4961,11799,94223
+pdf417gen,pdf-upper_c40-ecl2,pdf417,upper_c40,2,,,ok,,15,5,1.0,0.9299,1.0244,0.2844,0.9037,3591,1042
+pdf417gen,pdf-upper_c40-ecl2-svg,pdf417,upper_c40,2,,,ok,,15,5,1.0,1.3512,1.3843,0.0827,1.2764,3591,29371
+pdf417gen,pdf-url-ecl2,pdf417,url,2,,,ok,,15,5,1.0,1.1968,1.2554,0.2764,0.9643,4617,1285
+pdf417gen,pdf-url-ecl2-svg,pdf417,url,2,,,ok,,15,5,1.0,1.7082,1.7546,0.146,1.4984,4617,37981
+pdf417gen,pdf-url_nc-ecl5,pdf417,url_near_capacity,5,,,encode_error,ValueError: Generated bar code has 122 rows. Maximum is 90 rows. Try increasing column count.,0,0,0.0,,,,,,
+pdf417gen,pdf-url_nc-ecl5-svg,pdf417,url_near_capacity,5,,,encode_error,ValueError: Generated bar code has 122 rows. Maximum is 90 rows. Try increasing column count.,0,0,0.0,,,,,,
+pdf417gen,pdf-utf8-ecl2,pdf417,utf8,2,utf-8,,ok,,15,5,1.0,1.1174,1.1278,0.0767,1.0008,4617,1277
+pdf417gen,pdf-utf8-ecl2-auto,pdf417,utf8,2,,,ok,,15,5,1.0,1.1127,1.1303,0.0739,0.9962,4617,1277
+pdf417gen,pdf-utf8-ecl2-auto-svg,pdf417,utf8,2,,,ok,,15,5,1.0,1.7413,1.7112,0.1335,1.4621,4617,37801
+pdf417gen,pdf-utf8-ecl2-svg,pdf417,utf8,2,utf-8,,ok,,15,5,1.0,1.715,1.7203,0.148,1.4836,4617,37801
+pdf417gen,pdf-xml_nc-ecl5,pdf417,xml_near_capacity,5,,,encode_error,ValueError: Generated bar code has 119 rows. Maximum is 90 rows. Try increasing column count.,0,0,0.0,,,,,,
+pdf417gen,pdf-xml_nc-ecl5-svg,pdf417,xml_near_capacity,5,,,encode_error,ValueError: Generated bar code has 119 rows. Maximum is 90 rows. Try increasing column count.,0,0,0.0,,,,,,
+ppfdm,dm-alnum,datamatrix,alnum,,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+ppfdm,dm-alnum-svg,datamatrix,alnum,,,,ok,,15,5,1.0,0.5093,0.5482,0.1167,0.4147,576,1304
+ppfdm,dm-base64_nc,datamatrix,base64_near_capacity,,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+ppfdm,dm-base64_nc-svg,datamatrix,base64_near_capacity,,,,ok,,15,5,1.0,19.5306,20.679,4.4313,19.243,17424,27731
+ppfdm,dm-bcbp,datamatrix,bcbp,,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+ppfdm,dm-bcbp-svg,datamatrix,bcbp,,,,ok,,15,5,1.0,0.6216,0.8203,0.4159,0.6045,676,1523
+ppfdm,dm-edifact_charset,datamatrix,edifact_charset,,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+ppfdm,dm-edifact_charset-svg,datamatrix,edifact_charset,,,,ok,,15,5,1.0,0.8341,0.8008,0.2023,0.5946,676,1588
+ppfdm,dm-json_nc,datamatrix,json_near_capacity,,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+ppfdm,dm-json_nc-svg,datamatrix,json_near_capacity,,,,ok,,15,5,1.0,19.6755,19.9215,0.597,19.4721,17424,27572
+ppfdm,dm-latin1,datamatrix,latin1,,iso-8859-1,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+ppfdm,dm-latin1-auto,datamatrix,latin1,,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+ppfdm,dm-latin1-auto-svg,datamatrix,latin1,,,,unsupported,cannot take non-ASCII text without a declared charset,0,0,,,,,,,
+ppfdm,dm-latin1-svg,datamatrix,latin1,,iso-8859-1,,unsupported,no charset/ECI support for 'iso-8859-1' payloads,0,0,,,,,,,
+ppfdm,dm-latin1_ambiguous,datamatrix,latin1_ambiguous,,iso-8859-1,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+ppfdm,dm-latin1_ambiguous-auto,datamatrix,latin1_ambiguous,,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+ppfdm,dm-latin1_ambiguous-auto-svg,datamatrix,latin1_ambiguous,,,,unsupported,cannot take non-ASCII text without a declared charset,0,0,,,,,,,
+ppfdm,dm-latin1_ambiguous-svg,datamatrix,latin1_ambiguous,,iso-8859-1,,unsupported,no charset/ECI support for 'iso-8859-1' payloads,0,0,,,,,,,
+ppfdm,dm-lower_text,datamatrix,lower_text,,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+ppfdm,dm-lower_text-svg,datamatrix,lower_text,,,,ok,,15,5,1.0,0.6031,0.64,0.1178,0.4986,676,1462
+ppfdm,dm-mixed_modes,datamatrix,mixed_modes,,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+ppfdm,dm-mixed_modes-svg,datamatrix,mixed_modes,,,,ok,,15,5,1.0,1.6394,1.8256,0.5655,1.1573,1600,3158
+ppfdm,dm-near_capacity,datamatrix,near_capacity,,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+ppfdm,dm-near_capacity-svg,datamatrix,near_capacity,,,,ok,,15,5,1.0,17.5137,19.0135,3.8049,17.1247,14400,23272
+ppfdm,dm-numeric_even,datamatrix,numeric_even,,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+ppfdm,dm-numeric_even-svg,datamatrix,numeric_even,,,,ok,,15,5,1.0,0.4064,0.4271,0.1212,0.2902,400,1084
+ppfdm,dm-numeric_long,datamatrix,numeric_long,,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+ppfdm,dm-numeric_long-svg,datamatrix,numeric_long,,,,ok,,15,5,1.0,1.8198,1.9565,0.6755,0.9313,1296,2578
+ppfdm,dm-numeric_odd,datamatrix,numeric_odd,,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+ppfdm,dm-numeric_odd-svg,datamatrix,numeric_odd,,,,ok,,15,5,1.0,0.3586,0.3673,0.1101,0.2817,324,932
+ppfdm,dm-numeric_prefix,datamatrix,numeric_prefix,,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+ppfdm,dm-numeric_prefix-svg,datamatrix,numeric_prefix,,,,ok,,15,5,1.0,0.2494,0.26,0.0414,0.1963,256,810
+ppfdm,dm-numeric_short,datamatrix,numeric_short,,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+ppfdm,dm-numeric_short-svg,datamatrix,numeric_short,,,,ok,,15,5,1.0,0.3229,0.3023,0.1081,0.1478,144,614
+ppfdm,dm-numeric_suffix,datamatrix,numeric_suffix,,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+ppfdm,dm-numeric_suffix-svg,datamatrix,numeric_suffix,,,,ok,,15,5,1.0,0.2408,0.2549,0.0469,0.1868,256,840
+ppfdm,dm-text_para,datamatrix,text_para,,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+ppfdm,dm-text_para-svg,datamatrix,text_para,,,,ok,,15,5,1.0,3.937,3.8945,1.2416,2.6527,2704,4888
+ppfdm,dm-upper_c40,datamatrix,upper_c40,,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+ppfdm,dm-upper_c40-svg,datamatrix,upper_c40,,,,ok,,15,5,1.0,0.6124,0.6318,0.1361,0.4311,676,1492
+ppfdm,dm-url,datamatrix,url,,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+ppfdm,dm-url-svg,datamatrix,url,,,,ok,,15,5,1.0,1.1599,1.127,0.255,0.8454,1024,2118
+ppfdm,dm-url_nc,datamatrix,url_near_capacity,,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+ppfdm,dm-url_nc-svg,datamatrix,url_near_capacity,,,,ok,,15,5,1.0,19.5295,19.6996,0.5266,19.1025,17424,27265
+ppfdm,dm-utf8,datamatrix,utf8,,utf-8,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+ppfdm,dm-utf8-auto,datamatrix,utf8,,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+ppfdm,dm-utf8-auto-svg,datamatrix,utf8,,,,unsupported,cannot take non-ASCII text without a declared charset,0,0,,,,,,,
+ppfdm,dm-utf8-svg,datamatrix,utf8,,utf-8,,unsupported,no charset/ECI support for 'utf-8' payloads,0,0,,,,,,,
+ppfdm,dm-x12_charset,datamatrix,x12_charset,,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+ppfdm,dm-x12_charset-svg,datamatrix,x12_charset,,,,ok,,15,5,1.0,0.6348,0.7072,0.1135,0.6157,676,1475
+ppfdm,dm-xml_nc,datamatrix,xml_near_capacity,,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+ppfdm,dm-xml_nc-svg,datamatrix,xml_near_capacity,,,,ok,,15,5,1.0,19.68,19.7663,0.2762,19.381,17424,27767
+ppfdm,dmr-alnum,datamatrix_rect,alnum,,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+ppfdm,dmr-alnum-svg,datamatrix_rect,alnum,,,,ok,,15,5,1.0,0.6401,0.5782,0.0869,0.4651,768,1531
+ppfdm,dmr-lower_text,datamatrix_rect,lower_text,,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+ppfdm,dmr-lower_text-svg,datamatrix_rect,lower_text,,,,ok,,15,5,1.0,0.645,0.6608,0.0499,0.6254,768,1555
+ppfdm,dmr-numeric_short,datamatrix_rect,numeric_short,,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+ppfdm,dmr-numeric_short-svg,datamatrix_rect,numeric_short,,,,ok,,15,5,1.0,0.1642,0.1733,0.0267,0.1458,144,598
+ppfdm,dmr-upper_c40,datamatrix_rect,upper_c40,,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+ppfdm,dmr-upper_c40-svg,datamatrix_rect,upper_c40,,,,ok,,15,5,1.0,0.6536,0.6272,0.0651,0.4973,768,1531
+ppfdm,dmr-x12_charset,datamatrix_rect,x12_charset,,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+ppfdm,dmr-x12_charset-svg,datamatrix_rect,x12_charset,,,,ok,,15,5,1.0,0.6567,0.6327,0.0707,0.4953,768,1560
+pylibdmtx,dm-alnum,datamatrix,alnum,,,,ok,,15,5,1.0,0.5319,0.6576,0.2791,0.3787,576,761
+pylibdmtx,dm-alnum-svg,datamatrix,alnum,,,,unsupported,no native SVG writer,0,0,,,,,,,
+pylibdmtx,dm-base64_nc,datamatrix,base64_near_capacity,,,,ok,,15,5,1.0,12.1956,12.2428,0.3059,11.9286,17424,10651
+pylibdmtx,dm-base64_nc-svg,datamatrix,base64_near_capacity,,,,unsupported,no native SVG writer,0,0,,,,,,,
+pylibdmtx,dm-bcbp,datamatrix,bcbp,,,,ok,,15,5,1.0,0.792,0.8709,0.1854,0.7506,1024,1068
+pylibdmtx,dm-bcbp-svg,datamatrix,bcbp,,,,unsupported,no native SVG writer,0,0,,,,,,,
+pylibdmtx,dm-edifact_charset,datamatrix,edifact_charset,,,,ok,,15,5,1.0,0.7637,0.9244,0.2684,0.7186,1024,1064
+pylibdmtx,dm-edifact_charset-svg,datamatrix,edifact_charset,,,,unsupported,no native SVG writer,0,0,,,,,,,
+pylibdmtx,dm-json_nc,datamatrix,json_near_capacity,,,,ok,,15,5,1.0,12.0431,12.1392,0.4105,11.7778,17424,10267
+pylibdmtx,dm-json_nc-svg,datamatrix,json_near_capacity,,,,unsupported,no native SVG writer,0,0,,,,,,,
+pylibdmtx,dm-latin1,datamatrix,latin1,,iso-8859-1,,unsupported,no charset/ECI support for 'iso-8859-1' payloads,0,0,,,,,,,
+pylibdmtx,dm-latin1-auto,datamatrix,latin1,,,,unsupported,cannot take non-ASCII text without a declared charset,0,0,,,,,,,
+pylibdmtx,dm-latin1-auto-svg,datamatrix,latin1,,,,unsupported,no native SVG writer,0,0,,,,,,,
+pylibdmtx,dm-latin1-svg,datamatrix,latin1,,iso-8859-1,,unsupported,no native SVG writer,0,0,,,,,,,
+pylibdmtx,dm-latin1_ambiguous,datamatrix,latin1_ambiguous,,iso-8859-1,,unsupported,no charset/ECI support for 'iso-8859-1' payloads,0,0,,,,,,,
+pylibdmtx,dm-latin1_ambiguous-auto,datamatrix,latin1_ambiguous,,,,unsupported,cannot take non-ASCII text without a declared charset,0,0,,,,,,,
+pylibdmtx,dm-latin1_ambiguous-auto-svg,datamatrix,latin1_ambiguous,,,,unsupported,no native SVG writer,0,0,,,,,,,
+pylibdmtx,dm-latin1_ambiguous-svg,datamatrix,latin1_ambiguous,,iso-8859-1,,unsupported,no native SVG writer,0,0,,,,,,,
+pylibdmtx,dm-lower_text,datamatrix,lower_text,,,,ok,,15,5,1.0,0.7658,0.8907,0.2082,0.7357,1024,1060
+pylibdmtx,dm-lower_text-svg,datamatrix,lower_text,,,,unsupported,no native SVG writer,0,0,,,,,,,
+pylibdmtx,dm-mixed_modes,datamatrix,mixed_modes,,,,ok,,15,5,1.0,1.7469,1.8067,0.6693,0.9619,1600,1483
+pylibdmtx,dm-mixed_modes-svg,datamatrix,mixed_modes,,,,unsupported,no native SVG writer,0,0,,,,,,,
+pylibdmtx,dm-near_capacity,datamatrix,near_capacity,,,,ok,,15,5,1.0,14.3278,14.6662,1.2712,13.7866,20736,12357
+pylibdmtx,dm-near_capacity-svg,datamatrix,near_capacity,,,,unsupported,no native SVG writer,0,0,,,,,,,
+pylibdmtx,dm-numeric_even,datamatrix,numeric_even,,,,ok,,15,5,1.0,0.4296,0.5186,0.2045,0.3002,400,604
+pylibdmtx,dm-numeric_even-svg,datamatrix,numeric_even,,,,unsupported,no native SVG writer,0,0,,,,,,,
+pylibdmtx,dm-numeric_long,datamatrix,numeric_long,,,,ok,,15,5,1.0,2.0455,1.9228,0.3204,0.9703,1296,1270
+pylibdmtx,dm-numeric_long-svg,datamatrix,numeric_long,,,,unsupported,no native SVG writer,0,0,,,,,,,
+pylibdmtx,dm-numeric_odd,datamatrix,numeric_odd,,,,ok,,15,5,1.0,0.308,0.4261,0.1723,0.2947,324,534
+pylibdmtx,dm-numeric_odd-svg,datamatrix,numeric_odd,,,,unsupported,no native SVG writer,0,0,,,,,,,
+pylibdmtx,dm-numeric_prefix,datamatrix,numeric_prefix,,,,ok,,15,5,1.0,0.2672,0.3516,0.1402,0.2205,256,468
+pylibdmtx,dm-numeric_prefix-svg,datamatrix,numeric_prefix,,,,unsupported,no native SVG writer,0,0,,,,,,,
+pylibdmtx,dm-numeric_short,datamatrix,numeric_short,,,,ok,,15,5,1.0,0.4255,0.4693,0.1024,0.3528,144,326
+pylibdmtx,dm-numeric_short-svg,datamatrix,numeric_short,,,,unsupported,no native SVG writer,0,0,,,,,,,
+pylibdmtx,dm-numeric_suffix,datamatrix,numeric_suffix,,,,ok,,15,5,1.0,0.2623,0.3411,0.1328,0.2141,256,466
+pylibdmtx,dm-numeric_suffix-svg,datamatrix,numeric_suffix,,,,unsupported,no native SVG writer,0,0,,,,,,,
+pylibdmtx,dm-text_para,datamatrix,text_para,,,,ok,,15,5,1.0,3.9642,4.6001,1.7784,2.7534,5184,3640
+pylibdmtx,dm-text_para-svg,datamatrix,text_para,,,,unsupported,no native SVG writer,0,0,,,,,,,
+pylibdmtx,dm-upper_c40,datamatrix,upper_c40,,,,ok,,15,5,1.0,0.7862,0.9547,0.4164,0.5329,1024,1050
+pylibdmtx,dm-upper_c40-svg,datamatrix,upper_c40,,,,unsupported,no native SVG writer,0,0,,,,,,,
+pylibdmtx,dm-url,datamatrix,url,,,,ok,,15,5,1.0,1.3243,1.4068,0.4512,0.8267,1296,1235
+pylibdmtx,dm-url-svg,datamatrix,url,,,,unsupported,no native SVG writer,0,0,,,,,,,
+pylibdmtx,dm-url_nc,datamatrix,url_near_capacity,,,,ok,,15,5,1.0,11.938,11.9828,0.198,11.6948,17424,10132
+pylibdmtx,dm-url_nc-svg,datamatrix,url_near_capacity,,,,unsupported,no native SVG writer,0,0,,,,,,,
+pylibdmtx,dm-utf8,datamatrix,utf8,,utf-8,,unsupported,no charset/ECI support for 'utf-8' payloads,0,0,,,,,,,
+pylibdmtx,dm-utf8-auto,datamatrix,utf8,,,,unsupported,cannot take non-ASCII text without a declared charset,0,0,,,,,,,
+pylibdmtx,dm-utf8-auto-svg,datamatrix,utf8,,,,unsupported,no native SVG writer,0,0,,,,,,,
+pylibdmtx,dm-utf8-svg,datamatrix,utf8,,utf-8,,unsupported,no native SVG writer,0,0,,,,,,,
+pylibdmtx,dm-x12_charset,datamatrix,x12_charset,,,,ok,,15,5,1.0,1.0721,1.1723,0.4268,0.7148,1024,1061
+pylibdmtx,dm-x12_charset-svg,datamatrix,x12_charset,,,,unsupported,no native SVG writer,0,0,,,,,,,
+pylibdmtx,dm-xml_nc,datamatrix,xml_near_capacity,,,,ok,,15,5,1.0,12.0577,12.0261,0.1637,11.7216,17424,10266
+pylibdmtx,dm-xml_nc-svg,datamatrix,xml_near_capacity,,,,unsupported,no native SVG writer,0,0,,,,,,,
+pylibdmtx,dmr-alnum,datamatrix_rect,alnum,,,,ok,,15,5,1.0,0.6049,0.5628,0.0747,0.4518,768,729
+pylibdmtx,dmr-alnum-svg,datamatrix_rect,alnum,,,,unsupported,no native SVG writer,0,0,,,,,,,
+pylibdmtx,dmr-lower_text,datamatrix_rect,lower_text,,,,ok,"PyLibDMTXError: Could not encode data, possibly because the image is not large enough to contain the data",9,3,0.6,0.6245,0.6229,0.0113,0.606,768,736
+pylibdmtx,dmr-lower_text-svg,datamatrix_rect,lower_text,,,,unsupported,no native SVG writer,0,0,,,,,,,
+pylibdmtx,dmr-numeric_short,datamatrix_rect,numeric_short,,,,ok,,15,5,1.0,0.2041,0.2099,0.0285,0.1722,144,324
+pylibdmtx,dmr-numeric_short-svg,datamatrix_rect,numeric_short,,,,unsupported,no native SVG writer,0,0,,,,,,,
+pylibdmtx,dmr-upper_c40,datamatrix_rect,upper_c40,,,,ok,"PyLibDMTXError: Could not encode data, possibly because the image is not large enough to contain the data",9,3,0.6,0.6066,0.6181,0.0231,0.6029,768,741
+pylibdmtx,dmr-upper_c40-svg,datamatrix_rect,upper_c40,,,,unsupported,no native SVG writer,0,0,,,,,,,
+pylibdmtx,dmr-x12_charset,datamatrix_rect,x12_charset,,,,ok,"PyLibDMTXError: Could not encode data, possibly because the image is not large enough to contain the data",9,3,0.6,0.63,0.6572,0.0938,0.6013,768,737
+pylibdmtx,dmr-x12_charset-svg,datamatrix_rect,x12_charset,,,,unsupported,no native SVG writer,0,0,,,,,,,
+pystrich,az-alnum-ecc10,aztec,alnum,10,,,ok,,15,5,1.0,0.783,0.7693,0.0691,0.6753,529,258
+pystrich,az-alnum-ecc10-svg,aztec,alnum,10,,,ok,,15,5,1.0,0.7192,0.7006,0.0691,0.6025,529,5724
+pystrich,az-alnum-ecc23,aztec,alnum,23,,,ok,,15,5,1.0,0.6672,0.6267,0.0844,0.5079,529,256
+pystrich,az-alnum-ecc23-svg,aztec,alnum,23,,,ok,,15,5,1.0,0.557,0.5576,0.063,0.4689,529,5809
+pystrich,az-alnum-ecc50,aztec,alnum,50,,,ok,,15,5,1.0,0.8159,0.9362,0.2904,0.607,729,303
+pystrich,az-alnum-ecc50-svg,aztec,alnum,50,,,ok,,15,5,1.0,0.6579,0.7415,0.2263,0.4711,729,7898
+pystrich,az-base64_nc-ecc23,aztec,base64_near_capacity,23,,,ok,,15,5,1.0,60.6347,63.0099,4.8075,56.8076,19321,3595
+pystrich,az-base64_nc-ecc23-svg,aztec,base64_near_capacity,23,,,ok,,15,5,1.0,37.8069,35.4232,4.109,30.0635,19321,227891
+pystrich,az-bcbp-ecc23,aztec,bcbp,23,,,ok,,15,5,1.0,1.5763,1.6235,0.43,1.0102,961,354
+pystrich,az-bcbp-ecc23-svg,aztec,bcbp,23,,,ok,,15,5,1.0,1.5227,1.5759,0.4085,0.9697,961,10583
+pystrich,az-json_nc-ecc23,aztec,json_near_capacity,23,,,ok,,15,5,1.0,43.5533,46.3911,8.1418,36.9925,17161,3162
+pystrich,az-json_nc-ecc23-svg,aztec,json_near_capacity,23,,,ok,,15,5,1.0,28.9742,32.2218,4.334,28.3977,17161,188962
+pystrich,az-latin1-ecc23,aztec,latin1,23,iso-8859-1,,ok,,15,5,1.0,1.3018,1.2812,0.395,0.7739,961,345
+pystrich,az-latin1-ecc23-auto,aztec,latin1,23,,,ok,,15,5,1.0,1.2191,1.1553,0.349,0.6733,961,345
+pystrich,az-latin1-ecc23-auto-svg,aztec,latin1,23,,,ok,,15,5,1.0,1.2121,1.1394,0.3557,0.6289,961,10339
+pystrich,az-latin1-ecc23-svg,aztec,latin1,23,iso-8859-1,,ok,,15,5,1.0,1.2268,1.1802,0.3785,0.6875,961,10339
+pystrich,az-latin1_ambiguous-ecc23,aztec,latin1_ambiguous,23,iso-8859-1,,ok,,15,5,1.0,1.5468,1.5565,0.5428,0.9155,1369,416
+pystrich,az-latin1_ambiguous-ecc23-auto,aztec,latin1_ambiguous,23,,,ok,,15,5,1.0,1.4325,1.379,0.4375,0.8345,1369,416
+pystrich,az-latin1_ambiguous-ecc23-auto-svg,aztec,latin1_ambiguous,23,,,ok,,15,5,1.0,1.4085,1.343,0.4406,0.804,1369,16357
+pystrich,az-latin1_ambiguous-ecc23-svg,aztec,latin1_ambiguous,23,iso-8859-1,,ok,,15,5,1.0,1.4313,1.3535,0.4471,0.8372,1369,16357
+pystrich,az-lower_text-ecc23,aztec,lower_text,23,,,ok,,15,5,1.0,0.7932,0.8176,0.0709,0.7132,529,254
+pystrich,az-lower_text-ecc23-svg,aztec,lower_text,23,,,ok,,15,5,1.0,0.7229,0.7341,0.0699,0.6236,529,6271
+pystrich,az-mixed_modes-ecc23,aztec,mixed_modes,23,,,ok,,15,5,1.0,1.5326,1.6313,0.1904,1.411,961,356
+pystrich,az-mixed_modes-ecc23-svg,aztec,mixed_modes,23,,,ok,,15,5,1.0,1.5152,1.5545,0.1679,1.3626,961,10968
+pystrich,az-near_capacity-ecc23,aztec,near_capacity,23,,,ok,,15,5,1.0,38.3449,39.5841,4.3038,33.0271,12769,2414
+pystrich,az-near_capacity-ecc23-svg,aztec,near_capacity,23,,,ok,,15,5,1.0,26.4043,28.3845,3.9905,24.3156,12769,147532
+pystrich,az-numeric_long-ecc23,aztec,numeric_long,23,,,ok,,15,5,1.0,1.8229,1.9437,0.3838,1.4563,961,351
+pystrich,az-numeric_long-ecc23-svg,aztec,numeric_long,23,,,ok,,15,5,1.0,1.8596,3.1308,2.9289,1.4111,961,10847
+pystrich,az-numeric_short-ecc23,aztec,numeric_short,23,,,ok,,15,5,1.0,0.2852,0.2852,0.026,0.244,225,179
+pystrich,az-numeric_short-ecc23-svg,aztec,numeric_short,23,,,ok,,15,5,1.0,0.2427,0.2433,0.0465,0.1894,225,2571
+pystrich,az-text_para-ecc23,aztec,text_para,23,,,ok,,15,5,1.0,9.942,9.5382,1.6819,7.0791,3721,862
+pystrich,az-text_para-ecc23-svg,aztec,text_para,23,,,ok,,15,5,1.0,6.8551,6.4452,1.4596,3.9121,3721,41027
+pystrich,az-tiny-ecc23,aztec,tiny,23,,,ok,,15,5,1.0,0.2239,0.2352,0.0268,0.2023,225,175
+pystrich,az-tiny-ecc23-svg,aztec,tiny,23,,,ok,,15,5,1.0,0.1802,0.1877,0.0303,0.1563,225,2489
+pystrich,az-upper_c40-ecc23,aztec,upper_c40,23,,,ok,,15,5,1.0,0.9665,0.9413,0.0955,0.7491,729,299
+pystrich,az-upper_c40-ecc23-svg,aztec,upper_c40,23,,,ok,,15,5,1.0,0.8279,0.8087,0.0705,0.6694,729,8313
+pystrich,az-url-ecc23,aztec,url,23,,,ok,,15,5,1.0,1.1528,1.2732,0.1926,1.0923,729,306
+pystrich,az-url-ecc23-svg,aztec,url,23,,,ok,,15,5,1.0,1.067,1.161,0.1848,0.9649,729,8198
+pystrich,az-url_nc-ecc23,aztec,url_near_capacity,23,,,ok,,15,5,1.0,55.0817,59.6466,7.0567,52.8788,18225,3379
+pystrich,az-url_nc-ecc23-svg,aztec,url_near_capacity,23,,,ok,,15,5,1.0,31.2554,33.6963,4.2623,29.4894,18225,207408
+pystrich,az-utf8-ecc23,aztec,utf8,23,utf-8,,ok,,15,5,1.0,0.6864,0.7414,0.3181,0.4286,529,244
+pystrich,az-utf8-ecc23-auto,aztec,utf8,23,,,ok,,15,5,1.0,0.6333,0.7107,0.2855,0.4283,529,244
+pystrich,az-utf8-ecc23-auto-svg,aztec,utf8,23,,,ok,,15,5,1.0,0.5994,0.6591,0.2879,0.3772,529,5814
+pystrich,az-utf8-ecc23-svg,aztec,utf8,23,utf-8,,ok,,15,5,1.0,0.5897,0.6561,0.2881,0.3812,529,5814
+pystrich,az-xml_nc-ecc23,aztec,xml_near_capacity,23,,,ok,,15,5,1.0,45.2558,42.7679,5.5155,34.532,15625,2983
+pystrich,az-xml_nc-ecc23-svg,aztec,xml_near_capacity,23,,,ok,,15,5,1.0,28.8793,31.7774,4.4838,27.7317,15625,174968
+pystrich,dm-alnum,datamatrix,alnum,,,,ok,,15,5,1.0,0.3593,0.4065,0.1037,0.2899,576,241
+pystrich,dm-alnum-svg,datamatrix,alnum,,,,ok,,15,5,1.0,0.2731,0.294,0.047,0.2333,576,6690
+pystrich,dm-base64_nc,datamatrix,base64_near_capacity,,,,ok,,15,5,1.0,7.6738,9.0881,3.072,7.4488,17424,3187
+pystrich,dm-base64_nc-svg,datamatrix,base64_near_capacity,,,,ok,,15,5,1.0,7.7391,9.3881,3.4565,7.629,17424,192800
+pystrich,dm-bcbp,datamatrix,bcbp,,,,ok,,15,5,1.0,0.4009,0.5259,0.2386,0.3742,676,260
+pystrich,dm-bcbp-svg,datamatrix,bcbp,,,,ok,,15,5,1.0,0.3911,0.5059,0.2256,0.3531,676,7757
+pystrich,dm-edifact_charset,datamatrix,edifact_charset,,,,ok,,15,5,1.0,0.3796,0.4151,0.0662,0.3418,676,273
+pystrich,dm-edifact_charset-svg,datamatrix,edifact_charset,,,,ok,,15,5,1.0,0.3463,0.3664,0.0478,0.3133,676,8014
+pystrich,dm-json_nc,datamatrix,json_near_capacity,,,,ok,,15,5,1.0,7.4424,9.0502,3.4114,7.2696,17424,3168
+pystrich,dm-json_nc-svg,datamatrix,json_near_capacity,,,,ok,,15,5,1.0,7.6414,9.2541,3.4138,7.4494,17424,193591
+pystrich,dm-latin1,datamatrix,latin1,,iso-8859-1,,ok,,15,5,1.0,0.5376,0.5277,0.0662,0.445,1296,372
+pystrich,dm-latin1-auto,datamatrix,latin1,,,,ok,,15,5,1.0,0.5046,0.5003,0.0639,0.4321,1296,372
+pystrich,dm-latin1-auto-svg,datamatrix,latin1,,,,ok,,15,5,1.0,0.5037,0.5077,0.0653,0.4205,1296,14457
+pystrich,dm-latin1-svg,datamatrix,latin1,,iso-8859-1,,ok,,15,5,1.0,0.5223,0.525,0.0653,0.4368,1296,14457
+pystrich,dm-latin1_ambiguous,datamatrix,latin1_ambiguous,,iso-8859-1,,ok,,15,5,1.0,0.431,0.4246,0.0626,0.3407,1024,324
+pystrich,dm-latin1_ambiguous-auto,datamatrix,latin1_ambiguous,,,,ok,,15,5,1.0,0.42,0.4165,0.066,0.3227,1024,324
+pystrich,dm-latin1_ambiguous-auto-svg,datamatrix,latin1_ambiguous,,,,ok,,15,5,1.0,0.4121,0.4161,0.0854,0.2975,1024,11855
+pystrich,dm-latin1_ambiguous-svg,datamatrix,latin1_ambiguous,,iso-8859-1,,ok,,15,5,1.0,0.4202,0.4149,0.0706,0.3105,1024,11855
+pystrich,dm-lower_text,datamatrix,lower_text,,,,ok,,15,5,1.0,0.3592,0.3597,0.0162,0.3347,676,248
+pystrich,dm-lower_text-svg,datamatrix,lower_text,,,,ok,,15,5,1.0,0.3223,0.3186,0.0215,0.2881,676,7547
+pystrich,dm-mixed_modes,datamatrix,mixed_modes,,,,ok,,15,5,1.0,0.8763,1.0073,0.4123,0.5988,1600,405
+pystrich,dm-mixed_modes-svg,datamatrix,mixed_modes,,,,ok,,15,5,1.0,0.7683,0.7649,0.206,0.5329,1600,17502
+pystrich,dm-near_capacity,datamatrix,near_capacity,,,,ok,,15,5,1.0,6.9238,8.5624,2.4947,6.7479,14400,2599
+pystrich,dm-near_capacity-svg,datamatrix,near_capacity,,,,ok,,15,5,1.0,7.1206,8.5286,2.9963,6.8903,14400,163256
+pystrich,dm-numeric_even,datamatrix,numeric_even,,,,ok,,15,5,1.0,0.3783,0.3837,0.0851,0.2508,400,201
+pystrich,dm-numeric_even-svg,datamatrix,numeric_even,,,,ok,,15,5,1.0,0.2575,0.2601,0.0407,0.1876,400,5020
+pystrich,dm-numeric_long,datamatrix,numeric_long,,,,ok,,15,5,1.0,0.8492,0.8954,0.1367,0.7523,1296,372
+pystrich,dm-numeric_long-svg,datamatrix,numeric_long,,,,ok,,15,5,1.0,0.7117,0.7155,0.0612,0.6246,1296,15184
+pystrich,dm-numeric_odd,datamatrix,numeric_odd,,,,ok,,15,5,1.0,0.2499,0.2595,0.0245,0.2357,324,192
+pystrich,dm-numeric_odd-svg,datamatrix,numeric_odd,,,,ok,,15,5,1.0,0.2015,0.2092,0.0198,0.1886,324,4008
+pystrich,dm-numeric_prefix,datamatrix,numeric_prefix,,,,ok,,15,5,1.0,0.211,0.2143,0.0234,0.1743,256,176
+pystrich,dm-numeric_prefix-svg,datamatrix,numeric_prefix,,,,ok,,15,5,1.0,0.1639,0.159,0.0145,0.1299,256,3201
+pystrich,dm-numeric_short,datamatrix,numeric_short,,,,ok,,15,5,1.0,0.1932,0.1901,0.0409,0.1433,144,144
+pystrich,dm-numeric_short-svg,datamatrix,numeric_short,,,,ok,,15,5,1.0,0.1169,0.1198,0.0151,0.1002,144,1928
+pystrich,dm-numeric_suffix,datamatrix,numeric_suffix,,,,ok,,15,5,1.0,0.2039,0.199,0.0163,0.1634,256,175
+pystrich,dm-numeric_suffix-svg,datamatrix,numeric_suffix,,,,ok,,15,5,1.0,0.1603,0.1562,0.0122,0.1329,256,3411
+pystrich,dm-text_para,datamatrix,text_para,,,,ok,,15,5,1.0,1.9542,2.1513,0.6144,1.3702,2704,642
+pystrich,dm-text_para-svg,datamatrix,text_para,,,,ok,,15,5,1.0,1.4196,1.7643,0.59,1.1436,2704,31116
+pystrich,dm-upper_c40,datamatrix,upper_c40,,,,ok,,15,5,1.0,0.4131,0.4042,0.0475,0.3145,676,262
+pystrich,dm-upper_c40-svg,datamatrix,upper_c40,,,,ok,,15,5,1.0,0.3503,0.3398,0.0503,0.2594,676,7754
+pystrich,dm-url,datamatrix,url,,,,ok,,15,5,1.0,0.4815,0.4975,0.0322,0.4459,1024,330
+pystrich,dm-url-svg,datamatrix,url,,,,ok,,15,5,1.0,0.4462,0.4518,0.0376,0.3995,1024,11935
+pystrich,dm-url_nc,datamatrix,url_near_capacity,,,,ok,,15,5,1.0,7.6208,9.0104,2.9415,7.4092,17424,3175
+pystrich,dm-url_nc-svg,datamatrix,url_near_capacity,,,,ok,,15,5,1.0,7.793,9.2927,3.2358,7.6526,17424,191351
+pystrich,dm-utf8,datamatrix,utf8,,utf-8,,ok,,15,5,1.0,0.3033,0.3145,0.0378,0.2595,576,244
+pystrich,dm-utf8-auto,datamatrix,utf8,,,,ok,,15,5,1.0,0.2875,0.2987,0.041,0.2432,576,239
+pystrich,dm-utf8-auto-svg,datamatrix,utf8,,,,ok,,15,5,1.0,0.279,0.2875,0.0486,0.2176,576,7161
+pystrich,dm-utf8-svg,datamatrix,utf8,,utf-8,,ok,,15,5,1.0,0.2719,0.2835,0.0433,0.2227,576,7285
+pystrich,dm-x12_charset,datamatrix,x12_charset,,,,ok,,15,5,1.0,0.3837,0.397,0.0436,0.3525,676,259
+pystrich,dm-x12_charset-svg,datamatrix,x12_charset,,,,ok,,15,5,1.0,0.3476,0.3458,0.014,0.3195,676,7805
+pystrich,dm-xml_nc,datamatrix,xml_near_capacity,,,,ok,,15,5,1.0,7.4474,9.3333,3.7638,7.2914,17424,3166
+pystrich,dm-xml_nc-svg,datamatrix,xml_near_capacity,,,,ok,,15,5,1.0,7.7467,9.3618,3.2302,7.4748,17424,192553
+pystrich,dmr-alnum,datamatrix_rect,alnum,,,,ok,,15,5,1.0,0.3606,0.3665,0.0514,0.2852,768,235
+pystrich,dmr-alnum-svg,datamatrix_rect,alnum,,,,ok,,15,5,1.0,0.3292,0.3665,0.1423,0.2577,768,8175
+pystrich,dmr-lower_text,datamatrix_rect,lower_text,,,,ok,,15,5,1.0,0.3453,0.3418,0.0147,0.3126,768,244
+pystrich,dmr-lower_text-svg,datamatrix_rect,lower_text,,,,ok,,15,5,1.0,0.3372,0.3497,0.0431,0.2988,768,8471
+pystrich,dmr-numeric_short,datamatrix_rect,numeric_short,,,,ok,,15,5,1.0,0.1542,0.1602,0.0204,0.132,144,139
+pystrich,dmr-numeric_short-svg,datamatrix_rect,numeric_short,,,,ok,,15,5,1.0,0.117,0.1187,0.0154,0.0959,144,1928
+pystrich,dmr-upper_c40,datamatrix_rect,upper_c40,,,,ok,,15,5,1.0,0.3569,0.3567,0.0296,0.3165,768,239
+pystrich,dmr-upper_c40-svg,datamatrix_rect,upper_c40,,,,ok,,15,5,1.0,0.3444,0.35,0.0485,0.2782,768,8466
+pystrich,dmr-x12_charset,datamatrix_rect,x12_charset,,,,ok,,15,5,1.0,0.3463,0.3448,0.0174,0.3171,768,236
+pystrich,dmr-x12_charset-svg,datamatrix_rect,x12_charset,,,,ok,,15,5,1.0,0.3519,0.388,0.1366,0.28,768,8506
+pystrich,pdf-alnum-ecl2,pdf417,alnum,2,,,ok,,15,5,1.0,0.2991,0.3159,0.039,0.2626,3288,355
+pystrich,pdf-alnum-ecl2-svg,pdf417,alnum,2,,,ok,,15,5,1.0,0.4122,0.4279,0.0518,0.3612,3288,34187
+pystrich,pdf-alnum-ecl5,pdf417,alnum,5,,,ok,,15,5,1.0,0.5752,0.5783,0.0472,0.5244,7170,588
+pystrich,pdf-alnum-ecl5-svg,pdf417,alnum,5,,,ok,,15,5,1.0,0.8496,0.8586,0.0703,0.7718,7170,74237
+pystrich,pdf-alnum-ecl8,pdf417,alnum,8,,,ok,,15,5,1.0,2.8901,2.8841,0.0272,2.8349,32604,2409
+pystrich,pdf-alnum-ecl8-svg,pdf417,alnum,8,,,ok,,15,5,1.0,4.1474,4.155,0.0427,4.0921,32604,337407
+pystrich,pdf-base64_nc-ecl5,pdf417,base64_near_capacity,5,,,ok,,15,5,1.0,5.2341,5.2263,0.112,5.0348,45522,3538
+pystrich,pdf-base64_nc-ecl5-svg,pdf417,base64_near_capacity,5,,,ok,,15,5,1.0,7.3081,7.284,0.2299,6.9349,45522,471157
+pystrich,pdf-bcbp-ecl2,pdf417,bcbp,2,,,ok,,15,5,1.0,0.4754,0.4585,0.0778,0.3594,5535,496
+pystrich,pdf-bcbp-ecl2-svg,pdf417,bcbp,2,,,ok,,15,5,1.0,0.6647,0.6395,0.1137,0.5091,5535,57339
+pystrich,pdf-json_nc-ecl5,pdf417,json_near_capacity,5,,,ok,,15,5,1.0,4.4987,4.4826,0.0621,4.368,40464,2810
+pystrich,pdf-json_nc-ecl5-svg,pdf417,json_near_capacity,5,,,ok,,15,5,1.0,6.1725,6.2317,0.1959,5.9908,40464,418714
+pystrich,pdf-latin1-ecl2,pdf417,latin1,2,iso-8859-1,,ok,,15,5,1.0,0.471,0.4816,0.0999,0.354,5535,511
+pystrich,pdf-latin1-ecl2-auto,pdf417,latin1,2,,,ok,,15,5,1.0,0.4462,0.4552,0.0854,0.3347,5535,511
+pystrich,pdf-latin1-ecl2-auto-svg,pdf417,latin1,2,,,ok,,15,5,1.0,0.664,0.693,0.1578,0.4985,5535,57348
+pystrich,pdf-latin1-ecl2-svg,pdf417,latin1,2,iso-8859-1,,ok,,15,5,1.0,0.6692,0.6945,0.1379,0.5192,5535,57348
+pystrich,pdf-latin1_ambiguous-ecl2,pdf417,latin1_ambiguous,2,iso-8859-1,,ok,,15,5,1.0,0.6157,0.6099,0.0612,0.5107,7887,656
+pystrich,pdf-latin1_ambiguous-ecl2-auto,pdf417,latin1_ambiguous,2,,,ok,,15,5,1.0,0.5787,0.5942,0.0601,0.5009,7887,656
+pystrich,pdf-latin1_ambiguous-ecl2-auto-svg,pdf417,latin1_ambiguous,2,,,ok,,15,5,1.0,0.9356,0.9419,0.1006,0.752,7887,81695
+pystrich,pdf-latin1_ambiguous-ecl2-svg,pdf417,latin1_ambiguous,2,iso-8859-1,,ok,,15,5,1.0,0.926,0.9382,0.1003,0.782,7887,81695
+pystrich,pdf-lower_text-ecl2,pdf417,lower_text,2,,,ok,,15,5,1.0,0.3045,0.3071,0.0218,0.2755,3696,369
+pystrich,pdf-lower_text-ecl2-svg,pdf417,lower_text,2,,,ok,,15,5,1.0,0.4401,0.4365,0.0256,0.3945,3696,38379
+pystrich,pdf-mixed_modes-ecl2,pdf417,mixed_modes,2,,,ok,,15,5,1.0,0.5107,0.5081,0.0554,0.4013,6660,577
+pystrich,pdf-mixed_modes-ecl2-svg,pdf417,mixed_modes,2,,,ok,,15,5,1.0,0.7622,0.7623,0.1017,0.5948,6660,68983
+pystrich,pdf-near_capacity-ecl5,pdf417,near_capacity,5,,,ok,,15,5,1.0,3.4092,3.4094,0.0438,3.3491,31122,2240
+pystrich,pdf-near_capacity-ecl5-svg,pdf417,near_capacity,5,,,ok,,15,5,1.0,4.6608,4.6902,0.1377,4.5559,31122,322038
+pystrich,pdf-numeric_long-ecl2,pdf417,numeric_long,2,,,ok,,15,5,1.0,0.3934,0.4066,0.033,0.3731,4512,432
+pystrich,pdf-numeric_long-ecl2-svg,pdf417,numeric_long,2,,,ok,,15,5,1.0,0.5499,0.5734,0.0481,0.514,4512,46766
+pystrich,pdf-text_para-ecl2,pdf417,text_para,2,,,ok,,15,5,1.0,0.7249,0.7907,0.1617,0.6326,9828,881
+pystrich,pdf-text_para-ecl2-cols12,pdf417,text_para,2,,12,ok,,15,5,1.0,0.759,0.7994,0.1054,0.7026,10647,927
+pystrich,pdf-text_para-ecl2-cols12-svg,pdf417,text_para,2,,12,ok,,15,5,1.0,1.1964,1.2509,0.1673,1.087,10647,110252
+pystrich,pdf-text_para-ecl2-cols6,pdf417,text_para,2,,6,ok,,15,5,1.0,0.8555,0.996,0.2867,0.6746,12825,1036
+pystrich,pdf-text_para-ecl2-cols6-svg,pdf417,text_para,2,,6,ok,,15,5,1.0,1.3778,1.6134,0.4711,1.1174,12825,133333
+pystrich,pdf-text_para-ecl2-svg,pdf417,text_para,2,,,ok,,15,5,1.0,1.1272,1.2248,0.2571,0.9477,9828,101744
+pystrich,pdf-upper_c40-ecl2,pdf417,upper_c40,2,,,ok,,15,5,1.0,0.3555,0.3548,0.0221,0.3214,4158,406
+pystrich,pdf-upper_c40-ecl2-svg,pdf417,upper_c40,2,,,ok,,15,5,1.0,0.5106,0.512,0.0355,0.4546,4158,43191
+pystrich,pdf-url-ecl2,pdf417,url,2,,,ok,,15,5,1.0,0.3718,0.3915,0.0537,0.3358,4512,436
+pystrich,pdf-url-ecl2-svg,pdf417,url,2,,,ok,,15,5,1.0,0.5477,0.5593,0.0453,0.4987,4512,46757
+pystrich,pdf-url_nc-ecl5,pdf417,url_near_capacity,5,,,ok,,15,5,1.0,4.7363,4.7518,0.0533,4.663,42150,3142
+pystrich,pdf-url_nc-ecl5-svg,pdf417,url_near_capacity,5,,,ok,,15,5,1.0,6.6133,6.6592,0.1863,6.4894,42150,436201
+pystrich,pdf-utf8-ecl2,pdf417,utf8,2,utf-8,,ok,,15,5,1.0,0.3874,0.3914,0.0316,0.3416,4512,439
+pystrich,pdf-utf8-ecl2-auto,pdf417,utf8,2,,,ok,,15,5,1.0,0.3838,0.3844,0.0257,0.3421,4512,439
+pystrich,pdf-utf8-ecl2-auto-svg,pdf417,utf8,2,,,ok,,15,5,1.0,0.5697,0.5685,0.0451,0.4863,4512,46766
+pystrich,pdf-utf8-ecl2-svg,pdf417,utf8,2,utf-8,,ok,,15,5,1.0,0.588,0.5715,0.0415,0.4916,4512,46766
+pystrich,pdf-xml_nc-ecl5,pdf417,xml_near_capacity,5,,,ok,,15,5,1.0,4.384,4.3893,0.0646,4.3153,39240,2819
+pystrich,pdf-xml_nc-ecl5-svg,pdf417,xml_near_capacity,5,,,ok,,15,5,1.0,5.9183,6.0356,0.228,5.829,39240,406071
+pystrich,qr-alnum-eclH,qr,alnum,H,,,ok,,15,5,1.0,0.9431,1.033,0.2553,0.7473,841,357
+pystrich,qr-alnum-eclH-svg,qr,alnum,H,,,ok,,15,5,1.0,0.74,0.7848,0.0858,0.6918,841,9896
+pystrich,qr-alnum-eclL,qr,alnum,L,,,ok,,15,5,1.0,0.7745,0.7962,0.178,0.6152,625,294
+pystrich,qr-alnum-eclL-svg,qr,alnum,L,,,ok,,15,5,1.0,0.5976,0.6021,0.0284,0.555,625,7326
+pystrich,qr-alnum-eclM,qr,alnum,M,,,ok,,15,5,1.0,0.7744,0.8468,0.2444,0.6007,625,292
+pystrich,qr-alnum-eclM-svg,qr,alnum,M,,,ok,,15,5,1.0,0.5729,0.6105,0.0762,0.5438,625,7285
+pystrich,qr-alnum-eclQ,qr,alnum,Q,,,ok,,15,5,1.0,0.9423,0.9748,0.275,0.6152,841,340
+pystrich,qr-alnum-eclQ-svg,qr,alnum,Q,,,ok,,15,5,1.0,0.6893,0.6554,0.0858,0.5486,841,9296
+pystrich,qr-base64_nc-eclM,qr,base64_near_capacity,M,,,ok,,15,5,1.0,24.9322,26.6711,3.1177,23.5962,27225,5324
+pystrich,qr-base64_nc-eclM-svg,qr,base64_near_capacity,M,,,ok,,15,5,1.0,24.2407,27.4296,4.3101,23.8279,27225,300108
+pystrich,qr-bcbp-eclM,qr,bcbp,M,,,ok,,15,5,1.0,1.3323,1.3528,0.4829,0.8287,1369,463
+pystrich,qr-bcbp-eclM-svg,qr,bcbp,M,,,ok,,15,5,1.0,1.2626,1.1837,0.2938,0.784,1369,15379
+pystrich,qr-json_nc-eclM,qr,json_near_capacity,M,,,ok,,15,5,1.0,24.666,26.2008,3.1048,23.0845,27225,5368
+pystrich,qr-json_nc-eclM-svg,qr,json_near_capacity,M,,,ok,,15,5,1.0,24.0252,27.0273,4.3918,23.1654,27225,299728
+pystrich,qr-kanji-eclM,qr,kanji,M,shift_jis,,ok,,15,5,1.0,0.8001,0.8662,0.244,0.5773,841,336
+pystrich,qr-kanji-eclM-auto,qr,kanji,M,,,ok,,15,5,1.0,1.1234,1.1587,0.2359,0.7548,1369,450
+pystrich,qr-kanji-eclM-auto-svg,qr,kanji,M,,,ok,,15,5,1.0,1.0968,1.1551,0.4484,0.7049,1369,14993
+pystrich,qr-kanji-eclM-svg,qr,kanji,M,shift_jis,,ok,,15,5,1.0,0.734,0.7468,0.1604,0.5271,841,9764
+pystrich,qr-latin1-eclM,qr,latin1,M,iso-8859-1,,ok,,15,5,1.0,1.4055,1.4843,0.3702,0.97,1681,523
+pystrich,qr-latin1-eclM-auto,qr,latin1,M,,,ok,,15,5,1.0,1.327,1.4175,0.5468,0.95,1681,523
+pystrich,qr-latin1-eclM-auto-svg,qr,latin1,M,,,ok,,15,5,1.0,1.3396,1.2926,0.2388,0.9377,1681,18421
+pystrich,qr-latin1-eclM-svg,qr,latin1,M,iso-8859-1,,ok,,15,5,1.0,1.34,1.2759,0.2176,0.9441,1681,18421
+pystrich,qr-latin1_ambiguous-eclM,qr,latin1_ambiguous,M,iso-8859-1,,ok,,15,5,1.0,1.1935,1.2534,0.3997,0.8215,1089,400
+pystrich,qr-latin1_ambiguous-eclM-auto,qr,latin1_ambiguous,M,,,ok,,15,5,1.0,1.0338,1.1302,0.3092,0.7922,1089,400
+pystrich,qr-latin1_ambiguous-eclM-auto-svg,qr,latin1_ambiguous,M,,,ok,,15,5,1.0,0.9435,1.0863,0.3099,0.7583,1089,12506
+pystrich,qr-latin1_ambiguous-eclM-svg,qr,latin1_ambiguous,M,iso-8859-1,,ok,,15,5,1.0,0.9485,1.0922,0.3075,0.7669,1089,12506
+pystrich,qr-mixed_modes-eclM,qr,mixed_modes,M,,,ok,,15,5,1.0,2.014,1.9861,0.6035,1.2765,1369,464
+pystrich,qr-mixed_modes-eclM-svg,qr,mixed_modes,M,,,ok,,15,5,1.0,1.2459,1.4066,0.2415,1.2047,1369,15597
+pystrich,qr-near_capacity-eclH,qr,near_capacity,H,,,ok,,15,5,1.0,18.3372,20.5673,4.9997,17.6962,27225,5407
+pystrich,qr-near_capacity-eclH-svg,qr,near_capacity,H,,,ok,,15,5,1.0,17.9522,19.7843,3.7795,17.6149,27225,298889
+pystrich,qr-near_capacity-eclL,qr,near_capacity,L,,,ok,,15,5,1.0,29.3977,30.7705,6.6528,24.3499,27225,5349
+pystrich,qr-near_capacity-eclL-svg,qr,near_capacity,L,,,ok,,15,5,1.0,26.0298,28.2514,3.9247,24.4677,27225,295060
+pystrich,qr-near_capacity-eclM,qr,near_capacity,M,,,ok,,15,5,1.0,27.5592,25.9265,3.6127,21.7707,27225,5353
+pystrich,qr-near_capacity-eclM-svg,qr,near_capacity,M,,,ok,,15,5,1.0,23.6663,26.5842,4.8968,22.0515,27225,296748
+pystrich,qr-near_capacity-eclQ,qr,near_capacity,Q,,,ok,,15,5,1.0,19.6116,23.1425,7.1103,19.3018,27225,5376
+pystrich,qr-near_capacity-eclQ-svg,qr,near_capacity,Q,,,ok,,15,5,1.0,19.8111,21.4516,3.4506,19.1211,27225,295817
+pystrich,qr-numeric_long-eclM,qr,numeric_long,M,,,ok,,15,5,1.0,1.5054,1.5961,0.3672,1.2486,1089,391
+pystrich,qr-numeric_long-eclM-svg,qr,numeric_long,M,,,ok,,15,5,1.0,1.267,1.3086,0.1272,1.1945,1089,11994
+pystrich,qr-numeric_short-eclM,qr,numeric_short,M,,,ok,,15,5,1.0,0.5143,0.5688,0.1238,0.4324,441,240
+pystrich,qr-numeric_short-eclM-svg,qr,numeric_short,M,,,ok,,15,5,1.0,0.3998,0.4043,0.0193,0.3624,441,5023
+pystrich,qr-text_para-eclM,qr,text_para,M,,,ok,,15,5,1.0,5.6642,6.0434,1.9265,3.6916,4761,1105
+pystrich,qr-text_para-eclM-svg,qr,text_para,M,,,ok,,15,5,1.0,4.1531,4.3831,0.9814,2.8635,4761,52600
+pystrich,qr-url-eclM,qr,url,M,,,ok,,15,5,1.0,1.1801,1.3591,0.4098,0.9815,1369,459
+pystrich,qr-url-eclM-svg,qr,url,M,,,ok,,15,5,1.0,1.1477,1.122,0.0794,0.9596,1369,15458
+pystrich,qr-url_nc-eclM,qr,url_near_capacity,M,,,ok,,15,5,1.0,29.8554,28.8408,3.8458,24.4398,27225,5373
+pystrich,qr-url_nc-eclM-svg,qr,url_near_capacity,M,,,ok,,15,5,1.0,24.9278,28.0365,4.2605,24.4129,27225,298474
+pystrich,qr-utf8-eclM,qr,utf8,M,utf-8,,ok,,15,5,1.0,0.9207,0.9859,0.2052,0.7498,1089,385
+pystrich,qr-utf8-eclM-auto,qr,utf8,M,,,ok,,15,5,1.0,0.909,0.8873,0.1075,0.737,1089,385
+pystrich,qr-utf8-eclM-auto-svg,qr,utf8,M,,,ok,,15,5,1.0,0.882,0.8347,0.1015,0.7172,1089,11908
+pystrich,qr-utf8-eclM-svg,qr,utf8,M,utf-8,,ok,,15,5,1.0,0.8899,0.8356,0.0874,0.7135,1089,11908
+pystrich,qr-xml_nc-eclM,qr,xml_near_capacity,M,,,ok,,15,5,1.0,23.0697,25.5829,3.3195,22.8604,27225,5377
+pystrich,qr-xml_nc-eclM-svg,qr,xml_near_capacity,M,,,ok,,15,5,1.0,23.6537,26.402,3.9573,22.7275,27225,299581
+pystrich-git,az-alnum-ecc10,aztec,alnum,10,,,ok,,15,5,1.0,0.8409,0.8462,0.1259,0.6822,529,258
+pystrich-git,az-alnum-ecc10-svg,aztec,alnum,10,,,ok,,15,5,1.0,0.724,0.7247,0.0801,0.6154,529,5724
+pystrich-git,az-alnum-ecc23,aztec,alnum,23,,,ok,,15,5,1.0,0.6659,0.6485,0.0964,0.5196,529,256
+pystrich-git,az-alnum-ecc23-svg,aztec,alnum,23,,,ok,,15,5,1.0,0.5632,0.5708,0.0666,0.4825,529,5809
+pystrich-git,az-alnum-ecc50,aztec,alnum,50,,,ok,,15,5,1.0,0.9622,0.9708,0.2947,0.5986,729,303
+pystrich-git,az-alnum-ecc50-svg,aztec,alnum,50,,,ok,,15,5,1.0,0.6808,0.7415,0.2178,0.4826,729,7898
+pystrich-git,az-base64_nc-ecc23,aztec,base64_near_capacity,23,,,ok,,15,5,1.0,60.2209,63.2461,4.5946,57.6688,19321,3595
+pystrich-git,az-base64_nc-ecc23-svg,aztec,base64_near_capacity,23,,,ok,,15,5,1.0,38.6482,36.3679,4.3972,29.9203,19321,227891
+pystrich-git,az-bcbp-ecc23,aztec,bcbp,23,,,ok,,15,5,1.0,1.5855,1.7136,0.4937,1.0339,961,354
+pystrich-git,az-bcbp-ecc23-svg,aztec,bcbp,23,,,ok,,15,5,1.0,1.515,1.627,0.4724,0.978,961,10583
+pystrich-git,az-json_nc-ecc23,aztec,json_near_capacity,23,,,ok,,15,5,1.0,44.3387,46.4422,8.7616,36.226,17161,3162
+pystrich-git,az-json_nc-ecc23-svg,aztec,json_near_capacity,23,,,ok,,15,5,1.0,32.5279,33.5632,4.8399,28.5382,17161,188962
+pystrich-git,az-latin1-ecc23,aztec,latin1,23,iso-8859-1,,ok,,15,5,1.0,1.309,1.2984,0.4234,0.7446,961,345
+pystrich-git,az-latin1-ecc23-auto,aztec,latin1,23,,,ok,,15,5,1.0,1.2194,1.2084,0.3782,0.6884,961,345
+pystrich-git,az-latin1-ecc23-auto-svg,aztec,latin1,23,,,ok,,15,5,1.0,1.1909,1.1753,0.387,0.6534,961,10339
+pystrich-git,az-latin1-ecc23-svg,aztec,latin1,23,iso-8859-1,,ok,,15,5,1.0,1.1957,1.1787,0.3726,0.6774,961,10339
+pystrich-git,az-latin1_ambiguous-ecc23,aztec,latin1_ambiguous,23,iso-8859-1,,ok,,15,5,1.0,1.535,1.571,0.557,0.9071,1369,416
+pystrich-git,az-latin1_ambiguous-ecc23-auto,aztec,latin1_ambiguous,23,,,ok,,15,5,1.0,1.4657,1.382,0.4363,0.8525,1369,416
+pystrich-git,az-latin1_ambiguous-ecc23-auto-svg,aztec,latin1_ambiguous,23,,,ok,,15,5,1.0,1.4103,1.3961,0.4571,0.8289,1369,16357
+pystrich-git,az-latin1_ambiguous-ecc23-svg,aztec,latin1_ambiguous,23,iso-8859-1,,ok,,15,5,1.0,1.4069,1.3848,0.4448,0.8366,1369,16357
+pystrich-git,az-lower_text-ecc23,aztec,lower_text,23,,,ok,,15,5,1.0,0.8779,0.8772,0.1084,0.7374,529,254
+pystrich-git,az-lower_text-ecc23-svg,aztec,lower_text,23,,,ok,,15,5,1.0,0.748,0.7539,0.0759,0.6306,529,6271
+pystrich-git,az-mixed_modes-ecc23,aztec,mixed_modes,23,,,ok,,15,5,1.0,1.6899,1.7084,0.2042,1.4269,961,356
+pystrich-git,az-mixed_modes-ecc23-svg,aztec,mixed_modes,23,,,ok,,15,5,1.0,1.5097,1.5837,0.1715,1.3926,961,10968
+pystrich-git,az-near_capacity-ecc23,aztec,near_capacity,23,,,ok,,15,5,1.0,39.4156,40.6789,4.9305,33.4526,12769,2414
+pystrich-git,az-near_capacity-ecc23-svg,aztec,near_capacity,23,,,ok,,15,5,1.0,25.6712,28.3032,4.0308,24.6053,12769,147532
+pystrich-git,az-numeric_long-ecc23,aztec,numeric_long,23,,,ok,,15,5,1.0,1.9272,2.1304,0.7247,1.4841,961,351
+pystrich-git,az-numeric_long-ecc23-svg,aztec,numeric_long,23,,,ok,,15,5,1.0,1.8796,3.3064,3.2821,1.4164,961,10847
+pystrich-git,az-numeric_short-ecc23,aztec,numeric_short,23,,,ok,,15,5,1.0,0.3003,0.301,0.0324,0.2466,225,179
+pystrich-git,az-numeric_short-ecc23-svg,aztec,numeric_short,23,,,ok,,15,5,1.0,0.257,0.3132,0.1968,0.1993,225,2571
+pystrich-git,az-text_para-ecc23,aztec,text_para,23,,,ok,,15,5,1.0,9.9031,9.7115,1.7152,7.0503,3721,862
+pystrich-git,az-text_para-ecc23-svg,aztec,text_para,23,,,ok,,15,5,1.0,6.8658,6.418,1.46,3.8571,3721,41027
+pystrich-git,az-tiny-ecc23,aztec,tiny,23,,,ok,,15,5,1.0,0.2329,0.2451,0.031,0.2095,225,175
+pystrich-git,az-tiny-ecc23-svg,aztec,tiny,23,,,ok,,15,5,1.0,0.2153,0.2619,0.0994,0.1655,225,2489
+pystrich-git,az-upper_c40-ecc23,aztec,upper_c40,23,,,ok,,15,5,1.0,1.0101,0.9738,0.1065,0.7475,729,299
+pystrich-git,az-upper_c40-ecc23-svg,aztec,upper_c40,23,,,ok,,15,5,1.0,0.8354,0.8271,0.0819,0.6942,729,8313
+pystrich-git,az-url-ecc23,aztec,url,23,,,ok,,15,5,1.0,1.3184,1.3236,0.1784,1.1015,729,306
+pystrich-git,az-url-ecc23-svg,aztec,url,23,,,ok,,15,5,1.0,1.0834,1.1897,0.1885,1.0001,729,8198
+pystrich-git,az-url_nc-ecc23,aztec,url_near_capacity,23,,,ok,,15,5,1.0,56.7928,58.3345,4.299,52.4872,18225,3379
+pystrich-git,az-url_nc-ecc23-svg,aztec,url_near_capacity,23,,,ok,,15,5,1.0,31.1917,33.984,4.4419,29.7268,18225,207408
+pystrich-git,az-utf8-ecc23,aztec,utf8,23,utf-8,,ok,,15,5,1.0,0.6734,0.7557,0.3197,0.4471,529,244
+pystrich-git,az-utf8-ecc23-auto,aztec,utf8,23,,,ok,,15,5,1.0,0.6321,0.71,0.2787,0.4384,529,244
+pystrich-git,az-utf8-ecc23-auto-svg,aztec,utf8,23,,,ok,,15,5,1.0,0.5917,0.6834,0.3259,0.383,529,5814
+pystrich-git,az-utf8-ecc23-svg,aztec,utf8,23,utf-8,,ok,,15,5,1.0,0.5934,0.6832,0.3003,0.3824,529,5814
+pystrich-git,az-xml_nc-ecc23,aztec,xml_near_capacity,23,,,ok,,15,5,1.0,45.1079,43.5367,5.7667,34.489,15625,2983
+pystrich-git,az-xml_nc-ecc23-svg,aztec,xml_near_capacity,23,,,ok,,15,5,1.0,28.3016,31.2939,4.3841,27.3967,15625,174968
+pystrich-git,dm-alnum,datamatrix,alnum,,,,ok,,15,5,1.0,0.3389,0.3999,0.1057,0.3022,576,241
+pystrich-git,dm-alnum-svg,datamatrix,alnum,,,,ok,,15,5,1.0,0.2795,0.2999,0.0542,0.237,576,6690
+pystrich-git,dm-base64_nc,datamatrix,base64_near_capacity,,,,ok,,15,5,1.0,7.867,9.2628,3.069,7.3968,17424,3187
+pystrich-git,dm-base64_nc-svg,datamatrix,base64_near_capacity,,,,ok,,15,5,1.0,7.8432,9.4112,3.2948,7.5847,17424,192800
+pystrich-git,dm-bcbp,datamatrix,bcbp,,,,ok,,15,5,1.0,0.4126,0.5319,0.2466,0.3821,676,260
+pystrich-git,dm-bcbp-svg,datamatrix,bcbp,,,,ok,,15,5,1.0,0.4461,0.6611,0.3873,0.3532,676,7757
+pystrich-git,dm-edifact_charset,datamatrix,edifact_charset,,,,ok,,15,5,1.0,0.3807,0.4167,0.0651,0.3449,676,273
+pystrich-git,dm-edifact_charset-svg,datamatrix,edifact_charset,,,,ok,,15,5,1.0,0.3441,0.3662,0.0465,0.3081,676,8014
+pystrich-git,dm-json_nc,datamatrix,json_near_capacity,,,,ok,,15,5,1.0,7.6073,9.7411,3.4678,7.139,17424,3168
+pystrich-git,dm-json_nc-svg,datamatrix,json_near_capacity,,,,ok,,15,5,1.0,7.5468,9.057,3.1209,7.3813,17424,193591
+pystrich-git,dm-latin1,datamatrix,latin1,,iso-8859-1,,ok,,15,5,1.0,0.5353,0.5327,0.0672,0.4482,1296,372
+pystrich-git,dm-latin1-auto,datamatrix,latin1,,,,ok,,15,5,1.0,0.5015,0.5054,0.061,0.4406,1296,372
+pystrich-git,dm-latin1-auto-svg,datamatrix,latin1,,,,ok,,15,5,1.0,0.51,0.5111,0.0916,0.422,1296,14457
+pystrich-git,dm-latin1-svg,datamatrix,latin1,,iso-8859-1,,ok,,15,5,1.0,0.5224,0.5137,0.0674,0.4335,1296,14457
+pystrich-git,dm-latin1_ambiguous,datamatrix,latin1_ambiguous,,iso-8859-1,,ok,,15,5,1.0,0.446,0.4342,0.065,0.3364,1024,324
+pystrich-git,dm-latin1_ambiguous-auto,datamatrix,latin1_ambiguous,,,,ok,,15,5,1.0,0.4221,0.4276,0.0678,0.3231,1024,324
+pystrich-git,dm-latin1_ambiguous-auto-svg,datamatrix,latin1_ambiguous,,,,ok,,15,5,1.0,0.4172,0.4089,0.0733,0.2977,1024,11855
+pystrich-git,dm-latin1_ambiguous-svg,datamatrix,latin1_ambiguous,,iso-8859-1,,ok,,15,5,1.0,0.4117,0.4178,0.073,0.3073,1024,11855
+pystrich-git,dm-lower_text,datamatrix,lower_text,,,,ok,,15,5,1.0,0.3701,0.3747,0.0298,0.3379,676,248
+pystrich-git,dm-lower_text-svg,datamatrix,lower_text,,,,ok,,15,5,1.0,0.3214,0.3193,0.0336,0.2803,676,7547
+pystrich-git,dm-mixed_modes,datamatrix,mixed_modes,,,,ok,,15,5,1.0,0.8861,1.0197,0.4112,0.5849,1600,405
+pystrich-git,dm-mixed_modes-svg,datamatrix,mixed_modes,,,,ok,,15,5,1.0,0.7899,0.7771,0.2071,0.5488,1600,17502
+pystrich-git,dm-near_capacity,datamatrix,near_capacity,,,,ok,,15,5,1.0,7.039,8.8039,2.9208,6.7949,14400,2599
+pystrich-git,dm-near_capacity-svg,datamatrix,near_capacity,,,,ok,,15,5,1.0,6.9877,8.5087,3.1835,6.8882,14400,163256
+pystrich-git,dm-numeric_even,datamatrix,numeric_even,,,,ok,,15,5,1.0,0.3491,0.3763,0.0954,0.2519,400,201
+pystrich-git,dm-numeric_even-svg,datamatrix,numeric_even,,,,ok,,15,5,1.0,0.2547,0.2585,0.0412,0.191,400,5020
+pystrich-git,dm-numeric_long,datamatrix,numeric_long,,,,ok,,15,5,1.0,0.8797,0.9147,0.1437,0.753,1296,372
+pystrich-git,dm-numeric_long-svg,datamatrix,numeric_long,,,,ok,,15,5,1.0,0.7347,0.7155,0.0734,0.5934,1296,15184
+pystrich-git,dm-numeric_odd,datamatrix,numeric_odd,,,,ok,,15,5,1.0,0.253,0.2618,0.0309,0.224,324,192
+pystrich-git,dm-numeric_odd-svg,datamatrix,numeric_odd,,,,ok,,15,5,1.0,0.2004,0.2071,0.021,0.1828,324,4008
+pystrich-git,dm-numeric_prefix,datamatrix,numeric_prefix,,,,ok,,15,5,1.0,0.2018,0.209,0.0242,0.176,256,176
+pystrich-git,dm-numeric_prefix-svg,datamatrix,numeric_prefix,,,,ok,,15,5,1.0,0.1596,0.1565,0.014,0.1328,256,3201
+pystrich-git,dm-numeric_short,datamatrix,numeric_short,,,,ok,,15,5,1.0,0.1712,0.1776,0.0224,0.1438,144,144
+pystrich-git,dm-numeric_short-svg,datamatrix,numeric_short,,,,ok,,15,5,1.0,0.125,0.1369,0.0348,0.1033,144,1928
+pystrich-git,dm-numeric_suffix,datamatrix,numeric_suffix,,,,ok,,15,5,1.0,0.1962,0.1951,0.0145,0.1626,256,175
+pystrich-git,dm-numeric_suffix-svg,datamatrix,numeric_suffix,,,,ok,,15,5,1.0,0.1587,0.1531,0.0133,0.1249,256,3411
+pystrich-git,dm-text_para,datamatrix,text_para,,,,ok,,15,5,1.0,1.9565,2.1708,0.6408,1.3548,2704,642
+pystrich-git,dm-text_para-svg,datamatrix,text_para,,,,ok,,15,5,1.0,1.4286,1.778,0.6148,1.1467,2704,31116
+pystrich-git,dm-upper_c40,datamatrix,upper_c40,,,,ok,,15,5,1.0,0.4105,0.4026,0.0487,0.317,676,262
+pystrich-git,dm-upper_c40-svg,datamatrix,upper_c40,,,,ok,,15,5,1.0,0.3389,0.3234,0.036,0.2619,676,7754
+pystrich-git,dm-url,datamatrix,url,,,,ok,,15,5,1.0,0.496,0.4984,0.0422,0.439,1024,330
+pystrich-git,dm-url-svg,datamatrix,url,,,,ok,,15,5,1.0,0.4487,0.4658,0.0442,0.4125,1024,11935
+pystrich-git,dm-url_nc,datamatrix,url_near_capacity,,,,ok,,15,5,1.0,7.7253,9.0731,3.071,7.3387,17424,3175
+pystrich-git,dm-url_nc-svg,datamatrix,url_near_capacity,,,,ok,,15,5,1.0,7.6266,10.2185,5.9309,7.4946,17424,191351
+pystrich-git,dm-utf8,datamatrix,utf8,,utf-8,,ok,,15,5,1.0,0.3214,0.3211,0.043,0.2536,576,244
+pystrich-git,dm-utf8-auto,datamatrix,utf8,,,,ok,,15,5,1.0,0.3006,0.317,0.0537,0.2527,576,239
+pystrich-git,dm-utf8-auto-svg,datamatrix,utf8,,,,ok,,15,5,1.0,0.2648,0.2787,0.0431,0.2199,576,7161
+pystrich-git,dm-utf8-svg,datamatrix,utf8,,utf-8,,ok,,15,5,1.0,0.2743,0.288,0.0434,0.2298,576,7285
+pystrich-git,dm-x12_charset,datamatrix,x12_charset,,,,ok,,15,5,1.0,0.3834,0.3797,0.0166,0.3439,676,259
+pystrich-git,dm-x12_charset-svg,datamatrix,x12_charset,,,,ok,,15,5,1.0,0.3499,0.3486,0.0178,0.32,676,7805
+pystrich-git,dm-xml_nc,datamatrix,xml_near_capacity,,,,ok,,15,5,1.0,7.5183,9.4404,3.8407,7.2521,17424,3166
+pystrich-git,dm-xml_nc-svg,datamatrix,xml_near_capacity,,,,ok,,15,5,1.0,7.5816,9.1891,3.3227,7.4199,17424,192553
+pystrich-git,dmr-alnum,datamatrix_rect,alnum,,,,ok,,15,5,1.0,0.3626,0.3702,0.053,0.2898,768,235
+pystrich-git,dmr-alnum-svg,datamatrix_rect,alnum,,,,ok,,15,5,1.0,0.3479,0.44,0.1789,0.258,768,8175
+pystrich-git,dmr-lower_text,datamatrix_rect,lower_text,,,,ok,,15,5,1.0,0.3427,0.3447,0.0167,0.3184,768,244
+pystrich-git,dmr-lower_text-svg,datamatrix_rect,lower_text,,,,ok,,15,5,1.0,0.3403,0.4562,0.1869,0.3063,768,8471
+pystrich-git,dmr-numeric_short,datamatrix_rect,numeric_short,,,,ok,,15,5,1.0,0.1546,0.1615,0.0197,0.1321,144,139
+pystrich-git,dmr-numeric_short-svg,datamatrix_rect,numeric_short,,,,ok,,15,5,1.0,0.1408,0.167,0.0668,0.097,144,1928
+pystrich-git,dmr-upper_c40,datamatrix_rect,upper_c40,,,,ok,,15,5,1.0,0.3512,0.3507,0.0176,0.3177,768,239
+pystrich-git,dmr-upper_c40-svg,datamatrix_rect,upper_c40,,,,ok,,15,5,1.0,0.3401,0.4718,0.1906,0.2834,768,8466
+pystrich-git,dmr-x12_charset,datamatrix_rect,x12_charset,,,,ok,,15,5,1.0,0.3517,0.3642,0.04,0.3212,768,236
+pystrich-git,dmr-x12_charset-svg,datamatrix_rect,x12_charset,,,,ok,,15,5,1.0,0.3397,0.4504,0.1878,0.2765,768,8506
+pystrich-git,pdf-alnum-ecl2,pdf417,alnum,2,,,ok,,15,5,1.0,0.3005,0.3105,0.0373,0.2571,3288,355
+pystrich-git,pdf-alnum-ecl2-svg,pdf417,alnum,2,,,ok,,15,5,1.0,0.422,0.4378,0.0512,0.3641,3288,34187
+pystrich-git,pdf-alnum-ecl5,pdf417,alnum,5,,,ok,,15,5,1.0,0.587,0.5907,0.0492,0.5318,7170,588
+pystrich-git,pdf-alnum-ecl5-svg,pdf417,alnum,5,,,ok,,15,5,1.0,0.8613,0.8834,0.082,0.7848,7170,74237
+pystrich-git,pdf-alnum-ecl8,pdf417,alnum,8,,,ok,,15,5,1.0,2.8899,2.9208,0.0811,2.835,32604,2409
+pystrich-git,pdf-alnum-ecl8-svg,pdf417,alnum,8,,,ok,,15,5,1.0,4.1482,4.2034,0.2567,4.0749,32604,337407
+pystrich-git,pdf-base64_nc-ecl5,pdf417,base64_near_capacity,5,,,ok,,15,5,1.0,5.2174,5.3624,0.3183,5.0683,45522,3538
+pystrich-git,pdf-base64_nc-ecl5-svg,pdf417,base64_near_capacity,5,,,ok,,15,5,1.0,7.2186,7.3823,0.4428,6.9687,45522,471157
+pystrich-git,pdf-bcbp-ecl2,pdf417,bcbp,2,,,ok,,15,5,1.0,0.4711,0.464,0.0819,0.3583,5535,496
+pystrich-git,pdf-bcbp-ecl2-svg,pdf417,bcbp,2,,,ok,,15,5,1.0,0.676,0.6513,0.1245,0.4905,5535,57339
+pystrich-git,pdf-json_nc-ecl5,pdf417,json_near_capacity,5,,,ok,,15,5,1.0,4.472,4.4942,0.0745,4.4034,40464,2810
+pystrich-git,pdf-json_nc-ecl5-svg,pdf417,json_near_capacity,5,,,ok,,15,5,1.0,6.0909,6.0955,0.0647,6.0268,40464,418714
+pystrich-git,pdf-latin1-ecl2,pdf417,latin1,2,iso-8859-1,,ok,,15,5,1.0,0.4669,0.4848,0.0979,0.3574,5535,511
+pystrich-git,pdf-latin1-ecl2-auto,pdf417,latin1,2,,,ok,,15,5,1.0,0.4374,0.4562,0.0897,0.3392,5535,511
+pystrich-git,pdf-latin1-ecl2-auto-svg,pdf417,latin1,2,,,ok,,15,5,1.0,0.6743,0.6943,0.1471,0.5014,5535,57348
+pystrich-git,pdf-latin1-ecl2-svg,pdf417,latin1,2,iso-8859-1,,ok,,15,5,1.0,0.6709,0.7074,0.1316,0.5111,5535,57348
+pystrich-git,pdf-latin1_ambiguous-ecl2,pdf417,latin1_ambiguous,2,iso-8859-1,,ok,,15,5,1.0,0.6272,0.6367,0.0974,0.5028,7887,656
+pystrich-git,pdf-latin1_ambiguous-ecl2-auto,pdf417,latin1_ambiguous,2,,,ok,,15,5,1.0,0.5903,0.5934,0.0596,0.4987,7887,656
+pystrich-git,pdf-latin1_ambiguous-ecl2-auto-svg,pdf417,latin1_ambiguous,2,,,ok,,15,5,1.0,0.9189,0.9355,0.1006,0.7732,7887,81695
+pystrich-git,pdf-latin1_ambiguous-ecl2-svg,pdf417,latin1_ambiguous,2,iso-8859-1,,ok,,15,5,1.0,0.9295,0.9762,0.1689,0.7758,7887,81695
+pystrich-git,pdf-lower_text-ecl2,pdf417,lower_text,2,,,ok,,15,5,1.0,0.3158,0.3279,0.0406,0.2929,3696,369
+pystrich-git,pdf-lower_text-ecl2-svg,pdf417,lower_text,2,,,ok,,15,5,1.0,0.4488,0.45,0.04,0.401,3696,38379
+pystrich-git,pdf-mixed_modes-ecl2,pdf417,mixed_modes,2,,,ok,,15,5,1.0,0.5265,0.513,0.0561,0.4168,6660,577
+pystrich-git,pdf-mixed_modes-ecl2-svg,pdf417,mixed_modes,2,,,ok,,15,5,1.0,0.7836,0.7747,0.1023,0.5974,6660,68983
+pystrich-git,pdf-near_capacity-ecl5,pdf417,near_capacity,5,,,ok,,15,5,1.0,3.4322,3.4534,0.1054,3.3497,31122,2240
+pystrich-git,pdf-near_capacity-ecl5-svg,pdf417,near_capacity,5,,,ok,,15,5,1.0,4.6317,4.6377,0.0504,4.5726,31122,322038
+pystrich-git,pdf-numeric_long-ecl2,pdf417,numeric_long,2,,,ok,,15,5,1.0,0.3898,0.409,0.0381,0.3618,4512,432
+pystrich-git,pdf-numeric_long-ecl2-svg,pdf417,numeric_long,2,,,ok,,15,5,1.0,0.5447,0.5674,0.0441,0.5115,4512,46766
+pystrich-git,pdf-text_para-ecl2,pdf417,text_para,2,,,ok,,15,5,1.0,0.8295,0.857,0.177,0.6508,9828,881
+pystrich-git,pdf-text_para-ecl2-cols12,pdf417,text_para,2,,12,ok,,15,5,1.0,0.7663,0.8092,0.1106,0.7044,10647,927
+pystrich-git,pdf-text_para-ecl2-cols12-svg,pdf417,text_para,2,,12,ok,,15,5,1.0,1.2241,1.2784,0.1995,1.0993,10647,110252
+pystrich-git,pdf-text_para-ecl2-cols6,pdf417,text_para,2,,6,ok,,15,5,1.0,0.8559,0.9973,0.2864,0.6892,12825,1036
+pystrich-git,pdf-text_para-ecl2-cols6-svg,pdf417,text_para,2,,6,ok,,15,5,1.0,1.3988,1.6615,0.4918,1.0948,12825,133333
+pystrich-git,pdf-text_para-ecl2-svg,pdf417,text_para,2,,,ok,,15,5,1.0,1.1295,1.2197,0.2457,0.9576,9828,101744
+pystrich-git,pdf-upper_c40-ecl2,pdf417,upper_c40,2,,,ok,,15,5,1.0,0.3587,0.3591,0.0262,0.3122,4158,406
+pystrich-git,pdf-upper_c40-ecl2-svg,pdf417,upper_c40,2,,,ok,,15,5,1.0,0.5076,0.4999,0.0251,0.4512,4158,43191
+pystrich-git,pdf-url-ecl2,pdf417,url,2,,,ok,,15,5,1.0,0.3787,0.3789,0.0267,0.3342,4512,436
+pystrich-git,pdf-url-ecl2-svg,pdf417,url,2,,,ok,,15,5,1.0,0.5454,0.5504,0.042,0.4912,4512,46757
+pystrich-git,pdf-url_nc-ecl5,pdf417,url_near_capacity,5,,,ok,,15,5,1.0,4.7561,4.778,0.0963,4.6404,42150,3142
+pystrich-git,pdf-url_nc-ecl5-svg,pdf417,url_near_capacity,5,,,ok,,15,5,1.0,6.6121,6.6309,0.1064,6.516,42150,436201
+pystrich-git,pdf-utf8-ecl2,pdf417,utf8,2,utf-8,,ok,,15,5,1.0,0.3881,0.3974,0.0454,0.3482,4512,439
+pystrich-git,pdf-utf8-ecl2-auto,pdf417,utf8,2,,,ok,,15,5,1.0,0.3834,0.3974,0.0445,0.3458,4512,439
+pystrich-git,pdf-utf8-ecl2-auto-svg,pdf417,utf8,2,,,ok,,15,5,1.0,0.5657,0.5638,0.0417,0.4896,4512,46766
+pystrich-git,pdf-utf8-ecl2-svg,pdf417,utf8,2,utf-8,,ok,,15,5,1.0,0.5722,0.5773,0.0539,0.4896,4512,46766
+pystrich-git,pdf-xml_nc-ecl5,pdf417,xml_near_capacity,5,,,ok,,15,5,1.0,4.4541,4.4574,0.0977,4.2986,39240,2819
+pystrich-git,pdf-xml_nc-ecl5-svg,pdf417,xml_near_capacity,5,,,ok,,15,5,1.0,5.9991,6.0752,0.2313,5.8605,39240,406071
+pystrich-git,qr-alnum-eclH,qr,alnum,H,,,ok,,15,5,1.0,0.9144,0.9207,0.1357,0.7302,841,357
+pystrich-git,qr-alnum-eclH-svg,qr,alnum,H,,,ok,,15,5,1.0,0.7107,0.7675,0.0875,0.6772,841,9896
+pystrich-git,qr-alnum-eclL,qr,alnum,L,,,ok,,15,5,1.0,0.6407,0.6837,0.0983,0.5978,625,294
+pystrich-git,qr-alnum-eclL-svg,qr,alnum,L,,,ok,,15,5,1.0,0.5918,0.5968,0.0279,0.5544,625,7326
+pystrich-git,qr-alnum-eclM,qr,alnum,M,,,ok,,15,5,1.0,0.6391,0.7356,0.1607,0.6058,625,292
+pystrich-git,qr-alnum-eclM-svg,qr,alnum,M,,,ok,,15,5,1.0,0.5834,0.6266,0.0763,0.5459,625,7285
+pystrich-git,qr-alnum-eclQ,qr,alnum,Q,,,ok,,15,5,1.0,0.7716,0.8141,0.1604,0.6117,841,340
+pystrich-git,qr-alnum-eclQ-svg,qr,alnum,Q,,,ok,,15,5,1.0,0.6973,0.6683,0.0852,0.5455,841,9296
+pystrich-git,qr-base64_nc-eclM,qr,base64_near_capacity,M,,,ok,,15,5,1.0,24.747,27.286,3.6853,23.8129,27225,5324
+pystrich-git,qr-base64_nc-eclM-svg,qr,base64_near_capacity,M,,,ok,,15,5,1.0,24.4138,27.8394,4.3414,24.0938,27225,300108
+pystrich-git,qr-bcbp-eclM,qr,bcbp,M,,,ok,,15,5,1.0,1.275,1.1739,0.2884,0.8155,1369,463
+pystrich-git,qr-bcbp-eclM-svg,qr,bcbp,M,,,ok,,15,5,1.0,1.2654,1.1677,0.3127,0.7806,1369,15379
+pystrich-git,qr-json_nc-eclM,qr,json_near_capacity,M,,,ok,,15,5,1.0,23.7899,26.1308,3.4827,23.0625,27225,5368
+pystrich-git,qr-json_nc-eclM-svg,qr,json_near_capacity,M,,,ok,,15,5,1.0,24.0621,27.1481,4.3617,23.4186,27225,299728
+pystrich-git,qr-kanji-eclM,qr,kanji,M,shift_jis,,ok,,15,5,1.0,0.8016,0.7788,0.1828,0.5669,841,336
+pystrich-git,qr-kanji-eclM-auto,qr,kanji,M,,,ok,,15,5,1.0,1.1023,1.0757,0.2444,0.7319,1369,450
+pystrich-git,qr-kanji-eclM-auto-svg,qr,kanji,M,,,ok,,15,5,1.0,1.0936,1.0624,0.2535,0.7029,1369,14993
+pystrich-git,qr-kanji-eclM-svg,qr,kanji,M,shift_jis,,ok,,15,5,1.0,0.7502,0.7412,0.1706,0.5388,841,9764
+pystrich-git,qr-latin1-eclM,qr,latin1,M,iso-8859-1,,ok,,15,5,1.0,1.3608,1.3693,0.3493,0.9587,1681,523
+pystrich-git,qr-latin1-eclM-auto,qr,latin1,M,,,ok,,15,5,1.0,1.3434,1.285,0.2188,0.9426,1681,523
+pystrich-git,qr-latin1-eclM-auto-svg,qr,latin1,M,,,ok,,15,5,1.0,1.3286,1.2709,0.209,0.9135,1681,18421
+pystrich-git,qr-latin1-eclM-svg,qr,latin1,M,iso-8859-1,,ok,,15,5,1.0,1.3538,1.3062,0.2413,0.9144,1681,18421
+pystrich-git,qr-latin1_ambiguous-eclM,qr,latin1_ambiguous,M,iso-8859-1,,ok,,15,5,1.0,0.9588,1.118,0.3052,0.8173,1089,400
+pystrich-git,qr-latin1_ambiguous-eclM-auto,qr,latin1_ambiguous,M,,,ok,,15,5,1.0,0.9602,1.0987,0.3019,0.7852,1089,400
+pystrich-git,qr-latin1_ambiguous-eclM-auto-svg,qr,latin1_ambiguous,M,,,ok,,15,5,1.0,0.93,1.0904,0.3205,0.7667,1089,12506
+pystrich-git,qr-latin1_ambiguous-eclM-svg,qr,latin1_ambiguous,M,iso-8859-1,,ok,,15,5,1.0,0.9343,1.1031,0.3289,0.7831,1089,12506
+pystrich-git,qr-mixed_modes-eclM,qr,mixed_modes,M,,,ok,,15,5,1.0,1.6846,1.7563,0.4475,1.2707,1369,464
+pystrich-git,qr-mixed_modes-eclM-svg,qr,mixed_modes,M,,,ok,,15,5,1.0,1.2721,1.4195,0.2458,1.1994,1369,15597
+pystrich-git,qr-near_capacity-eclH,qr,near_capacity,H,,,ok,,15,5,1.0,18.1892,20.4611,4.7905,17.701,27225,5407
+pystrich-git,qr-near_capacity-eclH-svg,qr,near_capacity,H,,,ok,,15,5,1.0,18.3126,19.9224,3.5323,17.9361,27225,298889
+pystrich-git,qr-near_capacity-eclL,qr,near_capacity,L,,,ok,,15,5,1.0,29.474,28.9933,4.0914,24.5439,27225,5349
+pystrich-git,qr-near_capacity-eclL-svg,qr,near_capacity,L,,,ok,,15,5,1.0,26.4261,28.697,4.0094,24.727,27225,295060
+pystrich-git,qr-near_capacity-eclM,qr,near_capacity,M,,,ok,,15,5,1.0,27.247,25.6064,2.967,21.8012,27225,5353
+pystrich-git,qr-near_capacity-eclM-svg,qr,near_capacity,M,,,ok,,15,5,1.0,22.8755,26.0235,4.3427,22.2351,27225,296748
+pystrich-git,qr-near_capacity-eclQ,qr,near_capacity,Q,,,ok,,15,5,1.0,20.0207,22.1372,3.002,19.3906,27225,5376
+pystrich-git,qr-near_capacity-eclQ-svg,qr,near_capacity,Q,,,ok,,15,5,1.0,19.7329,21.4386,3.4994,19.4462,27225,295817
+pystrich-git,qr-numeric_long-eclM,qr,numeric_long,M,,,ok,,15,5,1.0,1.4129,1.8452,0.7497,1.2425,1089,391
+pystrich-git,qr-numeric_long-eclM-svg,qr,numeric_long,M,,,ok,,15,5,1.0,1.2682,1.3149,0.1444,1.2059,1089,11994
+pystrich-git,qr-numeric_short-eclM,qr,numeric_short,M,,,ok,,15,5,1.0,0.6513,0.7828,0.3193,0.441,441,240
+pystrich-git,qr-numeric_short-eclM-svg,qr,numeric_short,M,,,ok,,15,5,1.0,0.3894,0.4018,0.0406,0.3598,441,5023
+pystrich-git,qr-text_para-eclM,qr,text_para,M,,,ok,,15,5,1.0,5.3081,5.4256,1.3557,3.6706,4761,1105
+pystrich-git,qr-text_para-eclM-svg,qr,text_para,M,,,ok,,15,5,1.0,4.1397,4.3977,1.0023,2.9016,4761,52600
+pystrich-git,qr-url-eclM,qr,url,M,,,ok,,15,5,1.0,1.1724,1.1431,0.0813,0.9697,1369,459
+pystrich-git,qr-url-eclM-svg,qr,url,M,,,ok,,15,5,1.0,1.1485,1.1389,0.1029,0.9537,1369,15458
+pystrich-git,qr-url_nc-eclM,qr,url_near_capacity,M,,,ok,,15,5,1.0,30.6165,28.6969,3.4063,24.5054,27225,5373
+pystrich-git,qr-url_nc-eclM-svg,qr,url_near_capacity,M,,,ok,,15,5,1.0,25.2653,28.5325,4.4757,24.6856,27225,298474
+pystrich-git,qr-utf8-eclM,qr,utf8,M,utf-8,,ok,,15,5,1.0,0.9024,0.8561,0.0764,0.7454,1089,385
+pystrich-git,qr-utf8-eclM-auto,qr,utf8,M,,,ok,,15,5,1.0,0.8955,0.8567,0.0924,0.7319,1089,385
+pystrich-git,qr-utf8-eclM-auto-svg,qr,utf8,M,,,ok,,15,5,1.0,0.8792,0.824,0.0981,0.7038,1089,11908
+pystrich-git,qr-utf8-eclM-svg,qr,utf8,M,utf-8,,ok,,15,5,1.0,0.8867,0.8253,0.0857,0.709,1089,11908
+pystrich-git,qr-xml_nc-eclM,qr,xml_near_capacity,M,,,ok,,15,5,1.0,23.75,25.8481,3.1314,22.9337,27225,5377
+pystrich-git,qr-xml_nc-eclM-svg,qr,xml_near_capacity,M,,,ok,,15,5,1.0,23.7574,26.762,4.0553,23.3198,27225,299581
+qrcode,qr-alnum-eclH,qr,alnum,H,,,ok,,15,5,1.0,2.4266,2.7411,0.567,2.2608,841,356
+qrcode,qr-alnum-eclH-svg,qr,alnum,H,,,ok,,15,5,1.0,3.0512,3.3545,0.4638,2.9367,841,9106
+qrcode,qr-alnum-eclL,qr,alnum,L,,,ok,,15,5,1.0,1.774,1.7896,0.0774,1.7205,625,290
+qrcode,qr-alnum-eclL-svg,qr,alnum,L,,,ok,,15,5,1.0,2.2902,2.3109,0.0633,2.2534,625,6753
+qrcode,qr-alnum-eclM,qr,alnum,M,,,ok,,15,5,1.0,1.7321,1.874,0.3077,1.6966,625,293
+qrcode,qr-alnum-eclM-svg,qr,alnum,M,,,ok,,15,5,1.0,2.2859,2.4318,0.3483,2.1869,625,6739
+qrcode,qr-alnum-eclQ,qr,alnum,Q,,,ok,,15,5,1.0,2.3378,2.1166,0.3263,1.7128,841,338
+qrcode,qr-alnum-eclQ-svg,qr,alnum,Q,,,ok,,15,5,1.0,3.0322,2.7439,0.4023,2.2372,841,8811
+qrcode,qr-base64_nc-eclM,qr,base64_near_capacity,M,,,ok,,15,5,1.0,87.4787,87.6479,1.0158,86.1144,27225,5324
+qrcode,qr-base64_nc-eclM-svg,qr,base64_near_capacity,M,,,ok,,15,5,1.0,109.8037,110.7351,3.3982,106.7486,27225,328776
+qrcode,qr-bcbp-eclM,qr,bcbp,M,,,ok,,15,5,1.0,3.9825,3.5869,1.0116,2.3983,1369,460
+qrcode,qr-bcbp-eclM-svg,qr,bcbp,M,,,ok,,15,5,1.0,5.1062,4.5689,1.3403,3.0317,1369,14619
+qrcode,qr-json_nc-eclM,qr,json_near_capacity,M,,,ok,,15,5,1.0,86.7514,86.8749,0.9223,85.6576,27225,5348
+qrcode,qr-json_nc-eclM-svg,qr,json_near_capacity,M,,,ok,,15,5,1.0,107.6914,108.5841,3.9236,104.7677,27225,315842
+qrcode,qr-kanji-eclM,qr,kanji,M,shift_jis,,unsupported,no charset/ECI support for 'shift_jis' payloads,0,0,,,,,,,
+qrcode,qr-kanji-eclM-auto,qr,kanji,M,,,ok,,15,5,1.0,4.0137,3.7265,1.1667,2.3729,1369,458
+qrcode,qr-kanji-eclM-auto-svg,qr,kanji,M,,,ok,,15,5,1.0,5.1336,4.7669,1.4729,3.0664,1369,15336
+qrcode,qr-kanji-eclM-svg,qr,kanji,M,shift_jis,,unsupported,no charset/ECI support for 'shift_jis' payloads,0,0,,,,,,,
+qrcode,qr-latin1-eclM,qr,latin1,M,iso-8859-1,,unsupported,no charset/ECI support for 'iso-8859-1' payloads,0,0,,,,,,,
+qrcode,qr-latin1-eclM-auto,qr,latin1,M,,,ok,,15,5,1.0,4.8246,5.1425,1.1829,3.999,1681,528
+qrcode,qr-latin1-eclM-auto-svg,qr,latin1,M,,,ok,,15,5,1.0,6.1943,6.6083,1.404,5.0062,1681,18306
+qrcode,qr-latin1-eclM-svg,qr,latin1,M,iso-8859-1,,unsupported,no charset/ECI support for 'iso-8859-1' payloads,0,0,,,,,,,
+qrcode,qr-latin1_ambiguous-eclM,qr,latin1_ambiguous,M,iso-8859-1,,unsupported,no charset/ECI support for 'iso-8859-1' payloads,0,0,,,,,,,
+qrcode,qr-latin1_ambiguous-eclM-auto,qr,latin1_ambiguous,M,,,ok,,15,5,1.0,3.1854,4.2519,1.5464,3.0939,1089,406
+qrcode,qr-latin1_ambiguous-eclM-auto-svg,qr,latin1_ambiguous,M,,,ok,,15,5,1.0,4.0037,5.3482,1.9596,3.9125,1089,11783
+qrcode,qr-latin1_ambiguous-eclM-svg,qr,latin1_ambiguous,M,iso-8859-1,,unsupported,no charset/ECI support for 'iso-8859-1' payloads,0,0,,,,,,,
+qrcode,qr-mixed_modes-eclM,qr,mixed_modes,M,,,ok,,15,5,1.0,4.1687,5.0974,1.5207,3.9912,1369,466
+qrcode,qr-mixed_modes-eclM-svg,qr,mixed_modes,M,,,ok,,15,5,1.0,5.3484,6.1786,1.5031,5.0615,1369,15196
+qrcode,qr-near_capacity-eclH,qr,near_capacity,H,,,ok,,15,5,1.0,80.3595,82.9211,8.2835,79.4102,27225,5407
+qrcode,qr-near_capacity-eclH-svg,qr,near_capacity,H,,,ok,,15,5,1.0,101.8176,102.1213,1.4069,100.2736,27225,321023
+qrcode,qr-near_capacity-eclL,qr,near_capacity,L,,,ok,,15,5,1.0,94.811,94.8988,0.8129,93.7658,27225,5349
+qrcode,qr-near_capacity-eclL-svg,qr,near_capacity,L,,,ok,,15,5,1.0,115.9281,116.07,1.9855,113.8869,27225,316508
+qrcode,qr-near_capacity-eclM,qr,near_capacity,M,,,ok,,15,5,1.0,86.7135,86.6025,0.7797,85.3987,27225,5353
+qrcode,qr-near_capacity-eclM-svg,qr,near_capacity,M,,,ok,,15,5,1.0,106.8708,106.9664,0.7294,105.5481,27225,317144
+qrcode,qr-near_capacity-eclQ,qr,near_capacity,Q,,,ok,,15,5,1.0,82.4717,82.5351,0.5606,81.6783,27225,5376
+qrcode,qr-near_capacity-eclQ-svg,qr,near_capacity,Q,,,ok,,15,5,1.0,103.5094,103.3898,0.9684,101.6508,27225,320176
+qrcode,qr-numeric_long-eclM,qr,numeric_long,M,,,ok,,15,5,1.0,3.1709,3.2347,0.1517,3.1219,1089,398
+qrcode,qr-numeric_long-eclM-svg,qr,numeric_long,M,,,ok,,15,5,1.0,4.0599,4.0602,0.0606,3.9725,1089,11831
+qrcode,qr-numeric_short-eclM,qr,numeric_short,M,,,ok,,15,5,1.0,1.1938,1.2463,0.1433,1.1402,441,234
+qrcode,qr-numeric_short-eclM-svg,qr,numeric_short,M,,,ok,,15,5,1.0,1.5464,1.5435,0.0352,1.497,441,4499
+qrcode,qr-text_para-eclM,qr,text_para,M,,,ok,,15,5,1.0,14.5569,15.4628,3.6522,9.7901,4761,1089
+qrcode,qr-text_para-eclM-svg,qr,text_para,M,,,ok,,15,5,1.0,18.2169,19.4983,4.6882,12.3637,4761,53778
+qrcode,qr-url-eclM,qr,url,M,,,ok,,15,5,1.0,4.0462,4.0736,0.1253,3.9328,1369,457
+qrcode,qr-url-eclM-svg,qr,url,M,,,ok,,15,5,1.0,5.1322,5.1499,0.0443,5.0911,1369,15374
+qrcode,qr-url_nc-eclM,qr,url_near_capacity,M,,,ok,,15,5,1.0,85.9541,86.3465,0.947,85.2201,27225,5345
+qrcode,qr-url_nc-eclM-svg,qr,url_near_capacity,M,,,ok,,15,5,1.0,106.8907,107.2182,1.222,105.9025,27225,317828
+qrcode,qr-utf8-eclM,qr,utf8,M,utf-8,,unsupported,no charset/ECI support for 'utf-8' payloads,0,0,,,,,,,
+qrcode,qr-utf8-eclM-auto,qr,utf8,M,,,ok,,15,5,1.0,3.1144,2.8683,0.3711,2.4023,1089,387
+qrcode,qr-utf8-eclM-auto-svg,qr,utf8,M,,,ok,,15,5,1.0,3.9003,3.5896,0.4418,3.0181,1089,11145
+qrcode,qr-utf8-eclM-svg,qr,utf8,M,utf-8,,unsupported,no charset/ECI support for 'utf-8' payloads,0,0,,,,,,,
+qrcode,qr-xml_nc-eclM,qr,xml_near_capacity,M,,,ok,,15,5,1.0,86.4312,86.7754,1.0351,85.6789,27225,5353
+qrcode,qr-xml_nc-eclM-svg,qr,xml_near_capacity,M,,,ok,,15,5,1.0,108.3489,109.5255,3.6449,106.3407,27225,323534
+qrcodegen,qr-alnum-eclH,qr,alnum,H,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+qrcodegen,qr-alnum-eclH-svg,qr,alnum,H,,,ok,,15,5,1.0,3.8933,4.1459,0.3683,3.8018,841,6669
+qrcodegen,qr-alnum-eclL,qr,alnum,L,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+qrcodegen,qr-alnum-eclL-svg,qr,alnum,L,,,ok,,15,5,1.0,2.7219,2.7861,0.139,2.6906,625,5012
+qrcodegen,qr-alnum-eclM,qr,alnum,M,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+qrcodegen,qr-alnum-eclM-svg,qr,alnum,M,,,ok,,15,5,1.0,3.0452,3.1909,0.3821,2.869,625,5075
+qrcodegen,qr-alnum-eclQ,qr,alnum,Q,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+qrcodegen,qr-alnum-eclQ-svg,qr,alnum,Q,,,ok,,15,5,1.0,3.7909,3.5652,0.4097,3.0432,841,6381
+qrcodegen,qr-base64_nc-eclM,qr,base64_near_capacity,M,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+qrcodegen,qr-base64_nc-eclM-svg,qr,base64_near_capacity,M,,,ok,,15,5,1.0,130.9669,131.3773,1.4781,129.802,27225,220551
+qrcodegen,qr-bcbp-eclM,qr,bcbp,M,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+qrcodegen,qr-bcbp-eclM-svg,qr,bcbp,M,,,ok,,15,5,1.0,6.7319,6.0797,1.5038,4.3249,1369,10351
+qrcodegen,qr-json_nc-eclM,qr,json_near_capacity,M,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+qrcodegen,qr-json_nc-eclM-svg,qr,json_near_capacity,M,,,ok,,15,5,1.0,129.9921,131.5844,4.4552,128.6632,27225,213152
+qrcodegen,qr-kanji-eclM,qr,kanji,M,shift_jis,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+qrcodegen,qr-kanji-eclM-auto,qr,kanji,M,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+qrcodegen,qr-kanji-eclM-auto-svg,qr,kanji,M,,,ok,,15,5,1.0,7.3025,6.2085,1.5238,4.3485,1369,10688
+qrcodegen,qr-kanji-eclM-svg,qr,kanji,M,shift_jis,,unsupported,no charset/ECI support for 'shift_jis' payloads,0,0,,,,,,,
+qrcodegen,qr-latin1-eclM,qr,latin1,M,iso-8859-1,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+qrcodegen,qr-latin1-eclM-auto,qr,latin1,M,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+qrcodegen,qr-latin1-eclM-auto-svg,qr,latin1,M,,,ok,,15,5,1.0,7.3577,8.359,1.9688,6.7113,1681,12687
+qrcodegen,qr-latin1-eclM-svg,qr,latin1,M,iso-8859-1,,unsupported,no charset/ECI support for 'iso-8859-1' payloads,0,0,,,,,,,
+qrcodegen,qr-latin1_ambiguous-eclM,qr,latin1_ambiguous,M,iso-8859-1,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+qrcodegen,qr-latin1_ambiguous-eclM-auto,qr,latin1_ambiguous,M,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+qrcodegen,qr-latin1_ambiguous-eclM-auto-svg,qr,latin1_ambiguous,M,,,ok,,15,5,1.0,5.1066,6.779,2.4546,4.9535,1089,8611
+qrcodegen,qr-latin1_ambiguous-eclM-svg,qr,latin1_ambiguous,M,iso-8859-1,,unsupported,no charset/ECI support for 'iso-8859-1' payloads,0,0,,,,,,,
+qrcodegen,qr-mixed_modes-eclM,qr,mixed_modes,M,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+qrcodegen,qr-mixed_modes-eclM-svg,qr,mixed_modes,M,,,ok,,15,5,1.0,7.335,8.6462,2.2758,6.654,1681,12743
+qrcodegen,qr-near_capacity-eclH,qr,near_capacity,H,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+qrcodegen,qr-near_capacity-eclH-svg,qr,near_capacity,H,,,ok,,15,5,1.0,114.3975,114.5284,0.9819,113.1966,27225,216764
+qrcodegen,qr-near_capacity-eclL,qr,near_capacity,L,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+qrcodegen,qr-near_capacity-eclL-svg,qr,near_capacity,L,,,ok,,15,5,1.0,143.83,144.4437,1.7062,143.0351,27225,213741
+qrcodegen,qr-near_capacity-eclM,qr,near_capacity,M,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+qrcodegen,qr-near_capacity-eclM-svg,qr,near_capacity,M,,,ok,,15,5,1.0,129.9727,130.2918,1.5062,127.9354,27225,214273
+qrcodegen,qr-near_capacity-eclQ,qr,near_capacity,Q,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+qrcodegen,qr-near_capacity-eclQ-svg,qr,near_capacity,Q,,,ok,,15,5,1.0,120.5688,120.8109,0.7479,119.6395,27225,216098
+qrcodegen,qr-numeric_long-eclM,qr,numeric_long,M,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+qrcodegen,qr-numeric_long-eclM-svg,qr,numeric_long,M,,,ok,,15,5,1.0,4.9831,5.7057,1.8545,4.9315,1089,8489
+qrcodegen,qr-numeric_short-eclM,qr,numeric_short,M,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+qrcodegen,qr-numeric_short-eclM-svg,qr,numeric_short,M,,,ok,,15,5,1.0,4.3741,3.8494,0.9569,2.0478,441,3563
+qrcodegen,qr-text_para-eclM,qr,text_para,M,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+qrcodegen,qr-text_para-eclM-svg,qr,text_para,M,,,ok,,15,5,1.0,21.9166,23.6416,5.5708,15.4472,4761,35678
+qrcodegen,qr-url-eclM,qr,url,M,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+qrcodegen,qr-url-eclM-svg,qr,url,M,,,ok,,15,5,1.0,6.7204,6.7437,0.0799,6.6361,1369,10849
+qrcodegen,qr-url_nc-eclM,qr,url_near_capacity,M,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+qrcodegen,qr-url_nc-eclM-svg,qr,url_near_capacity,M,,,ok,,15,5,1.0,130.7541,133.0656,6.7753,129.4541,27225,212457
+qrcodegen,qr-utf8-eclM,qr,utf8,M,utf-8,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+qrcodegen,qr-utf8-eclM-auto,qr,utf8,M,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+qrcodegen,qr-utf8-eclM-auto-svg,qr,utf8,M,,,ok,,15,5,1.0,4.9855,5.4072,1.4048,4.3157,1089,8001
+qrcodegen,qr-utf8-eclM-svg,qr,utf8,M,utf-8,,unsupported,no charset/ECI support for 'utf-8' payloads,0,0,,,,,,,
+qrcodegen,qr-xml_nc-eclM,qr,xml_near_capacity,M,,,unsupported,no documented raster output (vector-only library),0,0,,,,,,,
+qrcodegen,qr-xml_nc-eclM-svg,qr,xml_near_capacity,M,,,ok,,15,5,1.0,130.0414,130.2358,1.1892,128.9407,27225,218532
+segno,qr-alnum-eclH,qr,alnum,H,,,ok,,15,5,1.0,2.1323,2.365,0.3243,2.0697,841,309
+segno,qr-alnum-eclH-svg,qr,alnum,H,,,ok,,15,5,1.0,1.9113,2.1006,0.2907,1.8442,841,1589
+segno,qr-alnum-eclL,qr,alnum,L,,,ok,,15,5,1.0,1.5746,1.6248,0.1974,1.531,625,256
+segno,qr-alnum-eclL-svg,qr,alnum,L,,,ok,,15,5,1.0,1.3838,1.3857,0.0309,1.3363,625,1239
+segno,qr-alnum-eclM,qr,alnum,M,,,ok,,15,5,1.0,1.6051,1.709,0.2322,1.5577,625,256
+segno,qr-alnum-eclM-svg,qr,alnum,M,,,ok,,15,5,1.0,1.3925,1.4916,0.2208,1.3538,625,1197
+segno,qr-alnum-eclQ,qr,alnum,Q,,,ok,,15,5,1.0,2.0963,1.9131,0.2745,1.5719,841,308
+segno,qr-alnum-eclQ-svg,qr,alnum,Q,,,ok,,15,5,1.0,1.8622,1.6853,0.2497,1.3636,841,1535
+segno,qr-base64_nc-eclM,qr,base64_near_capacity,M,,,ok,,15,5,1.0,70.2853,70.6664,0.9002,69.5429,27225,5498
+segno,qr-base64_nc-eclM-svg,qr,base64_near_capacity,M,,,ok,,15,5,1.0,63.9273,64.3325,1.9489,62.6116,27225,41868
+segno,qr-bcbp-eclM,qr,bcbp,M,,,ok,,15,5,1.0,3.4653,3.1667,0.9019,2.1087,1369,428
+segno,qr-bcbp-eclM-svg,qr,bcbp,M,,,ok,,15,5,1.0,3.174,2.854,0.8247,1.9004,1369,2391
+segno,qr-json_nc-eclM,qr,json_near_capacity,M,,,ok,,15,5,1.0,71.1763,71.473,1.8892,69.3036,27225,5487
+segno,qr-json_nc-eclM-svg,qr,json_near_capacity,M,,,ok,,15,5,1.0,64.0976,63.9727,0.8399,62.3009,27225,41673
+segno,qr-kanji-eclM,qr,kanji,M,shift_jis,,ok,,15,5,1.0,2.7416,2.9384,1.5498,1.5937,841,308
+segno,qr-kanji-eclM-auto,qr,kanji,M,,,ok,,15,5,1.0,2.1921,2.2131,0.5641,1.5799,841,308
+segno,qr-kanji-eclM-auto-svg,qr,kanji,M,,,ok,,15,5,1.0,1.9784,2.0224,0.5083,1.3403,841,1583
+segno,qr-kanji-eclM-svg,qr,kanji,M,shift_jis,,ok,,15,5,1.0,1.9169,1.9647,0.4895,1.3915,841,1583
+segno,qr-latin1-eclM,qr,latin1,M,iso-8859-1,,ok,,15,5,1.0,3.9775,3.9517,0.8055,2.7916,1369,433
+segno,qr-latin1-eclM-auto,qr,latin1,M,,,ok,,15,5,1.0,3.6036,3.8599,0.7951,2.7406,1369,433
+segno,qr-latin1-eclM-auto-svg,qr,latin1,M,,,ok,,15,5,1.0,3.2302,3.4629,0.7059,2.509,1369,2451
+segno,qr-latin1-eclM-svg,qr,latin1,M,iso-8859-1,,ok,,15,5,1.0,3.2749,3.5132,0.745,2.5155,1369,2451
+segno,qr-latin1_ambiguous-eclM,qr,latin1_ambiguous,M,iso-8859-1,,ok,,15,5,1.0,3.5611,3.8897,1.3879,2.1436,1089,367
+segno,qr-latin1_ambiguous-eclM-auto,qr,latin1_ambiguous,M,,,ok,,15,5,1.0,2.8513,3.3325,1.0338,2.1385,1089,367
+segno,qr-latin1_ambiguous-eclM-auto-svg,qr,latin1_ambiguous,M,,,ok,,15,5,1.0,2.5122,2.9313,0.946,1.8987,1089,1915
+segno,qr-latin1_ambiguous-eclM-svg,qr,latin1_ambiguous,M,iso-8859-1,,ok,,15,5,1.0,2.5271,3.006,1.0054,1.9027,1089,1915
+segno,qr-mixed_modes-eclM,qr,mixed_modes,M,,,ok,,15,5,1.0,4.3514,4.9061,1.3115,3.5262,1681,493
+segno,qr-mixed_modes-eclM-svg,qr,mixed_modes,M,,,ok,,15,5,1.0,3.8721,4.4329,1.171,3.1791,1681,2946
+segno,qr-near_capacity-eclH,qr,near_capacity,H,,,ok,,15,5,1.0,68.5269,69.4434,2.0756,67.3321,27225,5483
+segno,qr-near_capacity-eclH-svg,qr,near_capacity,H,,,ok,,15,5,1.0,62.1185,62.537,2.0389,60.3873,27225,41697
+segno,qr-near_capacity-eclL,qr,near_capacity,L,,,ok,,15,5,1.0,72.9821,73.9613,4.7028,71.1259,27225,5440
+segno,qr-near_capacity-eclL-svg,qr,near_capacity,L,,,ok,,15,5,1.0,66.5963,66.9551,1.8569,64.9864,27225,41110
+segno,qr-near_capacity-eclM,qr,near_capacity,M,,,ok,,15,5,1.0,71.5913,72.71,3.6543,69.9608,27225,5458
+segno,qr-near_capacity-eclM-svg,qr,near_capacity,M,,,ok,,15,5,1.0,64.4814,64.4358,0.8552,62.9251,27225,41344
+segno,qr-near_capacity-eclQ,qr,near_capacity,Q,,,ok,,15,5,1.0,69.7049,69.7575,1.1882,68.1077,27225,5498
+segno,qr-near_capacity-eclQ-svg,qr,near_capacity,Q,,,ok,,15,5,1.0,63.1545,63.9007,3.0129,61.2235,27225,41231
+segno,qr-numeric_long-eclM,qr,numeric_long,M,,,ok,,15,5,1.0,5.9795,4.7652,1.502,2.7334,1089,365
+segno,qr-numeric_long-eclM-svg,qr,numeric_long,M,,,ok,,15,5,1.0,2.4888,2.5114,0.0804,2.4435,1089,1970
+segno,qr-numeric_short-eclM,qr,numeric_short,M,,,ok,,15,5,1.0,2.4092,2.4296,0.0657,2.3485,441,205
+segno,qr-numeric_short-eclM-svg,qr,numeric_short,M,,,ok,,15,5,1.0,0.9658,0.9611,0.0216,0.9317,441,943
+segno,qr-text_para-eclM,qr,text_para,M,,,ok,,15,5,1.0,12.4881,13.1048,3.1585,8.1423,4761,1121
+segno,qr-text_para-eclM-svg,qr,text_para,M,,,ok,,15,5,1.0,11.1822,11.7741,2.7673,7.4673,4761,7570
+segno,qr-url-eclM,qr,url,M,,,ok,,15,5,1.0,3.5296,3.5378,0.0639,3.4495,1369,428
+segno,qr-url-eclM-svg,qr,url,M,,,ok,,15,5,1.0,3.1752,3.1956,0.0595,3.1255,1369,2421
+segno,qr-url_nc-eclM,qr,url_near_capacity,M,,,ok,,15,5,1.0,71.566,72.463,3.1443,69.5481,27225,5513
+segno,qr-url_nc-eclM-svg,qr,url_near_capacity,M,,,ok,,15,5,1.0,64.4423,64.7318,1.7452,62.3665,27225,41588
+segno,qr-utf8-eclM,qr,utf8,M,utf-8,,ok,,15,5,1.0,2.8054,3.5552,1.5451,2.1483,1089,359
+segno,qr-utf8-eclM-auto,qr,utf8,M,,,ok,,15,5,1.0,2.7576,2.6099,0.3481,2.1484,1089,359
+segno,qr-utf8-eclM-auto-svg,qr,utf8,M,,,ok,,15,5,1.0,2.4919,2.3386,0.3406,1.8847,1089,1970
+segno,qr-utf8-eclM-svg,qr,utf8,M,utf-8,,ok,,15,5,1.0,2.4745,2.281,0.2951,1.9017,1089,1927
+segno,qr-xml_nc-eclM,qr,xml_near_capacity,M,,,ok,,15,5,1.0,71.2076,70.8013,0.7378,69.7525,27225,5510
+segno,qr-xml_nc-eclM-svg,qr,xml_near_capacity,M,,,ok,,15,5,1.0,64.066,64.5478,1.9348,62.4314,27225,41438
+treepoem,az-alnum-ecc10,aztec,alnum,10,,,ok,,15,5,1.0,377.8492,376.4621,14.3839,349.6389,729,3047
+treepoem,az-alnum-ecc10-svg,aztec,alnum,10,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,az-alnum-ecc23,aztec,alnum,23,,,ok,,15,5,1.0,375.6713,374.8706,16.455,343.9088,729,3031
+treepoem,az-alnum-ecc23-svg,aztec,alnum,23,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,az-alnum-ecc50,aztec,alnum,50,,,ok,,15,5,1.0,377.3973,381.5698,20.8585,353.551,961,3194
+treepoem,az-alnum-ecc50-svg,aztec,alnum,50,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,az-base64_nc-ecc23,aztec,base64_near_capacity,23,,,ok,,15,5,1.0,575.1274,582.1642,21.1852,562.5792,19321,12771
+treepoem,az-base64_nc-ecc23-svg,aztec,base64_near_capacity,23,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,az-bcbp-ecc23,aztec,bcbp,23,,,ok,,15,5,1.0,374.6173,379.2911,20.8195,353.8364,961,3190
+treepoem,az-bcbp-ecc23-svg,aztec,bcbp,23,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,az-json_nc-ecc23,aztec,json_near_capacity,23,,,ok,,15,5,1.0,534.5134,543.0626,18.931,516.8879,17161,11615
+treepoem,az-json_nc-ecc23-svg,aztec,json_near_capacity,23,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,az-latin1-ecc23,aztec,latin1,23,iso-8859-1,,ok,,15,5,1.0,374.2485,381.7748,20.3459,357.0794,961,3202
+treepoem,az-latin1-ecc23-auto,aztec,latin1,23,,,unsupported,cannot take non-ASCII text without a declared charset,0,0,,,,,,,
+treepoem,az-latin1-ecc23-auto-svg,aztec,latin1,23,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,az-latin1-ecc23-svg,aztec,latin1,23,iso-8859-1,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,az-latin1_ambiguous-ecc23,aztec,latin1_ambiguous,23,iso-8859-1,,ok,,15,5,1.0,386.9984,384.4532,18.8586,354.6724,1369,3432
+treepoem,az-latin1_ambiguous-ecc23-auto,aztec,latin1_ambiguous,23,,,unsupported,cannot take non-ASCII text without a declared charset,0,0,,,,,,,
+treepoem,az-latin1_ambiguous-ecc23-auto-svg,aztec,latin1_ambiguous,23,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,az-latin1_ambiguous-ecc23-svg,aztec,latin1_ambiguous,23,iso-8859-1,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,az-lower_text-ecc23,aztec,lower_text,23,,,ok,,15,5,1.0,377.0531,380.9804,15.0495,360.929,729,3032
+treepoem,az-lower_text-ecc23-svg,aztec,lower_text,23,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,az-mixed_modes-ecc23,aztec,mixed_modes,23,,,ok,,15,5,1.0,391.1527,385.0016,15.9587,361.2201,961,3204
+treepoem,az-mixed_modes-ecc23-svg,aztec,mixed_modes,23,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,az-near_capacity-ecc23,aztec,near_capacity,23,,,ok,,15,5,1.0,496.1039,497.9444,19.3834,464.881,12769,9468
+treepoem,az-near_capacity-ecc23-svg,aztec,near_capacity,23,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,az-numeric_long-ecc23,aztec,numeric_long,23,,,ok,,15,5,1.0,377.466,381.3033,13.4762,357.7154,961,3221
+treepoem,az-numeric_long-ecc23-svg,aztec,numeric_long,23,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,az-numeric_short-ecc23,aztec,numeric_short,23,,,ok,,15,5,1.0,391.8321,394.1279,34.1268,345.6856,361,2741
+treepoem,az-numeric_short-ecc23-svg,aztec,numeric_short,23,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,az-text_para-ecc23,aztec,text_para,23,,,ok,,15,5,1.0,406.4019,407.4176,17.2967,386.7765,3721,4793
+treepoem,az-text_para-ecc23-svg,aztec,text_para,23,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,az-tiny-ecc23,aztec,tiny,23,,,ok,,15,5,1.0,375.5531,376.418,16.0846,342.2936,361,2741
+treepoem,az-tiny-ecc23-svg,aztec,tiny,23,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,az-upper_c40-ecc23,aztec,upper_c40,23,,,ok,,15,5,1.0,371.3064,372.8126,9.8434,358.529,729,3030
+treepoem,az-upper_c40-ecc23-svg,aztec,upper_c40,23,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,az-url-ecc23,aztec,url,23,,,ok,,15,5,1.0,376.1662,376.6957,13.4735,358.2845,961,3201
+treepoem,az-url-ecc23-svg,aztec,url,23,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,az-url_nc-ecc23,aztec,url_near_capacity,23,,,ok,,15,5,1.0,560.577,562.3831,18.7856,541.4659,18225,12210
+treepoem,az-url_nc-ecc23-svg,aztec,url_near_capacity,23,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,az-utf8-ecc23,aztec,utf8,23,utf-8,,ok,,15,5,1.0,400.053,397.2663,27.169,362.7635,729,3027
+treepoem,az-utf8-ecc23-auto,aztec,utf8,23,,,unsupported,cannot take non-ASCII text without a declared charset,0,0,,,,,,,
+treepoem,az-utf8-ecc23-auto-svg,aztec,utf8,23,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,az-utf8-ecc23-svg,aztec,utf8,23,utf-8,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,az-xml_nc-ecc23,aztec,xml_near_capacity,23,,,ok,,15,5,1.0,530.6621,530.7215,13.8528,506.9523,15625,10990
+treepoem,az-xml_nc-ecc23-svg,aztec,xml_near_capacity,23,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,dm-alnum,datamatrix,alnum,,,,ok,,15,5,1.0,377.4547,381.4794,25.8737,354.2095,484,2880
+treepoem,dm-alnum-svg,datamatrix,alnum,,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,dm-base64_nc,datamatrix,base64_near_capacity,,,,ok,,15,5,1.0,474.0674,477.0766,18.2001,455.0882,17424,11446
+treepoem,dm-base64_nc-svg,datamatrix,base64_near_capacity,,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,dm-bcbp,datamatrix,bcbp,,,,ok,,15,5,1.0,388.5779,383.3516,18.6646,345.864,676,3008
+treepoem,dm-bcbp-svg,datamatrix,bcbp,,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,dm-edifact_charset,datamatrix,edifact_charset,,,,ok,,15,5,1.0,377.8007,379.698,18.3134,356.0262,676,3002
+treepoem,dm-edifact_charset-svg,datamatrix,edifact_charset,,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,dm-json_nc,datamatrix,json_near_capacity,,,,ok,,15,5,1.0,470.8422,485.501,35.0598,450.1733,17424,11282
+treepoem,dm-json_nc-svg,datamatrix,json_near_capacity,,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,dm-latin1,datamatrix,latin1,,iso-8859-1,,ok,,15,5,1.0,378.5857,379.355,15.4311,351.0008,1296,3366
+treepoem,dm-latin1-auto,datamatrix,latin1,,,,unsupported,cannot take non-ASCII text without a declared charset,0,0,,,,,,,
+treepoem,dm-latin1-auto-svg,datamatrix,latin1,,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,dm-latin1-svg,datamatrix,latin1,,iso-8859-1,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,dm-latin1_ambiguous,datamatrix,latin1_ambiguous,,iso-8859-1,,ok,,15,5,1.0,371.3587,376.4215,11.7727,360.4915,1024,3205
+treepoem,dm-latin1_ambiguous-auto,datamatrix,latin1_ambiguous,,,,unsupported,cannot take non-ASCII text without a declared charset,0,0,,,,,,,
+treepoem,dm-latin1_ambiguous-auto-svg,datamatrix,latin1_ambiguous,,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,dm-latin1_ambiguous-svg,datamatrix,latin1_ambiguous,,iso-8859-1,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,dm-lower_text,datamatrix,lower_text,,,,ok,,15,5,1.0,373.196,379.0904,24.6099,354.1886,676,2987
+treepoem,dm-lower_text-svg,datamatrix,lower_text,,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,dm-mixed_modes,datamatrix,mixed_modes,,,,ok,,15,5,1.0,381.767,387.0493,20.516,356.0202,1600,3552
+treepoem,dm-mixed_modes-svg,datamatrix,mixed_modes,,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,dm-near_capacity,datamatrix,near_capacity,,,,ok,,15,5,1.0,463.0372,460.6127,11.9046,438.4617,14400,9950
+treepoem,dm-near_capacity-svg,datamatrix,near_capacity,,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,dm-numeric_even,datamatrix,numeric_even,,,,ok,,15,5,1.0,374.4857,383.6483,21.8491,358.0821,400,2771
+treepoem,dm-numeric_even-svg,datamatrix,numeric_even,,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,dm-numeric_long,datamatrix,numeric_long,,,,ok,,15,5,1.0,380.1286,389.7533,34.4955,353.256,1296,3356
+treepoem,dm-numeric_long-svg,datamatrix,numeric_long,,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,dm-numeric_odd,datamatrix,numeric_odd,,,,ok,,15,5,1.0,374.6301,371.8789,10.797,350.8357,324,2727
+treepoem,dm-numeric_odd-svg,datamatrix,numeric_odd,,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,dm-numeric_prefix,datamatrix,numeric_prefix,,,,ok,,15,5,1.0,372.657,379.4178,20.8153,354.2477,256,2686
+treepoem,dm-numeric_prefix-svg,datamatrix,numeric_prefix,,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,dm-numeric_short,datamatrix,numeric_short,,,,ok,,15,5,1.0,370.7136,372.8402,13.299,351.2492,144,2603
+treepoem,dm-numeric_short-svg,datamatrix,numeric_short,,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,dm-numeric_suffix,datamatrix,numeric_suffix,,,,ok,,15,5,1.0,384.7546,384.511,21.1254,359.9083,256,2676
+treepoem,dm-numeric_suffix-svg,datamatrix,numeric_suffix,,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,dm-text_para,datamatrix,text_para,,,,ok,,15,5,1.0,394.9398,398.742,20.7823,374.1782,2704,4172
+treepoem,dm-text_para-svg,datamatrix,text_para,,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,dm-upper_c40,datamatrix,upper_c40,,,,ok,,15,5,1.0,377.7935,383.9409,27.3084,350.3632,576,2933
+treepoem,dm-upper_c40-svg,datamatrix,upper_c40,,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,dm-url,datamatrix,url,,,,ok,,15,5,1.0,384.8535,381.1526,13.2794,357.0048,1024,3186
+treepoem,dm-url-svg,datamatrix,url,,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,dm-url_nc,datamatrix,url_near_capacity,,,,ok,,15,5,1.0,480.9864,491.6867,27.0148,470.7738,17424,11351
+treepoem,dm-url_nc-svg,datamatrix,url_near_capacity,,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,dm-utf8,datamatrix,utf8,,utf-8,,ok,,15,5,1.0,373.3582,384.007,31.8773,354.0671,576,2946
+treepoem,dm-utf8-auto,datamatrix,utf8,,,,unsupported,cannot take non-ASCII text without a declared charset,0,0,,,,,,,
+treepoem,dm-utf8-auto-svg,datamatrix,utf8,,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,dm-utf8-svg,datamatrix,utf8,,utf-8,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,dm-x12_charset,datamatrix,x12_charset,,,,ok,,15,5,1.0,381.9555,382.541,20.7335,352.6803,676,2997
+treepoem,dm-x12_charset-svg,datamatrix,x12_charset,,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,dm-xml_nc,datamatrix,xml_near_capacity,,,,ok,,15,5,1.0,475.0424,476.3887,22.6265,447.2659,17424,11519
+treepoem,dm-xml_nc-svg,datamatrix,xml_near_capacity,,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,dmr-alnum,datamatrix_rect,alnum,,,,ok,,15,5,1.0,378.021,381.5473,21.4225,355.5018,576,2873
+treepoem,dmr-alnum-svg,datamatrix_rect,alnum,,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,dmr-lower_text,datamatrix_rect,lower_text,,,,ok,,15,5,1.0,384.5843,390.4347,22.381,353.9511,768,2945
+treepoem,dmr-lower_text-svg,datamatrix_rect,lower_text,,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,dmr-numeric_short,datamatrix_rect,numeric_short,,,,ok,,15,5,1.0,363.5778,370.4386,16.7145,347.0552,144,2576
+treepoem,dmr-numeric_short-svg,datamatrix_rect,numeric_short,,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,dmr-upper_c40,datamatrix_rect,upper_c40,,,,ok,,15,5,1.0,374.5362,375.3033,17.5301,353.3574,768,2957
+treepoem,dmr-upper_c40-svg,datamatrix_rect,upper_c40,,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,dmr-x12_charset,datamatrix_rect,x12_charset,,,,ok,,15,5,1.0,387.4816,385.7462,23.1712,350.883,768,2942
+treepoem,dmr-x12_charset-svg,datamatrix_rect,x12_charset,,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,pdf-alnum-ecl2,pdf417,alnum,2,,,ok,,15,5,1.0,386.8229,385.5744,20.8879,358.7802,4320,3559
+treepoem,pdf-alnum-ecl2-svg,pdf417,alnum,2,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,pdf-alnum-ecl5,pdf417,alnum,5,,,ok,,15,5,1.0,384.6257,390.0395,17.0916,363.0011,8316,4441
+treepoem,pdf-alnum-ecl5-svg,pdf417,alnum,5,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,pdf-alnum-ecl8,pdf417,alnum,8,,,ok,,15,5,1.0,449.7135,453.7717,18.1972,426.9428,36540,11188
+treepoem,pdf-alnum-ecl8-svg,pdf417,alnum,8,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,pdf-base64_nc-ecl5,pdf417,base64_near_capacity,5,,,ok,,15,5,1.0,466.0309,469.1393,11.1813,451.0985,49104,13862
+treepoem,pdf-base64_nc-ecl5-svg,pdf417,base64_near_capacity,5,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,pdf-bcbp-ecl2,pdf417,bcbp,2,,,ok,,15,5,1.0,384.4381,382.8562,10.6148,366.5866,6468,3992
+treepoem,pdf-bcbp-ecl2-svg,pdf417,bcbp,2,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,pdf-json_nc-ecl5,pdf417,json_near_capacity,5,,,ok,,15,5,1.0,452.4186,457.8972,26.6167,433.9806,42768,12375
+treepoem,pdf-json_nc-ecl5-svg,pdf417,json_near_capacity,5,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,pdf-latin1-ecl2,pdf417,latin1,2,iso-8859-1,,ok,,15,5,1.0,374.9574,381.2118,19.3571,360.5448,6468,4005
+treepoem,pdf-latin1-ecl2-auto,pdf417,latin1,2,,,unsupported,cannot take non-ASCII text without a declared charset,0,0,,,,,,,
+treepoem,pdf-latin1-ecl2-auto-svg,pdf417,latin1,2,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,pdf-latin1-ecl2-svg,pdf417,latin1,2,iso-8859-1,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,pdf-latin1_ambiguous-ecl2,pdf417,latin1_ambiguous,2,iso-8859-1,,ok,,15,5,1.0,378.0022,383.109,28.9419,355.7256,7854,4339
+treepoem,pdf-latin1_ambiguous-ecl2-auto,pdf417,latin1_ambiguous,2,,,unsupported,cannot take non-ASCII text without a declared charset,0,0,,,,,,,
+treepoem,pdf-latin1_ambiguous-ecl2-auto-svg,pdf417,latin1_ambiguous,2,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,pdf-latin1_ambiguous-ecl2-svg,pdf417,latin1_ambiguous,2,iso-8859-1,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,pdf-lower_text-ecl2,pdf417,lower_text,2,,,ok,,15,5,1.0,388.051,390.4962,29.9512,363.8066,4320,3561
+treepoem,pdf-lower_text-ecl2-svg,pdf417,lower_text,2,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,pdf-mixed_modes-ecl2,pdf417,mixed_modes,2,,,ok,,15,5,1.0,387.8043,391.8449,23.8971,362.1552,7854,4304
+treepoem,pdf-mixed_modes-ecl2-svg,pdf417,mixed_modes,2,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,pdf-near_capacity-ecl5,pdf417,near_capacity,5,,,ok,,15,5,1.0,447.8528,451.0771,28.8587,418.097,34800,10753
+treepoem,pdf-near_capacity-ecl5-svg,pdf417,near_capacity,5,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,pdf-numeric_long-ecl2,pdf417,numeric_long,2,,,ok,,15,5,1.0,391.8385,397.3057,13.0373,374.1593,5754,3886
+treepoem,pdf-numeric_long-ecl2-svg,pdf417,numeric_long,2,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,pdf-text_para-ecl2,pdf417,text_para,2,,,ok,,15,5,1.0,396.7774,395.1175,11.5222,377.8673,11280,5111
+treepoem,pdf-text_para-ecl2-cols12,pdf417,text_para,2,,12,ok,,15,5,1.0,391.9956,398.7686,20.1286,371.3834,10647,5034
+treepoem,pdf-text_para-ecl2-cols12-svg,pdf417,text_para,2,,12,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,pdf-text_para-ecl2-cols6,pdf417,text_para,2,,6,ok,,15,5,1.0,403.0926,403.1283,17.859,367.4502,12825,5557
+treepoem,pdf-text_para-ecl2-cols6-svg,pdf417,text_para,2,,6,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,pdf-text_para-ecl2-svg,pdf417,text_para,2,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,pdf-upper_c40-ecl2,pdf417,upper_c40,2,,,ok,,15,5,1.0,368.0991,376.3008,20.2544,352.6417,4521,3582
+treepoem,pdf-upper_c40-ecl2-svg,pdf417,upper_c40,2,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,pdf-url-ecl2,pdf417,url,2,,,ok,,15,5,1.0,377.3635,387.3112,24.7632,354.7009,5343,3777
+treepoem,pdf-url-ecl2-svg,pdf417,url,2,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,pdf-url_nc-ecl5,pdf417,url_near_capacity,5,,,ok,,15,5,1.0,469.3493,466.5586,15.2698,436.8695,46656,13237
+treepoem,pdf-url_nc-ecl5-svg,pdf417,url_near_capacity,5,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,pdf-utf8-ecl2,pdf417,utf8,2,utf-8,,ok,,15,5,1.0,385.4491,386.3183,25.3044,354.8375,5754,3870
+treepoem,pdf-utf8-ecl2-auto,pdf417,utf8,2,,,unsupported,cannot take non-ASCII text without a declared charset,0,0,,,,,,,
+treepoem,pdf-utf8-ecl2-auto-svg,pdf417,utf8,2,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,pdf-utf8-ecl2-svg,pdf417,utf8,2,utf-8,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,pdf-xml_nc-ecl5,pdf417,xml_near_capacity,5,,,ok,,15,5,1.0,461.7023,464.4506,19.3402,430.1495,41445,12210
+treepoem,pdf-xml_nc-ecl5-svg,pdf417,xml_near_capacity,5,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,qr-alnum-eclH,qr,alnum,H,,,ok,,15,5,1.0,384.2057,390.8401,25.2025,354.989,841,3121
+treepoem,qr-alnum-eclH-svg,qr,alnum,H,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,qr-alnum-eclL,qr,alnum,L,,,ok,,15,5,1.0,391.1789,387.0328,19.1206,360.6673,625,2971
+treepoem,qr-alnum-eclL-svg,qr,alnum,L,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,qr-alnum-eclM,qr,alnum,M,,,ok,,15,5,1.0,388.5918,390.5321,28.459,350.8551,625,2967
+treepoem,qr-alnum-eclM-svg,qr,alnum,M,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,qr-alnum-eclQ,qr,alnum,Q,,,ok,,15,5,1.0,374.7338,380.3212,20.0401,361.4589,841,3106
+treepoem,qr-alnum-eclQ-svg,qr,alnum,Q,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,qr-base64_nc-eclM,qr,base64_near_capacity,M,,,ok,,15,5,1.0,625.668,633.7956,22.3733,604.8614,27225,17051
+treepoem,qr-base64_nc-eclM-svg,qr,base64_near_capacity,M,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,qr-bcbp-eclM,qr,bcbp,M,,,ok,,15,5,1.0,380.0681,383.6529,19.4999,357.8074,1369,3466
+treepoem,qr-bcbp-eclM-svg,qr,bcbp,M,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,qr-json_nc-eclM,qr,json_near_capacity,M,,,ok,,15,5,1.0,617.7223,623.3322,18.9647,600.1951,27225,16630
+treepoem,qr-json_nc-eclM-svg,qr,json_near_capacity,M,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,qr-kanji-eclM,qr,kanji,M,shift_jis,,ok,,15,5,1.0,394.2777,397.7157,31.8745,359.6358,841,3129
+treepoem,qr-kanji-eclM-auto,qr,kanji,M,,,unsupported,cannot take non-ASCII text without a declared charset,0,0,,,,,,,
+treepoem,qr-kanji-eclM-auto-svg,qr,kanji,M,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,qr-kanji-eclM-svg,qr,kanji,M,shift_jis,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,qr-latin1-eclM,qr,latin1,M,iso-8859-1,,ok,,15,5,1.0,390.0095,396.7173,22.2398,366.3814,1681,3606
+treepoem,qr-latin1-eclM-auto,qr,latin1,M,,,unsupported,cannot take non-ASCII text without a declared charset,0,0,,,,,,,
+treepoem,qr-latin1-eclM-auto-svg,qr,latin1,M,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,qr-latin1-eclM-svg,qr,latin1,M,iso-8859-1,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,qr-latin1_ambiguous-eclM,qr,latin1_ambiguous,M,iso-8859-1,,ok,,15,5,1.0,396.8894,396.7688,36.2041,360.9257,1089,3301
+treepoem,qr-latin1_ambiguous-eclM-auto,qr,latin1_ambiguous,M,,,unsupported,cannot take non-ASCII text without a declared charset,0,0,,,,,,,
+treepoem,qr-latin1_ambiguous-eclM-auto-svg,qr,latin1_ambiguous,M,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,qr-latin1_ambiguous-eclM-svg,qr,latin1_ambiguous,M,iso-8859-1,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,qr-mixed_modes-eclM,qr,mixed_modes,M,,,ok,,15,5,1.0,402.9867,403.5311,24.3288,370.5175,1369,3463
+treepoem,qr-mixed_modes-eclM-svg,qr,mixed_modes,M,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,qr-near_capacity-eclH,qr,near_capacity,H,,,ok,,15,5,1.0,614.3293,618.2342,20.5502,593.5043,27225,16822
+treepoem,qr-near_capacity-eclH-svg,qr,near_capacity,H,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,qr-near_capacity-eclL,qr,near_capacity,L,,,ok,,15,5,1.0,638.979,643.0467,21.0543,610.9352,27225,16532
+treepoem,qr-near_capacity-eclL-svg,qr,near_capacity,L,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,qr-near_capacity-eclM,qr,near_capacity,M,,,ok,,15,5,1.0,636.013,633.4822,16.5305,609.2028,27225,16648
+treepoem,qr-near_capacity-eclM-svg,qr,near_capacity,M,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,qr-near_capacity-eclQ,qr,near_capacity,Q,,,ok,,15,5,1.0,609.848,623.8586,34.8841,590.6218,27225,16799
+treepoem,qr-near_capacity-eclQ-svg,qr,near_capacity,Q,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,qr-numeric_long-eclM,qr,numeric_long,M,,,ok,,15,5,1.0,385.1682,385.7705,14.3347,365.3279,1089,3296
+treepoem,qr-numeric_long-eclM-svg,qr,numeric_long,M,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,qr-numeric_short-eclM,qr,numeric_short,M,,,ok,,15,5,1.0,373.7658,378.7158,14.754,358.9363,441,2794
+treepoem,qr-numeric_short-eclM-svg,qr,numeric_short,M,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,qr-text_para-eclM,qr,text_para,M,,,ok,,15,5,1.0,431.3634,429.9112,21.5482,394.819,4761,5386
+treepoem,qr-text_para-eclM-svg,qr,text_para,M,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,qr-url-eclM,qr,url,M,,,ok,,15,5,1.0,375.474,381.4298,16.3745,363.8022,1369,3462
+treepoem,qr-url-eclM-svg,qr,url,M,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,qr-url_nc-eclM,qr,url_near_capacity,M,,,ok,,15,5,1.0,619.8634,623.2256,16.8988,602.5963,27225,16723
+treepoem,qr-url_nc-eclM-svg,qr,url_near_capacity,M,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,qr-utf8-eclM,qr,utf8,M,utf-8,,ok,,15,5,1.0,376.6138,386.6717,22.7332,360.3579,1089,3273
+treepoem,qr-utf8-eclM-auto,qr,utf8,M,,,unsupported,cannot take non-ASCII text without a declared charset,0,0,,,,,,,
+treepoem,qr-utf8-eclM-auto-svg,qr,utf8,M,,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,qr-utf8-eclM-svg,qr,utf8,M,utf-8,,unsupported,no native SVG writer,0,0,,,,,,,
+treepoem,qr-xml_nc-eclM,qr,xml_near_capacity,M,,,ok,,15,5,1.0,631.1591,635.7941,23.7834,608.1869,27225,16793
+treepoem,qr-xml_nc-eclM-svg,qr,xml_near_capacity,M,,,unsupported,no native SVG writer,0,0,,,,,,,
+zxingcpp,az-alnum-ecc10,aztec,alnum,10,,,ok,,15,5,1.0,0.1465,0.1442,0.0092,0.1311,529,403
+zxingcpp,az-alnum-ecc10-svg,aztec,alnum,10,,,ok,,15,5,1.0,0.0924,0.092,0.0063,0.0811,529,1848
+zxingcpp,az-alnum-ecc23,aztec,alnum,23,,,ok,,15,5,1.0,0.1401,0.14,0.0091,0.1225,529,392
+zxingcpp,az-alnum-ecc23-svg,aztec,alnum,23,,,ok,,15,5,1.0,0.0886,0.0889,0.0061,0.0793,529,1890
+zxingcpp,az-alnum-ecc50,aztec,alnum,50,,,ok,,15,5,1.0,0.1808,0.2006,0.0513,0.1399,729,499
+zxingcpp,az-alnum-ecc50-svg,aztec,alnum,50,,,ok,,15,5,1.0,0.1257,0.1449,0.0532,0.0881,729,2515
+zxingcpp,az-base64_nc-ecc23,aztec,base64_near_capacity,23,,,ok,,15,5,1.0,3.9884,3.9589,0.098,3.7199,20449,8681
+zxingcpp,az-base64_nc-ecc23-svg,aztec,base64_near_capacity,23,,,ok,,15,5,1.0,15.034,14.8346,0.6678,13.5634,20449,73282
+zxingcpp,az-bcbp-ecc23,aztec,bcbp,23,,,ok,,15,5,1.0,0.2251,0.2407,0.051,0.1836,961,600
+zxingcpp,az-bcbp-ecc23-svg,aztec,bcbp,23,,,ok,,15,5,1.0,0.1596,0.1783,0.0534,0.1262,961,3093
+zxingcpp,az-json_nc-ecc23,aztec,json_near_capacity,23,,,ok,,15,5,1.0,3.43,3.5194,0.2377,3.4019,18225,7687
+zxingcpp,az-json_nc-ecc23-svg,aztec,json_near_capacity,23,,,ok,,15,5,1.0,11.448,11.4907,0.4939,11.0211,18225,61932
+zxingcpp,az-latin1-ecc23,aztec,latin1,23,iso-8859-1,,ok,,15,5,1.0,0.1938,0.2318,0.0726,0.1409,729,500
+zxingcpp,az-latin1-ecc23-auto,aztec,latin1,23,,,ok,,15,5,1.0,0.1896,0.2245,0.0662,0.1387,729,500
+zxingcpp,az-latin1-ecc23-auto-svg,aztec,latin1,23,,,ok,,15,5,1.0,0.1216,0.1634,0.0645,0.0966,729,2503
+zxingcpp,az-latin1-ecc23-svg,aztec,latin1,23,iso-8859-1,,ok,,15,5,1.0,0.1247,0.1637,0.0673,0.0885,729,2503
+zxingcpp,az-latin1_ambiguous-ecc23,aztec,latin1_ambiguous,23,iso-8859-1,,ok,,15,5,1.0,0.2952,0.2804,0.0733,0.1681,1369,840
+zxingcpp,az-latin1_ambiguous-ecc23-auto,aztec,latin1_ambiguous,23,,,ok,,15,5,1.0,0.2919,0.2777,0.0726,0.1646,1369,840
+zxingcpp,az-latin1_ambiguous-ecc23-auto-svg,aztec,latin1_ambiguous,23,,,ok,,15,5,1.0,0.2375,0.2227,0.076,0.1164,1369,4535
+zxingcpp,az-latin1_ambiguous-ecc23-svg,aztec,latin1_ambiguous,23,iso-8859-1,,ok,,15,5,1.0,0.239,0.2226,0.0749,0.1168,1369,4535
+zxingcpp,az-lower_text-ecc23,aztec,lower_text,23,,,ok,,15,5,1.0,0.1445,0.1491,0.015,0.1279,529,409
+zxingcpp,az-lower_text-ecc23-svg,aztec,lower_text,23,,,ok,,15,5,1.0,0.094,0.0973,0.0128,0.0804,529,1919
+zxingcpp,az-mixed_modes-ecc23,aztec,mixed_modes,23,,,ok,,15,5,1.0,0.2235,0.229,0.0294,0.1985,961,606
+zxingcpp,az-mixed_modes-ecc23-svg,aztec,mixed_modes,23,,,ok,,15,5,1.0,0.1582,0.1743,0.038,0.1453,961,3180
+zxingcpp,az-near_capacity-ecc23,aztec,near_capacity,23,,,ok,,15,5,1.0,2.4111,2.4284,0.0494,2.3846,12769,5680
+zxingcpp,az-near_capacity-ecc23-svg,aztec,near_capacity,23,,,ok,,15,5,1.0,6.5386,6.5496,0.1663,6.2765,12769,42563
+zxingcpp,az-numeric_long-ecc23,aztec,numeric_long,23,,,ok,,15,5,1.0,0.2155,0.2344,0.0534,0.1763,961,595
+zxingcpp,az-numeric_long-ecc23-svg,aztec,numeric_long,23,,,ok,,15,5,1.0,0.1591,0.1836,0.0639,0.1122,961,3180
+zxingcpp,az-numeric_short-ecc23,aztec,numeric_short,23,,,ok,,15,5,1.0,0.0915,0.089,0.0065,0.0772,225,226
+zxingcpp,az-numeric_short-ecc23-svg,aztec,numeric_short,23,,,ok,,15,5,1.0,0.0494,0.0485,0.006,0.0389,225,946
+zxingcpp,az-text_para-ecc23,aztec,text_para,23,,,ok,,15,5,1.0,0.7024,0.7297,0.1794,0.4675,3721,1846
+zxingcpp,az-text_para-ecc23-svg,aztec,text_para,23,,,ok,,15,5,1.0,0.9826,1.016,0.3477,0.4973,3721,11759
+zxingcpp,az-tiny-ecc23,aztec,tiny,23,,,ok,,15,5,1.0,0.0949,0.0997,0.0214,0.0766,225,226
+zxingcpp,az-tiny-ecc23-svg,aztec,tiny,23,,,ok,,15,5,1.0,0.0526,0.0537,0.0116,0.0395,225,932
+zxingcpp,az-upper_c40-ecc23,aztec,upper_c40,23,,,ok,,15,5,1.0,0.1762,0.1736,0.0164,0.1343,729,500
+zxingcpp,az-upper_c40-ecc23-svg,aztec,upper_c40,23,,,ok,,15,5,1.0,0.1221,0.1189,0.015,0.089,729,2547
+zxingcpp,az-url-ecc23,aztec,url,23,,,ok,,15,5,1.0,0.1854,0.2077,0.0449,0.17,729,492
+zxingcpp,az-url-ecc23-svg,aztec,url,23,,,ok,,15,5,1.0,0.1259,0.1541,0.0505,0.1122,729,2554
+zxingcpp,az-url_nc-ecc23,aztec,url_near_capacity,23,,,ok,,15,5,1.0,3.7146,3.7492,0.1063,3.6716,19321,8276
+zxingcpp,az-url_nc-ecc23-svg,aztec,url_near_capacity,23,,,ok,,15,5,1.0,12.7327,12.7515,0.156,12.4836,19321,65386
+zxingcpp,az-utf8-ecc23,aztec,utf8,23,utf-8,,ok,,15,5,1.0,0.1551,0.1702,0.049,0.1141,529,408
+zxingcpp,az-utf8-ecc23-auto,aztec,utf8,23,,,ok,,15,5,1.0,0.1512,0.1626,0.0413,0.1121,529,408
+zxingcpp,az-utf8-ecc23-auto-svg,aztec,utf8,23,,,ok,,15,5,1.0,0.0944,0.1057,0.0383,0.0613,529,1776
+zxingcpp,az-utf8-ecc23-svg,aztec,utf8,23,utf-8,,ok,,15,5,1.0,0.104,0.1079,0.0363,0.0611,529,1776
+zxingcpp,az-xml_nc-ecc23,aztec,xml_near_capacity,23,,,ok,,15,5,1.0,3.2785,3.2976,0.0553,3.2436,17161,7354
+zxingcpp,az-xml_nc-ecc23-svg,aztec,xml_near_capacity,23,,,ok,,15,5,1.0,10.5472,10.5493,0.182,10.3106,17161,57733
+zxingcpp,dm-alnum,datamatrix,alnum,,,,ok,,15,5,1.0,0.1598,0.1626,0.0115,0.1411,484,410
+zxingcpp,dm-alnum-svg,datamatrix,alnum,,,,ok,,15,5,1.0,0.1029,0.1042,0.0073,0.0953,484,1956
+zxingcpp,dm-base64_nc,datamatrix,base64_near_capacity,,,,ok,,15,5,1.0,3.3504,3.3723,0.0717,3.3033,17424,7449
+zxingcpp,dm-base64_nc-svg,datamatrix,base64_near_capacity,,,,ok,,15,5,1.0,10.6974,10.7307,0.1429,10.5631,17424,59263
+zxingcpp,dm-bcbp,datamatrix,bcbp,,,,ok,,15,5,1.0,0.2101,0.2448,0.0798,0.1921,676,495
+zxingcpp,dm-bcbp-svg,datamatrix,bcbp,,,,ok,,15,5,1.0,0.148,0.1823,0.0825,0.124,676,2565
+zxingcpp,dm-edifact_charset,datamatrix,edifact_charset,,,,ok,,15,5,1.0,0.2041,0.224,0.0414,0.176,676,498
+zxingcpp,dm-edifact_charset-svg,datamatrix,edifact_charset,,,,ok,,15,5,1.0,0.1401,0.1544,0.0283,0.1211,676,2573
+zxingcpp,dm-json_nc,datamatrix,json_near_capacity,,,,ok,,15,5,1.0,3.2643,3.2794,0.045,3.2258,17424,7451
+zxingcpp,dm-json_nc-svg,datamatrix,json_near_capacity,,,,ok,,15,5,1.0,10.8187,10.8673,0.23,10.6002,17424,59790
+zxingcpp,dm-latin1,datamatrix,latin1,,iso-8859-1,,ok,,15,5,1.0,0.2548,0.2642,0.0263,0.234,1024,686
+zxingcpp,dm-latin1-auto,datamatrix,latin1,,,,ok,,15,5,1.0,0.2552,0.2604,0.0228,0.2313,1024,686
+zxingcpp,dm-latin1-auto-svg,datamatrix,latin1,,,,ok,,15,5,1.0,0.1888,0.1995,0.029,0.1748,1024,3779
+zxingcpp,dm-latin1-svg,datamatrix,latin1,,iso-8859-1,,ok,,15,5,1.0,0.1921,0.215,0.0492,0.1772,1024,3779
+zxingcpp,dm-latin1_ambiguous,datamatrix,latin1_ambiguous,,iso-8859-1,,ok,,15,5,1.0,0.2597,0.2475,0.0545,0.1796,1024,691
+zxingcpp,dm-latin1_ambiguous-auto,datamatrix,latin1_ambiguous,,,,ok,,15,5,1.0,0.2524,0.2605,0.0668,0.1696,1024,691
+zxingcpp,dm-latin1_ambiguous-auto-svg,datamatrix,latin1_ambiguous,,,,ok,,15,5,1.0,0.1928,0.2033,0.0701,0.1193,1024,3610
+zxingcpp,dm-latin1_ambiguous-svg,datamatrix,latin1_ambiguous,,iso-8859-1,,ok,,15,5,1.0,0.1823,0.184,0.0528,0.1203,1024,3610
+zxingcpp,dm-lower_text,datamatrix,lower_text,,,,ok,,15,5,1.0,0.1756,0.1746,0.0104,0.1555,676,487
+zxingcpp,dm-lower_text-svg,datamatrix,lower_text,,,,ok,,15,5,1.0,0.1179,0.1321,0.0439,0.0968,676,2472
+zxingcpp,dm-mixed_modes,datamatrix,mixed_modes,,,,ok,,15,5,1.0,0.3485,0.3505,0.0535,0.2873,1600,960
+zxingcpp,dm-mixed_modes-svg,datamatrix,mixed_modes,,,,ok,,15,5,1.0,0.3079,0.3037,0.0562,0.2386,1600,5476
+zxingcpp,dm-near_capacity,datamatrix,near_capacity,,,,ok,,15,5,1.0,2.6692,2.6749,0.0476,2.6165,14400,6191
+zxingcpp,dm-near_capacity-svg,datamatrix,near_capacity,,,,ok,,15,5,1.0,8.0636,8.1845,0.2783,7.99,14400,49598
+zxingcpp,dm-numeric_even,datamatrix,numeric_even,,,,ok,,15,5,1.0,0.1434,0.1484,0.0285,0.1069,400,353
+zxingcpp,dm-numeric_even-svg,datamatrix,numeric_even,,,,ok,,15,5,1.0,0.083,0.0868,0.0157,0.0652,400,1727
+zxingcpp,dm-numeric_long,datamatrix,numeric_long,,,,ok,,15,5,1.0,0.314,0.3677,0.2195,0.2424,1296,834
+zxingcpp,dm-numeric_long-svg,datamatrix,numeric_long,,,,ok,,15,5,1.0,0.2612,0.2641,0.0365,0.1979,1296,4693
+zxingcpp,dm-numeric_odd,datamatrix,numeric_odd,,,,ok,,15,5,1.0,0.1253,0.1277,0.0095,0.1095,324,310
+zxingcpp,dm-numeric_odd-svg,datamatrix,numeric_odd,,,,ok,,15,5,1.0,0.0726,0.074,0.0071,0.0629,324,1468
+zxingcpp,dm-numeric_prefix,datamatrix,numeric_prefix,,,,ok,,15,5,1.0,0.1082,0.1056,0.0112,0.0844,256,272
+zxingcpp,dm-numeric_prefix-svg,datamatrix,numeric_prefix,,,,ok,,15,5,1.0,0.0584,0.0592,0.0074,0.0449,256,1216
+zxingcpp,dm-numeric_short,datamatrix,numeric_short,,,,ok,,15,5,1.0,0.0938,0.0929,0.0106,0.0714,144,200
+zxingcpp,dm-numeric_short-svg,datamatrix,numeric_short,,,,ok,,15,5,1.0,0.0486,0.0551,0.0269,0.0344,144,834
+zxingcpp,dm-numeric_suffix,datamatrix,numeric_suffix,,,,ok,,15,5,1.0,0.1049,0.105,0.0094,0.0869,256,267
+zxingcpp,dm-numeric_suffix-svg,datamatrix,numeric_suffix,,,,ok,,15,5,1.0,0.0605,0.0604,0.0043,0.0547,256,1244
+zxingcpp,dm-text_para,datamatrix,text_para,,,,ok,,15,5,1.0,0.5929,0.7005,0.2149,0.4669,2704,1446
+zxingcpp,dm-text_para-svg,datamatrix,text_para,,,,ok,,15,5,1.0,0.6593,0.9559,0.4821,0.5097,2704,9534
+zxingcpp,dm-upper_c40,datamatrix,upper_c40,,,,ok,,15,5,1.0,0.1761,0.1754,0.0169,0.1457,576,459
+zxingcpp,dm-upper_c40-svg,datamatrix,upper_c40,,,,ok,,15,5,1.0,0.1279,0.1307,0.0299,0.0919,576,2270
+zxingcpp,dm-url,datamatrix,url,,,,ok,,15,5,1.0,0.255,0.2632,0.0216,0.2414,1024,683
+zxingcpp,dm-url-svg,datamatrix,url,,,,ok,,15,5,1.0,0.1853,0.1933,0.0225,0.1695,1024,3670
+zxingcpp,dm-url_nc,datamatrix,url_near_capacity,,,,ok,,15,5,1.0,3.3627,3.4523,0.3008,3.3025,17424,7345
+zxingcpp,dm-url_nc-svg,datamatrix,url_near_capacity,,,,ok,,15,5,1.0,10.8699,10.8891,0.1265,10.7336,17424,59667
+zxingcpp,dm-utf8,datamatrix,utf8,,utf-8,,ok,,15,5,1.0,0.1746,0.1722,0.0134,0.146,576,440
+zxingcpp,dm-utf8-auto,datamatrix,utf8,,,,ok,,15,5,1.0,0.1771,0.1732,0.0172,0.1402,576,440
+zxingcpp,dm-utf8-auto-svg,datamatrix,utf8,,,,ok,,15,5,1.0,0.1143,0.1237,0.0332,0.0907,576,2292
+zxingcpp,dm-utf8-svg,datamatrix,utf8,,utf-8,,ok,,15,5,1.0,0.1171,0.1138,0.0102,0.0946,576,2292
+zxingcpp,dm-x12_charset,datamatrix,x12_charset,,,,ok,,15,5,1.0,0.192,0.1896,0.0126,0.1671,676,481
+zxingcpp,dm-x12_charset-svg,datamatrix,x12_charset,,,,ok,,15,5,1.0,0.1293,0.1281,0.0103,0.1104,676,2507
+zxingcpp,dm-xml_nc,datamatrix,xml_near_capacity,,,,ok,,15,5,1.0,3.2501,3.2673,0.0503,3.2227,17424,7442
+zxingcpp,dm-xml_nc-svg,datamatrix,xml_near_capacity,,,,ok,,15,5,1.0,10.5903,10.5504,0.1787,10.2879,17424,58616
+zxingcpp,dmr-alnum,datamatrix_rect,alnum,,,,ok,,15,5,1.0,0.2557,0.2509,0.0386,0.1914,576,440
+zxingcpp,dmr-alnum-svg,datamatrix_rect,alnum,,,,ok,,15,5,1.0,0.1895,0.1961,0.0513,0.1148,576,2186
+zxingcpp,dmr-lower_text,datamatrix_rect,lower_text,,,,ok,,15,5,1.0,0.2374,0.2364,0.023,0.1998,768,502
+zxingcpp,dmr-lower_text-svg,datamatrix_rect,lower_text,,,,ok,,15,5,1.0,0.1798,0.1734,0.0229,0.139,768,2675
+zxingcpp,dmr-numeric_short,datamatrix_rect,numeric_short,,,,ok,,15,5,1.0,0.1006,0.1032,0.0181,0.0737,144,190
+zxingcpp,dmr-numeric_short-svg,datamatrix_rect,numeric_short,,,,ok,,15,5,1.0,0.0584,0.0707,0.0387,0.0372,144,849
+zxingcpp,dmr-upper_c40,datamatrix_rect,upper_c40,,,,ok,,15,5,1.0,0.2928,0.2896,0.0328,0.2302,768,496
+zxingcpp,dmr-upper_c40-svg,datamatrix_rect,upper_c40,,,,ok,,15,5,1.0,0.223,0.218,0.0272,0.1626,768,2686
+zxingcpp,dmr-x12_charset,datamatrix_rect,x12_charset,,,,ok,,15,5,1.0,0.2779,0.2717,0.0297,0.231,768,488
+zxingcpp,dmr-x12_charset-svg,datamatrix_rect,x12_charset,,,,ok,,15,5,1.0,0.2184,0.2062,0.028,0.1642,768,2714
+zxingcpp,pdf-alnum-ecl2,pdf417,alnum,2,,,ok,,15,5,1.0,0.4293,0.4168,0.0559,0.3285,4320,957
+zxingcpp,pdf-alnum-ecl2-svg,pdf417,alnum,2,,,ok,,15,5,1.0,0.1608,0.1628,0.0259,0.1221,4320,3391
+zxingcpp,pdf-alnum-ecl5,pdf417,alnum,5,,,ok,,15,5,1.0,0.8567,0.8502,0.0239,0.8067,8316,1668
+zxingcpp,pdf-alnum-ecl5-svg,pdf417,alnum,5,,,ok,,15,5,1.0,0.4014,0.3948,0.028,0.3445,8316,7122
+zxingcpp,pdf-alnum-ecl8,pdf417,alnum,8,,,ok,,15,5,1.0,3.584,3.6579,0.1355,3.5025,36540,6274
+zxingcpp,pdf-alnum-ecl8-svg,pdf417,alnum,8,,,ok,,15,5,1.0,4.0983,4.1096,0.0462,4.0498,36540,33435
+zxingcpp,pdf-base64_nc-ecl5,pdf417,base64_near_capacity,5,,,ok,,15,5,1.0,5.0271,5.1298,0.3792,4.6974,49104,8327
+zxingcpp,pdf-base64_nc-ecl5-svg,pdf417,base64_near_capacity,5,,,ok,,15,5,1.0,7.1723,7.1627,0.1666,6.8725,49104,46700
+zxingcpp,pdf-bcbp-ecl2,pdf417,bcbp,2,,,ok,,15,5,1.0,0.6787,0.6589,0.1302,0.5177,6468,1343
+zxingcpp,pdf-bcbp-ecl2-svg,pdf417,bcbp,2,,,ok,,15,5,1.0,0.2851,0.2858,0.073,0.1965,6468,5385
+zxingcpp,pdf-json_nc-ecl5,pdf417,json_near_capacity,5,,,ok,,15,5,1.0,4.2919,4.2815,0.0305,4.22,42768,6994
+zxingcpp,pdf-json_nc-ecl5-svg,pdf417,json_near_capacity,5,,,ok,,15,5,1.0,5.5726,5.5824,0.1899,5.2844,42768,40082
+zxingcpp,pdf-latin1-ecl2,pdf417,latin1,2,iso-8859-1,,ok,,15,5,1.0,0.6648,0.6804,0.1479,0.4346,6165,1318
+zxingcpp,pdf-latin1-ecl2-auto,pdf417,latin1,2,,,ok,,15,5,1.0,0.6606,0.6648,0.1381,0.4437,6165,1318
+zxingcpp,pdf-latin1-ecl2-auto-svg,pdf417,latin1,2,,,ok,,15,5,1.0,0.2558,0.2749,0.0727,0.1624,6165,5061
+zxingcpp,pdf-latin1-ecl2-svg,pdf417,latin1,2,iso-8859-1,,ok,,15,5,1.0,0.2644,0.2838,0.0803,0.1589,6165,5061
+zxingcpp,pdf-latin1_ambiguous-ecl2,pdf417,latin1_ambiguous,2,iso-8859-1,,ok,,15,5,1.0,0.8389,0.8189,0.0967,0.6357,7854,1604
+zxingcpp,pdf-latin1_ambiguous-ecl2-auto,pdf417,latin1_ambiguous,2,,,ok,,15,5,1.0,0.8285,0.7971,0.0746,0.663,7854,1604
+zxingcpp,pdf-latin1_ambiguous-ecl2-auto-svg,pdf417,latin1_ambiguous,2,,,ok,,15,5,1.0,0.3564,0.3553,0.0797,0.2549,7854,6492
+zxingcpp,pdf-latin1_ambiguous-ecl2-svg,pdf417,latin1_ambiguous,2,iso-8859-1,,ok,,15,5,1.0,0.3619,0.3535,0.0557,0.2503,7854,6492
+zxingcpp,pdf-lower_text-ecl2,pdf417,lower_text,2,,,ok,,15,5,1.0,0.4283,0.4332,0.0233,0.3931,4320,956
+zxingcpp,pdf-lower_text-ecl2-svg,pdf417,lower_text,2,,,ok,,15,5,1.0,0.1604,0.1618,0.0135,0.1442,4320,3437
+zxingcpp,pdf-mixed_modes-ecl2,pdf417,mixed_modes,2,,,ok,,15,5,1.0,0.8192,0.7965,0.0893,0.6588,7854,1597
+zxingcpp,pdf-mixed_modes-ecl2-svg,pdf417,mixed_modes,2,,,ok,,15,5,1.0,0.3568,0.3427,0.06,0.2504,7854,6394
+zxingcpp,pdf-near_capacity-ecl5,pdf417,near_capacity,5,,,ok,,15,5,1.0,3.4591,3.4782,0.082,3.3711,34800,5992
+zxingcpp,pdf-near_capacity-ecl5-svg,pdf417,near_capacity,5,,,ok,,15,5,1.0,3.9381,3.9517,0.0578,3.8788,34800,32228
+zxingcpp,pdf-numeric_long-ecl2,pdf417,numeric_long,2,,,ok,,15,5,1.0,0.629,0.6152,0.0526,0.5292,5754,1243
+zxingcpp,pdf-numeric_long-ecl2-svg,pdf417,numeric_long,2,,,ok,,15,5,1.0,0.2753,0.2725,0.0407,0.228,5754,4603
+zxingcpp,pdf-text_para-ecl2,pdf417,text_para,2,,,ok,,15,5,1.0,1.2168,1.2934,0.2806,1.0092,11280,2147
+zxingcpp,pdf-text_para-ecl2-cols12,pdf417,text_para,2,,12,ok,,15,5,1.0,1.1341,1.2061,0.1807,1.0353,10647,1962
+zxingcpp,pdf-text_para-ecl2-cols12-svg,pdf417,text_para,2,,12,ok,,15,5,1.0,0.6493,0.6851,0.1199,0.5612,10647,10104
+zxingcpp,pdf-text_para-ecl2-cols6,pdf417,text_para,2,,6,ok,,15,5,1.0,1.271,1.4347,0.4056,0.9735,12825,2493
+zxingcpp,pdf-text_para-ecl2-cols6-svg,pdf417,text_para,2,,6,ok,,15,5,1.0,0.7706,0.9696,0.4522,0.4998,12825,10861
+zxingcpp,pdf-text_para-ecl2-svg,pdf417,text_para,2,,,ok,,15,5,1.0,0.6378,0.7449,0.2421,0.5303,11280,9731
+zxingcpp,pdf-upper_c40-ecl2,pdf417,upper_c40,2,,,ok,,15,5,1.0,0.4974,0.5018,0.0309,0.4478,4521,1003
+zxingcpp,pdf-upper_c40-ecl2-svg,pdf417,upper_c40,2,,,ok,,15,5,1.0,0.1839,0.1862,0.0164,0.1561,4521,3771
+zxingcpp,pdf-url-ecl2,pdf417,url,2,,,ok,,15,5,1.0,0.601,0.6064,0.0764,0.514,5343,1160
+zxingcpp,pdf-url-ecl2-svg,pdf417,url,2,,,ok,,15,5,1.0,0.2189,0.2343,0.0404,0.1908,5343,4327
+zxingcpp,pdf-url_nc-ecl5,pdf417,url_near_capacity,5,,,ok,,15,5,1.0,4.6,4.6354,0.1018,4.4675,46656,7621
+zxingcpp,pdf-url_nc-ecl5-svg,pdf417,url_near_capacity,5,,,ok,,15,5,1.0,6.423,6.4768,0.3071,6.1906,46656,43380
+zxingcpp,pdf-utf8-ecl2,pdf417,utf8,2,utf-8,,ok,,15,5,1.0,0.5771,0.5978,0.0573,0.5311,5343,1166
+zxingcpp,pdf-utf8-ecl2-auto,pdf417,utf8,2,,,ok,,15,5,1.0,0.6079,0.5979,0.0737,0.5254,5343,1166
+zxingcpp,pdf-utf8-ecl2-auto-svg,pdf417,utf8,2,,,ok,,15,5,1.0,0.2314,0.2422,0.0438,0.2025,5343,4422
+zxingcpp,pdf-utf8-ecl2-svg,pdf417,utf8,2,utf-8,,ok,,15,5,1.0,0.2251,0.2255,0.0181,0.1957,5343,4422
+zxingcpp,pdf-xml_nc-ecl5,pdf417,xml_near_capacity,5,,,ok,,15,5,1.0,4.1406,4.2861,0.3347,4.0083,41445,7026
+zxingcpp,pdf-xml_nc-ecl5-svg,pdf417,xml_near_capacity,5,,,ok,,15,5,1.0,5.1948,5.1896,0.0863,5.0703,41445,37978
+zxingcpp,qr-alnum-eclH,qr,alnum,H,,,ok,,15,5,1.0,0.3569,0.3772,0.0435,0.3286,841,699
+zxingcpp,qr-alnum-eclH-svg,qr,alnum,H,,,ok,,15,5,1.0,0.2359,0.2635,0.0426,0.2181,841,2745
+zxingcpp,qr-alnum-eclL,qr,alnum,L,,,ok,,15,5,1.0,0.5881,0.5543,0.2583,0.2701,625,559
+zxingcpp,qr-alnum-eclL-svg,qr,alnum,L,,,ok,,15,5,1.0,0.179,0.1798,0.0083,0.1666,625,2007
+zxingcpp,qr-alnum-eclM,qr,alnum,M,,,ok,,15,5,1.0,0.2877,0.371,0.1486,0.2543,625,557
+zxingcpp,qr-alnum-eclM-svg,qr,alnum,M,,,ok,,15,5,1.0,0.1781,0.192,0.0314,0.1644,625,2064
+zxingcpp,qr-alnum-eclQ,qr,alnum,Q,,,ok,,15,5,1.0,0.3427,0.3351,0.0517,0.268,841,673
+zxingcpp,qr-alnum-eclQ-svg,qr,alnum,Q,,,ok,,15,5,1.0,0.2288,0.2147,0.0284,0.168,841,2637
+zxingcpp,qr-base64_nc-eclM,qr,base64_near_capacity,M,,,ok,,15,5,1.0,9.0099,9.0818,0.2086,8.9151,27225,12083
+zxingcpp,qr-base64_nc-eclM-svg,qr,base64_near_capacity,M,,,ok,,15,5,1.0,25.8369,25.9134,0.3394,25.487,27225,92652
+zxingcpp,qr-bcbp-eclM,qr,bcbp,M,,,ok,,15,5,1.0,0.5478,0.5087,0.134,0.3466,1369,955
+zxingcpp,qr-bcbp-eclM-svg,qr,bcbp,M,,,ok,,15,5,1.0,0.432,0.4011,0.14,0.2381,1369,4422
+zxingcpp,qr-json_nc-eclM,qr,json_near_capacity,M,,,ok,,15,5,1.0,8.8895,8.8813,0.0689,8.7808,27225,11848
+zxingcpp,qr-json_nc-eclM-svg,qr,json_near_capacity,M,,,ok,,15,5,1.0,25.7294,25.7498,0.4288,25.0203,27225,92807
+zxingcpp,qr-kanji-eclM,qr,kanji,M,shift_jis,,ok,,15,5,1.0,0.3426,0.3486,0.0793,0.2525,841,672
+zxingcpp,qr-kanji-eclM-auto,qr,kanji,M,,,ok,,15,5,1.0,0.3505,0.3561,0.0811,0.2508,841,672
+zxingcpp,qr-kanji-eclM-auto-svg,qr,kanji,M,,,ok,,15,5,1.0,0.2461,0.2611,0.0873,0.1648,841,2809
+zxingcpp,qr-kanji-eclM-svg,qr,kanji,M,shift_jis,,ok,,15,5,1.0,0.2422,0.2488,0.0697,0.1608,841,2809
+zxingcpp,qr-latin1-eclM,qr,latin1,M,iso-8859-1,,ok,,15,5,1.0,0.5243,0.5781,0.126,0.4397,1369,983
+zxingcpp,qr-latin1-eclM-auto,qr,latin1,M,,,ok,,15,5,1.0,0.6143,0.596,0.1123,0.4408,1369,983
+zxingcpp,qr-latin1-eclM-auto-svg,qr,latin1,M,,,ok,,15,5,1.0,0.4255,0.4664,0.1087,0.3276,1369,4421
+zxingcpp,qr-latin1-eclM-svg,qr,latin1,M,iso-8859-1,,ok,,15,5,1.0,0.4165,0.4582,0.1101,0.3119,1369,4421
+zxingcpp,qr-latin1_ambiguous-eclM,qr,latin1_ambiguous,M,iso-8859-1,,ok,,15,5,1.0,0.4288,0.5055,0.1511,0.3442,1089,809
+zxingcpp,qr-latin1_ambiguous-eclM-auto,qr,latin1_ambiguous,M,,,ok,,15,5,1.0,0.4954,0.5078,0.1367,0.3578,1089,809
+zxingcpp,qr-latin1_ambiguous-eclM-auto-svg,qr,latin1_ambiguous,M,,,ok,,15,5,1.0,0.3203,0.3876,0.1449,0.2348,1089,3648
+zxingcpp,qr-latin1_ambiguous-eclM-svg,qr,latin1_ambiguous,M,iso-8859-1,,ok,,15,5,1.0,0.3294,0.3927,0.1462,0.2327,1089,3648
+zxingcpp,qr-mixed_modes-eclM,qr,mixed_modes,M,,,ok,,15,5,1.0,0.5327,0.5847,0.0903,0.5054,1369,977
+zxingcpp,qr-mixed_modes-eclM-svg,qr,mixed_modes,M,,,ok,,15,5,1.0,0.4235,0.4847,0.0954,0.4038,1369,4645
+zxingcpp,qr-near_capacity-eclH,qr,near_capacity,H,,,ok,,15,5,1.0,8.8611,8.8671,0.0922,8.7141,27225,11936
+zxingcpp,qr-near_capacity-eclH-svg,qr,near_capacity,H,,,ok,,15,5,1.0,25.569,26.8117,4.7067,24.7767,27225,92808
+zxingcpp,qr-near_capacity-eclL,qr,near_capacity,L,,,ok,,15,5,1.0,8.8367,8.9336,0.2565,8.6951,27225,11752
+zxingcpp,qr-near_capacity-eclL-svg,qr,near_capacity,L,,,ok,,15,5,1.0,25.2869,25.3094,0.2793,24.8289,27225,93284
+zxingcpp,qr-near_capacity-eclM,qr,near_capacity,M,,,ok,,15,5,1.0,8.7863,8.9138,0.3691,8.6152,27225,11847
+zxingcpp,qr-near_capacity-eclM-svg,qr,near_capacity,M,,,ok,,15,5,1.0,25.2934,25.33,0.1689,25.0579,27225,92963
+zxingcpp,qr-near_capacity-eclQ,qr,near_capacity,Q,,,ok,,15,5,1.0,8.8128,8.8583,0.1693,8.7048,27225,11923
+zxingcpp,qr-near_capacity-eclQ-svg,qr,near_capacity,Q,,,ok,,15,5,1.0,25.2729,25.3209,0.3084,24.8389,27225,92690
+zxingcpp,qr-numeric_long-eclM,qr,numeric_long,M,,,ok,,15,5,1.0,0.9498,0.962,0.0349,0.9362,1089,828
+zxingcpp,qr-numeric_long-eclM-svg,qr,numeric_long,M,,,ok,,15,5,1.0,0.3261,0.3302,0.012,0.3181,1089,3620
+zxingcpp,qr-numeric_short-eclM,qr,numeric_short,M,,,ok,,15,5,1.0,0.4934,0.51,0.0688,0.4374,441,400
+zxingcpp,qr-numeric_short-eclM-svg,qr,numeric_short,M,,,ok,,15,5,1.0,0.1347,0.1359,0.012,0.1179,441,1529
+zxingcpp,qr-text_para-eclM,qr,text_para,M,,,ok,,15,5,1.0,1.9721,1.8672,0.4549,1.1985,4761,2682
+zxingcpp,qr-text_para-eclM-svg,qr,text_para,M,,,ok,,15,5,1.0,1.9736,2.1466,0.6582,1.1702,4761,15268
+zxingcpp,qr-url-eclM,qr,url,M,,,ok,,15,5,1.0,0.5171,0.5609,0.1459,0.4194,1369,953
+zxingcpp,qr-url-eclM-svg,qr,url,M,,,ok,,15,5,1.0,0.4079,0.3938,0.0363,0.3196,1369,4420
+zxingcpp,qr-url_nc-eclM,qr,url_near_capacity,M,,,ok,,15,5,1.0,9.1361,10.5949,3.324,8.9275,27225,11983
+zxingcpp,qr-url_nc-eclM-svg,qr,url_near_capacity,M,,,ok,,15,5,1.0,25.6282,25.6406,0.4771,24.9852,27225,92148
+zxingcpp,qr-utf8-eclM,qr,utf8,M,utf-8,,ok,,15,5,1.0,0.4249,0.4114,0.0541,0.3313,1089,818
+zxingcpp,qr-utf8-eclM-auto,qr,utf8,M,,,ok,,15,5,1.0,0.4459,0.4314,0.0738,0.3434,1089,818
+zxingcpp,qr-utf8-eclM-auto-svg,qr,utf8,M,,,ok,,15,5,1.0,0.3153,0.2957,0.0423,0.2312,1089,3551
+zxingcpp,qr-utf8-eclM-svg,qr,utf8,M,utf-8,,ok,,15,5,1.0,0.3149,0.2956,0.0423,0.2351,1089,3551
+zxingcpp,qr-xml_nc-eclM,qr,xml_near_capacity,M,,,ok,,15,5,1.0,8.9146,8.9345,0.1236,8.7942,27225,11960
+zxingcpp,qr-xml_nc-eclM-svg,qr,xml_near_capacity,M,,,ok,,15,5,1.0,25.8643,25.9655,0.4634,25.4282,27225,93360
